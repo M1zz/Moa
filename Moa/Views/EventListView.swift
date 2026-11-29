@@ -29,8 +29,6 @@ struct EventListView: View {
                 if store.events.isEmpty {
                     ContentUnavailableView {
                         Label("아직 공유 앨범이 없어요", systemImage: "rectangle.stack.badge.person.crop")
-                    } description: {
-                        Text("가족, 친구, 모임마다 앨범을 만들어 두세요. 링크나 QR 하나만 보내면 연 사람은 바로 멤버가 되고, 모두의 사진이 원본 그대로 각자의 사진 앱에 모여요. 한 명씩 추가할 필요가 없어요.")
                     } actions: {
                         Button("앨범 만들기") { isCreating = true }
                             .buttonStyle(.borderedProminent)
@@ -75,24 +73,27 @@ struct EventListView: View {
                         Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
                     }
                 }
-                ToolbarItem(placement: .primaryAction) {
-                    // 다른 사람의 앨범 QR 을 찍거나 링크를 붙여 넣어 들어간다 (→ JoinAlbumView)
-                    Button {
-                        isJoining = true
-                    } label: {
-                        Image(systemName: "qrcode.viewfinder")
+                // 앨범이 없을 때는 가운데 두 단추가 같은 일을 한다. 입구를 두 벌 세우지 않는다.
+                if !store.events.isEmpty {
+                    ToolbarItem(placement: .primaryAction) {
+                        // 다른 사람의 앨범 QR 을 찍거나 링크를 붙여 넣어 들어간다 (→ JoinAlbumView)
+                        Button {
+                            isJoining = true
+                        } label: {
+                            Image(systemName: "qrcode.viewfinder")
+                        }
+                        .accessibilityLabel("앨범 참여")
                     }
-                    .accessibilityLabel("앨범 참여")
-                }
-                ToolbarItem(placement: .primaryAction) {
-                    Button {
-                        isCreating = true
-                        // Siri 가 '사진 모으기 시작'을 배우게 한다
-                        IntentDonationManager.shared.donate(intent: NewEventIntent())
-                    } label: {
-                        Image(systemName: "plus")
+                    ToolbarItem(placement: .primaryAction) {
+                        Button {
+                            isCreating = true
+                            // Siri 가 '사진 모으기 시작'을 배우게 한다
+                            IntentDonationManager.shared.donate(intent: NewEventIntent())
+                        } label: {
+                            Image(systemName: "plus")
+                        }
+                        .accessibilityLabel("앨범 만들기")
                     }
-                    .accessibilityLabel("앨범 만들기")
                 }
             }
             .onChange(of: eventRouter.createRequest, initial: true) { _, request in

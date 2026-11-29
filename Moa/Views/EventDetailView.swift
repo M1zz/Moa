@@ -98,7 +98,7 @@ struct EventDetailView: View {
 
                 MembersView(names: members(of: event))
 
-                status(event: event)
+                status
 
                 if !fold.isUnfolded {
                     Divider()
@@ -171,8 +171,6 @@ struct EventDetailView: View {
                 .frame(maxWidth: widePad ? 440 : 240)
             Text("이 QR을 찍거나 링크를 연 사람은 바로 멤버가 돼요")
                 .font(.headline)
-            Text("한 명씩 추가할 필요가 없어요. 멤버 누구나 다른 사람을 초대할 수 있어요.")
-                .foregroundStyle(.secondary)
             ShareLink(item: invitation.url,
                       subject: Text(invitation.name ?? ""),
                       message: Text("보태줘 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
@@ -185,24 +183,29 @@ struct EventDetailView: View {
 
     // MARK: Status
 
-    private func status(event: HostedEvent) -> some View {
-        GroupBox {
-            VStack(alignment: .leading, spacing: 12) {
-                LabeledContent("사진 앱에 넣은 항목", value: String(localized: "\(event.receivedCount)개"))
-                if receiver.failedCount > 0 {
-                    LabeledContent("이번에 실패", value: String(localized: "\(receiver.failedCount)개"))
-                }
-                if let lastMessage = receiver.lastMessage {
-                    Text(lastMessage)
-                        .foregroundStyle(.secondary)
-                }
-                if RemoteInbox.isConfigured {
-                    Divider()
-                    LabeledContent("멤버들이 보탠 사진") {
-                        if isCheckingRemote {
-                            ProgressView()
-                        } else {
-                            Text(remoteMessage ?? String(localized: "확인했어요"))
+    /// 받은 개수는 바로 아래 격자 제목('받은 사진 N개')이 말한다. 여기에는 그 밖의 소식만 두고,
+    /// 전할 것이 없으면 상자도 서지 않는다.
+    @ViewBuilder
+    private var status: some View {
+        let hasLocalNews = receiver.failedCount > 0 || receiver.lastMessage != nil
+        if hasLocalNews || RemoteInbox.isConfigured {
+            GroupBox {
+                VStack(alignment: .leading, spacing: 12) {
+                    if receiver.failedCount > 0 {
+                        LabeledContent("이번에 실패", value: String(localized: "\(receiver.failedCount)개"))
+                    }
+                    if let lastMessage = receiver.lastMessage {
+                        Text(lastMessage)
+                            .foregroundStyle(.secondary)
+                    }
+                    if RemoteInbox.isConfigured {
+                        if hasLocalNews { Divider() }
+                        LabeledContent("멤버들이 보탠 사진") {
+                            if isCheckingRemote {
+                                ProgressView()
+                            } else {
+                                Text(remoteMessage ?? String(localized: "확인했어요"))
+                            }
                         }
                     }
                 }
