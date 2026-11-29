@@ -12,7 +12,6 @@ struct EventDetailView: View {
     @State private var receiver = DirectReceiver()
     @State private var gallery = AlbumGallery()
     @State private var remoteMessage: String?
-    @State private var isCheckingRemote = false
     @State private var isAdding = false
     /// 아이폰 듀오를 펴면 받은 사진은 옆 판(`FoldEventPhotos`)에 서므로 여기서는 그리지 않는다.
     @Environment(\.foldLayout) private var fold
@@ -184,11 +183,12 @@ struct EventDetailView: View {
     // MARK: Status
 
     /// 받은 개수는 바로 아래 격자 제목('받은 사진 N개')이 말한다. 여기에는 그 밖의 소식만 두고,
-    /// 전할 것이 없으면 상자도 서지 않는다.
+    /// 전할 것이 없으면 상자도 서지 않는다. 멤버들의 사진은 30초마다 확인하지만 새 사진은 격자에
+    /// 바로 나타나므로, 방금 가져왔거나 실패했을 때만 한 줄을 띄운다.
     @ViewBuilder
     private var status: some View {
         let hasLocalNews = receiver.failedCount > 0 || receiver.lastMessage != nil
-        if hasLocalNews || RemoteInbox.isConfigured {
+        if hasLocalNews || remoteMessage != nil {
             GroupBox {
                 VStack(alignment: .leading, spacing: 12) {
                     if receiver.failedCount > 0 {
@@ -198,15 +198,9 @@ struct EventDetailView: View {
                         Text(lastMessage)
                             .foregroundStyle(.secondary)
                     }
-                    if RemoteInbox.isConfigured {
+                    if let remoteMessage {
                         if hasLocalNews { Divider() }
-                        LabeledContent("멤버들이 보탠 사진") {
-                            if isCheckingRemote {
-                                ProgressView()
-                            } else {
-                                Text(remoteMessage ?? String(localized: "확인했어요"))
-                            }
-                        }
+                        LabeledContent("멤버들이 보탠 사진", value: remoteMessage)
                     }
                 }
             }
@@ -218,7 +212,6 @@ struct EventDetailView: View {
     private func pollRemote(event: HostedEvent) async {
         guard RemoteInbox.isConfigured else { return }
         while !Task.isCancelled {
-            isCheckingRemote = true
             do {
                 // nil: another pass (app launch, background refresh) is already on it.
                 if let result = try await store.pullRemote(eventID: event.id) {
@@ -229,8 +222,9 @@ struct EventDetailView: View {
                         gallery.reload()
                     } else if result.failed > 0 {
                         remoteMessage = String(localized: "\(result.failed)개 실패")
-                    } else if remoteMessage == nil {
-                        remoteMessage = String(localized: "없어요")
+                    } else {
+                        // 새로 온 것도 실패도 없으면 전할 소식이 없다.
+                        remoteMessage = nil
                     }
                 }
             } catch {
@@ -239,7 +233,6 @@ struct EventDetailView: View {
                 NSLog("[moa] remote poll failed: \(error)")
                 #endif
             }
-            isCheckingRemote = false
             try? await Task.sleep(for: .seconds(30))
         }
     }

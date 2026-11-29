@@ -44,9 +44,6 @@ private struct ScanGuideView: View {
                     Text("호스트의 QR을 찍어 주세요")
                         .font(.title2.bold())
                         .multilineTextAlignment(.center)
-                    Text("사진을 받을 사람의 iPhone에 뜬 QR을 카메라로 찍으면, 여기서 바로 사진을 보낼 수 있어요.")
-                        .foregroundStyle(.secondary)
-                        .multilineTextAlignment(.center)
                 }
 
                 VStack(alignment: .leading, spacing: 16) {

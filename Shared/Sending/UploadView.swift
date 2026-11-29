@@ -2,7 +2,8 @@ import PhotosUI
 import SwiftUI
 
 /// Name, picker and what was sent. The App Clip and the app's "send photos" sheet both show it
-/// once they have the host's invitation.
+/// once they have the host's invitation. The album name and what sending does lead only for a
+/// guest: a member opens this from the album's own screen and has read it when joining.
 struct UploadView: View {
     @Environment(UploadModel.self) private var model
     @State private var isPicking = false
@@ -11,15 +12,17 @@ struct UploadView: View {
         @Bindable var model = model
 
         List {
-            Section {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text(model.eventName ?? "")
-                        .font(.title2.bold())
-                    Text("고른 사진과 동영상이 원본 그대로, 찍은 시각 그대로 앨범 멤버 모두의 사진 앱에 들어가요.")
-                        .font(.subheadline)
-                        .foregroundStyle(.secondary)
+            if case .guest = model.route {
+                Section {
+                    VStack(alignment: .leading, spacing: 8) {
+                        Text(model.eventName ?? "")
+                            .font(.title2.bold())
+                        Text("고른 사진과 동영상이 원본 그대로, 찍은 시각 그대로 앨범 멤버 모두의 사진 앱에 들어가요.")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
+                    }
+                    .padding(.vertical, 4)
                 }
-                .padding(.vertical, 4)
             }
 
             Section {
