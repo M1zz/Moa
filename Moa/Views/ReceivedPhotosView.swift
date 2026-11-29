@@ -14,16 +14,16 @@ struct ReceivedPhotosView: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
-            Text("받은 사진 \(assets.count)개")
-                .font(.headline)
-                .accessibilityAddTraits(.isHeader)
-
             if assets.isEmpty {
                 Text("아직 받은 사진이 없어요. QR을 보여주면 여기에 쌓여요.")
                     .font(.body)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
             } else {
+                Text("받은 사진 \(assets.count)개")
+                    .font(.headline)
+                    .accessibilityAddTraits(.isHeader)
+
                 LazyVGrid(columns: columns, spacing: 3) {
                     ForEach(Array(assets.enumerated()), id: \.element.localIdentifier) { index, asset in
                         Button {

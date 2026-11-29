@@ -238,21 +238,22 @@ struct EventDetailView: View {
     }
 }
 
-/// Who is in the album, by the names they chose.
+/// Who is in the album, by the names they chose. Nothing to show until someone has a name:
+/// the invite button right above already says how to get members.
 private struct MembersView: View {
     let names: [String]
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Label("멤버 \(names.count)명", systemImage: "person.2")
-                .font(.headline)
-            Text(names.isEmpty
-                 ? String(localized: "아직 이름을 알린 멤버가 없어요. 링크를 보내 초대해 보세요.")
-                 : names.joined(separator: ", "))
-                .foregroundStyle(.secondary)
+        if !names.isEmpty {
+            VStack(alignment: .leading, spacing: 6) {
+                Label("멤버 \(names.count)명", systemImage: "person.2")
+                    .font(.headline)
+                Text(names.joined(separator: ", "))
+                    .foregroundStyle(.secondary)
+            }
+            .frame(maxWidth: .infinity, alignment: .leading)
+            .accessibilityElement(children: .combine)
         }
-        .frame(maxWidth: .infinity, alignment: .leading)
-        .accessibilityElement(children: .combine)
     }
 }
 
