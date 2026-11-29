@@ -102,7 +102,7 @@ struct EventDetailView: View {
                 if !fold.isUnfolded {
                     Divider()
 
-                    ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:])
+                    ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name)
                         .id("photos")
                 }
             }

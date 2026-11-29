@@ -15,7 +15,7 @@ struct FoldEventPhotos: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                ReceivedPhotosView(assets: gallery.assets, uploaders: event?.uploaders ?? [:])
+                ReceivedPhotosView(assets: gallery.assets, uploaders: event?.uploaders ?? [:], albumName: event?.name ?? "")
                     .padding()
             }
             .navigationTitle(event?.name ?? "")
