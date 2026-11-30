@@ -11,6 +11,12 @@ struct JoinAlbumView: View {
     @Environment(EventStore.self) private var store
     @Environment(\.dismiss) private var dismiss
     @State private var invitation: DirectInvitation?
+
+    /// `invitation`: 이미 카메라로 찍어 온 QR 이면 찍는 단계를 건너뛴다.
+    init(invitation: DirectInvitation? = nil, onJoined: @escaping (String) -> Void) {
+        self.onJoined = onJoined
+        _invitation = State(initialValue: invitation)
+    }
     @State private var wrongCode = false
     @State private var name = MemberName.current
     @State private var isJoining = false
@@ -111,6 +117,10 @@ struct JoinAlbumView: View {
             errorMessage = error.localizedDescription
         }
     }
+}
+
+extension DirectInvitation: Identifiable {
+    var id: String { eventID }
 }
 
 /// 카메라로 앨범의 QR 을 읽는다. 기기 안에서 읽으니 네트워크가 필요 없다.

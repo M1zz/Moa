@@ -46,6 +46,12 @@ struct EventDetailView: View {
                     Task { await startReceiving(event) }
                 }
                 .onAppear { UIApplication.shared.isIdleTimerDisabled = !event.isJoined }
+                // 앨범 QR 을 찍어 들어왔으면 보낼 사진부터 고르게 한다.
+                .onChange(of: EventRouter.shared.addPhotosEventID, initial: true) { _, id in
+                    guard id == eventID else { return }
+                    EventRouter.shared.addPhotosEventID = nil
+                    isAdding = true
+                }
                 .onDisappear {
                     receiver.stop()
                     gallery.stop()

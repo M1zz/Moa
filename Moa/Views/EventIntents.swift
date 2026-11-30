@@ -18,6 +18,16 @@ final class EventRouter {
     var createRequest = 0
     /// 열어 달라는 이벤트. 목록 화면이 그 이벤트로 넘어가고 비운다.
     var openEventID: String?
+    /// 카메라로 찍은 앨범 QR. 앱이 깔려 있으면 iOS 가 App Clip 대신 앱을 이 링크로 연다.
+    /// 목록 화면이 그 앨범에 들어가(이미 멤버면 바로) 사진 보태기를 연다.
+    var scannedInvitation: DirectInvitation?
+    /// 열리자마자 사진 보태기를 띄울 앨범. 그 앨범 화면이 띄우고 비운다.
+    var addPhotosEventID: String?
+
+    func open(_ url: URL) {
+        guard let invitation = DirectInvitation(url: url) else { return }
+        scannedInvitation = invitation
+    }
 }
 
 struct NewEventIntent: AppIntent {

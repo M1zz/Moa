@@ -47,6 +47,8 @@ final class UploadModel {
     }
 
     private var invitation: DirectInvitation?
+    /// What each unsent item was picked from, kept so a failed one can be sent again.
+    private var jobs: [UUID: Job] = [:]
     let route: Route
     /// The app picks from the library so a photo it adds can join its own album without a copy.
     var picksFromLibrary: Bool { if case .member = route { true } else { false } }
@@ -73,18 +75,25 @@ final class UploadModel {
         nearby?.stop()
     }
 
-    var isUploading: Bool {
-        items.contains { item in
-            switch item.status {
+    var sendingItems: [UploadItem] {
+        items.filter {
+            switch $0.status {
             case .waiting, .preparing, .uploading, .uploadingRemotely: return true
             case .done, .failed: return false
             }
         }
     }
 
-    var doneCount: Int {
-        items.filter { if case .done = $0.status { return true } else { return false } }.count
+    var failedItems: [UploadItem] {
+        items.filter { if case .failed = $0.status { return true } else { return false } }
     }
+
+    var sentItems: [UploadItem] {
+        items.filter { if case .done = $0.status { return true } else { return false } }
+    }
+
+    var isUploading: Bool { !sendingItems.isEmpty }
+    var doneCount: Int { sentItems.count }
 
     // MARK: Invocation
 
@@ -139,14 +148,27 @@ final class UploadModel {
         guard let invitation, !results.isEmpty else { return }
 
         MemberName.set(uploaderName)
-        let trimmedName = MemberName.current
 
         let newItems = results.map { _ in UploadItem() }
         items.append(contentsOf: newItems)
 
         let jobs = zip(results, newItems).map { Job(provider: $0.itemProvider, assetIdentifier: $0.assetIdentifier, localID: $1.id) }
+        for job in jobs { self.jobs[job.localID] = job }
+        start(jobs, to: invitation)
+    }
+
+    /// Sends everything that failed once more, e.g. after getting back on the host's Wi-Fi.
+    func retryFailed() {
+        guard let invitation else { return }
+        let failed = failedItems.compactMap { jobs[$0.id] }
+        for job in failed { setStatus(.waiting, for: job.localID) }
+        start(failed, to: invitation)
+    }
+
+    private func start(_ jobs: [Job], to invitation: DirectInvitation) {
+        let name = MemberName.current
         Task {
-            await run(jobs, to: invitation, uploader: trimmedName.isEmpty ? nil : trimmedName)
+            await run(jobs, to: invitation, uploader: name.isEmpty ? nil : name)
         }
     }
 
@@ -175,6 +197,7 @@ final class UploadModel {
                 }
                 setStatus(.uploading, for: localID)
                 let record = try await send(media, uploader: uploader, to: invitation, localID: localID)
+                self.jobs[localID] = nil
                 onSent?(job.assetIdentifier, record)
             } catch {
                 setStatus(.failed(error.localizedDescription), for: localID)

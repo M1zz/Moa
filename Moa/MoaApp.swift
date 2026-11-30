@@ -30,6 +30,11 @@ struct MoaApp: App {
                 // 모든 사용자가 한 번은 감사를 받는다 (LeeoKit 3.46)
                 .leeoCelebrations(appName: MoaSpec.displayName)
                 .environment(store)
+                // 앱이 깔린 iPhone 으로 앨범 QR 을 찍으면 App Clip 대신 앱이 그 링크로 열린다.
+                .onContinueUserActivity(NSUserActivityTypeBrowsingWeb) { activity in
+                    if let url = activity.webpageURL { EventRouter.shared.open(url) }
+                }
+                .onOpenURL { EventRouter.shared.open($0) }
                 // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다.
                 .task { await MoaSpec.tipJar.startStandalone() }
                 .task { await store.reindex() }

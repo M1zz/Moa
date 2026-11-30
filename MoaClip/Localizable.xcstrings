@@ -140,6 +140,12 @@
             "state" : "translated",
             "value" : "%1$lld/%2$lld gönderildi"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld/%lld 보냄"
+          }
         }
       }
     },
@@ -281,6 +287,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld MB olduğu için yakında olmayan bir alıcıya gönderilemez. Aynı Wi-Fi ağında gönderin."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lldMB라서 멀리 있는 호스트에게는 보낼 수 없어요. 같은 Wi-Fi에서 보내 주세요."
           }
         }
       }
@@ -424,6 +436,12 @@
             "state" : "translated",
             "value" : "iCloud'un yanıtı anlaşılamadı. %@"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud 응답을 이해하지 못했어요. %@"
+          }
         }
       }
     },
@@ -565,6 +583,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "iCloud isteği reddetti (%1$lld). %2$@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "iCloud가 요청을 거절했어요 (%lld). %@"
           }
         }
       }
@@ -708,6 +732,12 @@
             "state" : "translated",
             "value" : "Yakında değil, iCloud ile gönderiliyor"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "가까이 없어서 iCloud로 보내는 중"
+          }
         }
       }
     },
@@ -849,6 +879,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Seçtiğiniz fotoğraf ve videolar orijinal kalitesiyle, çekildikleri saatle albümdeki tüm üyelerin Fotoğraflar uygulamasına gelir."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "고른 사진과 동영상이 원본 그대로, 찍은 시각 그대로 앨범 멤버 모두의 사진 앱에 들어가요."
           }
         }
       }
@@ -992,6 +1028,160 @@
             "state" : "translated",
             "value" : "Hepsi gönderilene kadar bu ekranı açık tutun."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다 보낼 때까지 이 화면을 켜 두세요."
+          }
+        }
+      }
+    },
+    "다시 보내기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Again"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send Again"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新发送"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "重新傳送"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "もう一度送信"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отправить снова"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volver a enviar"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Erneut senden"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Renvoyer"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Invia di nuovo"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Enviar novamente"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งอีกครั้ง"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gửi lại"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Odeslat znovu"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send igen"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Αποστολή ξανά"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lähetä uudelleen"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kirim Lagi"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Send på nytt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Verstuur opnieuw"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wyślij ponownie"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skicka igen"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yeniden Gönder"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "다시 보내기"
+          }
         }
       }
     },
@@ -1133,6 +1323,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Kapat"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "닫기"
           }
         }
       }
@@ -1276,6 +1472,12 @@
             "state" : "translated",
             "value" : "Bekliyor"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "대기 중"
+          }
         }
       }
     },
@@ -1417,6 +1619,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Hepsi gönderildi. Teşekkürler! Her üye uygulamayı açtığında kendi Fotoğraflar uygulamasına gelir."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "모두 보냈어요. 고마워요! 멤버들이 앱을 열면 각자의 사진 앱에 들어가요."
           }
         }
       }
@@ -1560,6 +1768,12 @@
             "state" : "translated",
             "value" : "Fotoğrafları toplayan kişi Botaejwo'da bir etkinlik açınca QR kod görünür."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "받는 사람이 보태줘 앱에서 이벤트를 열면 QR이 나와요."
+          }
         }
       }
     },
@@ -1701,6 +1915,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fotoğrafın şifresi çözülemedi. QR kod başka bir etkinliğe ait olabilir."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "받은 사진을 풀지 못했어요. QR이 다른 이벤트의 것일 수 있어요."
           }
         }
       }
@@ -1844,6 +2064,12 @@
             "state" : "translated",
             "value" : "Gönderirken bağlantı koptu."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보내는 도중 연결이 끊겼어요."
+          }
         }
       }
     },
@@ -1985,6 +2211,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Adınız"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보내는 사람"
           }
         }
       }
@@ -2128,6 +2360,160 @@
             "state" : "translated",
             "value" : "Gönderiliyor"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보내는 중"
+          }
+        }
+      }
+    },
+    "보내지 못함" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Sent"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Not Sent"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未发送"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "未傳送"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "送信できませんでした"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не отправлено"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "No enviadas"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nicht gesendet"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non envoyé"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Non inviati"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Não enviados"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ส่งไม่สำเร็จ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chưa gửi được"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Neodesláno"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikke sendt"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δεν στάλθηκαν"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ei lähetetty"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tidak Terkirim"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikke sendt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Niet verstuurd"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nie wysłano"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Inte skickade"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gönderilemedi"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보내지 못함"
+          }
         }
       }
     },
@@ -2269,6 +2655,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Gönderilen fotoğraf"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보낸 사진"
           }
         }
       }
@@ -2412,6 +2804,12 @@
             "state" : "translated",
             "value" : "Botaejwo"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "보태줘"
+          }
         }
       }
     },
@@ -2553,6 +2951,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fotoğraf ve Video Seç"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진·동영상 고르기"
           }
         }
       }
@@ -2696,6 +3100,12 @@
             "state" : "translated",
             "value" : "Fotoğrafları seçtiğinizde orijinalleri alıcının Fotoğraflar uygulamasına girer."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진을 고르면 원본 그대로 받는 사람의 사진 앱에 들어가요."
+          }
         }
       }
     },
@@ -2837,6 +3247,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Fotoğrafları toplayan kişinin iPhone'undaki QR kodu kamerayla okutun, buradan hemen fotoğraf gönderebilirsiniz."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "사진을 받을 사람의 iPhone에 뜬 QR을 카메라로 찍으면, 여기서 바로 사진을 보낼 수 있어요."
           }
         }
       }
@@ -2980,6 +3396,12 @@
             "state" : "translated",
             "value" : "Başarısız: %@"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "실패: %@"
+          }
         }
       }
     },
@@ -3121,6 +3543,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bitti"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료"
           }
         }
       }
@@ -3264,6 +3692,12 @@
             "state" : "translated",
             "value" : "Bitti (iCloud ile iletildi)"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "완료 (iCloud로 전달)"
+          }
         }
       }
     },
@@ -3405,6 +3839,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Uzaktan gönderme ayarlanmamış."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원거리 전송이 설정되지 않았어요."
           }
         }
       }
@@ -3548,6 +3988,12 @@
             "state" : "translated",
             "value" : "Orijinal hazırlanıyor"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "원본 준비 중"
+          }
         }
       }
     },
@@ -3689,6 +4135,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "O QR kodu bu iPhone'daki Kamera uygulamasıyla okutun."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 iPhone의 카메라 앱으로 그 QR을 찍어요."
           }
         }
       }
@@ -3832,6 +4284,12 @@
             "state" : "translated",
             "value" : "Bu bağlantıda etkinlik bilgisi yok. Alıcının ekranında şu an görünen QR kodu okutun."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이 링크에는 이벤트 정보가 없어요. 받는 사람 화면에 지금 떠 있는 QR을 찍어 주세요."
+          }
         }
       }
     },
@@ -3973,6 +4431,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Ad (isteğe bağlı)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "이름 (선택)"
           }
         }
       }
@@ -4116,6 +4580,12 @@
             "state" : "translated",
             "value" : "Geçersiz istek."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "잘못된 요청이에요."
+          }
         }
       }
     },
@@ -4257,6 +4727,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Bu biçim desteklenmiyor."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "지원하지 않는 형식이에요."
           }
         }
       }
@@ -4400,6 +4876,12 @@
             "state" : "translated",
             "value" : "Dosya yüklenemedi."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "파일을 불러오지 못했어요."
+          }
         }
       }
     },
@@ -4541,6 +5023,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alıcının iPhone'una bağlanılamadı. Aynı Wi-Fi ağında olduğunuzdan ve Yerel Ağ erişimine izin verildiğinden emin olun.%@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호스트 iPhone에 연결하지 못했어요. 같은 Wi-Fi인지, 로컬 네트워크 권한을 허용했는지 확인해 주세요.%@"
           }
         }
       }
@@ -4684,6 +5172,12 @@
             "state" : "translated",
             "value" : "Alıcının iPhone'u fotoğrafı kaydedemedi."
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호스트 iPhone이 사진을 저장하지 못했어요."
+          }
         }
       }
     },
@@ -4825,6 +5319,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alıcı kabul etmedi. QR kodu yeniden okutun."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호스트가 받지 않았어요. QR을 다시 찍어 주세요."
           }
         }
       }
@@ -4968,6 +5468,12 @@
             "state" : "translated",
             "value" : "Doğrudan Alıcıya Gönder"
           }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호스트에게 바로 보내기"
+          }
         }
       }
     },
@@ -5109,6 +5615,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "Alıcının QR Kodunu Okutun"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "호스트의 QR을 찍어 주세요"
           }
         }
       }

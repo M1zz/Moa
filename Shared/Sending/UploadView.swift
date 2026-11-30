@@ -46,27 +46,57 @@ struct UploadView: View {
                 .listRowBackground(Color.clear)
             }
 
-            if !model.items.isEmpty {
+            if !model.sendingItems.isEmpty {
                 Section {
-                    SentPhotosView(items: model.items)
-                        .listRowInsets(EdgeInsets())
-                        .listRowBackground(Color.clear)
+                    grid(model.sendingItems)
+                } header: {
+                    Text("보내는 중")
+                } footer: {
+                    Text("다 보낼 때까지 이 화면을 켜 두세요.")
+                }
+            }
+
+            if !model.failedItems.isEmpty {
+                Section {
+                    grid(model.failedItems)
+                    Button {
+                        model.retryFailed()
+                    } label: {
+                        Label("다시 보내기", systemImage: "arrow.clockwise")
+                            .frame(maxWidth: .infinity)
+                    }
+                    .buttonStyle(.bordered)
+                    .listRowInsets(EdgeInsets())
+                    .listRowBackground(Color.clear)
+                } header: {
+                    Text("보내지 못함")
+                }
+            }
+
+            if !model.sentItems.isEmpty {
+                Section {
+                    grid(model.sentItems)
                 } header: {
                     Text("\(model.doneCount)/\(model.items.count) 보냄")
                 } footer: {
-                    if model.isUploading {
-                        Text("다 보낼 때까지 이 화면을 켜 두세요.")
-                    } else if model.doneCount == model.items.count {
+                    if model.doneCount == model.items.count {
                         Text("모두 보냈어요. 고마워요! 멤버들이 앱을 열면 각자의 사진 앱에 들어가요.")
                     }
                 }
             }
         }
+        .animation(.default, value: model.items)
         .sheet(isPresented: $isPicking) {
             MediaPicker(library: model.picksFromLibrary ? .shared() : nil) { results in
                 model.upload(results)
             }
             .ignoresSafeArea()
         }
+    }
+
+    private func grid(_ items: [UploadModel.UploadItem]) -> some View {
+        SentPhotosView(items: items)
+            .listRowInsets(EdgeInsets())
+            .listRowBackground(Color.clear)
     }
 }

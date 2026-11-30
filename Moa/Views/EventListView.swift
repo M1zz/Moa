@@ -6,6 +6,8 @@ struct EventListView: View {
     @Environment(EventStore.self) private var store
     @State private var isCreating = false
     @State private var isJoining = false
+    /// 카메라로 찍어 온, 아직 들어가지 않은 앨범
+    @State private var scanned: DirectInvitation?
     /// Siri 로 들어온 새 모으기 (→ EventIntents.swift)
     @Bindable private var eventRouter = EventRouter.shared
     @State private var path: [String] = []
@@ -21,6 +23,11 @@ struct EventListView: View {
             FoldEventPhotos(eventID: path.last ?? store.events.first?.id)
                 .environment(\.foldLayout, .single)
         }
+    }
+
+    private func openToAddPhotos(_ eventID: String) {
+        eventRouter.addPhotosEventID = eventID
+        path = [eventID]
     }
 
     private var list: some View {
@@ -110,6 +117,19 @@ struct EventListView: View {
             }
             .sheet(isPresented: $isJoining) {
                 JoinAlbumView { id in path = [id] }
+            }
+            // 카메라로 찍은 앨범 QR: 이미 멤버면 바로, 아니면 참여를 확인한 뒤 사진 보태기까지 연다.
+            .onChange(of: eventRouter.scannedInvitation, initial: true) { _, invitation in
+                guard let invitation else { return }
+                eventRouter.scannedInvitation = nil
+                if store.event(id: invitation.eventID) != nil {
+                    openToAddPhotos(invitation.eventID)
+                } else {
+                    scanned = invitation
+                }
+            }
+            .sheet(item: $scanned) { invitation in
+                JoinAlbumView(invitation: invitation) { id in openToAddPhotos(id) }
             }
             .fullScreenCover(isPresented: $isShowingOnboarding) {
                 OnboardingView()
