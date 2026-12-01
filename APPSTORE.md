@@ -7,11 +7,11 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 
 ### 이름
 
-보태줘
+보태줘 - 단체 사진 공유
 
 ### 부제
 
-QR 하나로 모두의 사진 받기
+QR 하나로 원본 그대로 모으기
 
 ### 프로모션 텍스트
 
@@ -63,7 +63,7 @@ iCloud를 거쳐 온 사진은 이벤트 화면을 열면 사진 앱에 들어�
 
 ### 키워드
 
-사진공유,단체사진,행사사진,모임사진,결혼식,웨딩,하객,돌잔치,앨범,원본,라이브포토,사진전송,사진모으기,동호회,워크숍,여행,파티,스냅,앱클립,사진정리,졸업식,가족사진,캠핑
+행사사진,모임사진,결혼식,웨딩,하객,돌잔치,앨범,라이브포토,사진전송,사진받기,동호회,워크숍,여행,파티,스냅,앱클립,졸업식,가족사진,캠핑,스몰웨딩,동창회,야유회,수학여행,세미나
 
 ### 지원 URL
 
@@ -283,7 +283,7 @@ HEIC 照片、实况照片和视频都不经压缩，原样接收。
 
 ### 키워드
 
-分享,合影,婚礼,聚会,生日,相册,原图,实况,视频,传图,旅行,同学会,社团,毕业典礼,露营,宴会,整理,家庭,团建,宾客,快拍,发送,接收,工作坊,派对,图片,摄影,聚餐,出游,朋友
+分享,合影,婚礼,聚会,生日,相册,原图,实况,视频,传图,旅行,同学会,社团,毕业典礼,露营,宴会,整理,家庭,团建,宾客,快拍,接收,工作坊,派对,图片,摄影,聚餐,出游,朋友,年会,周岁,婚宴
 
 ### 지원 URL
 
@@ -356,7 +356,7 @@ HEIC 照片、實況照片和影片都不經壓縮，原樣接收。
 
 ### 키워드
 
-分享,合照,婚禮,聚會,生日,相簿,原圖,實況,影片,傳圖,旅行,同學會,社團,畢業典禮,露營,宴會,整理,家庭,團建,賓客,快拍,傳送,接收,工作坊,派對,圖片,攝影,聚餐,出遊,朋友
+分享,合照,婚禮,聚會,生日,相簿,原圖,實況,影片,傳圖,旅行,同學會,社團,畢業典禮,露營,宴會,整理,家庭,團建,賓客,快拍,接收,工作坊,派對,圖片,攝影,聚餐,出遊,朋友,尾牙,週歲,喜宴
 
 ### 지원 URL
 
@@ -429,7 +429,7 @@ iCloud経由で届いた写真は、イベント画面を開くと写真アプ�
 
 ### 키워드
 
-共有,集合写真,結婚式,二次会,誕生日,同窓会,アルバム,画質,原本,ライブフォト,動画,送信,旅行,サークル,ワークショップ,パーティー,スナップ,ゲスト,家族,卒業式,キャンプ,整理,思い出
+共有,集合写真,結婚式,二次会,誕生日,同窓会,アルバム,原本,ライブフォト,動画,送信,旅行,サークル,ワークショップ,パーティー,スナップ,ゲスト,家族,卒業式,キャンプ,整理,思い出,イベント
 
 ### 지원 URL
 
@@ -503,7 +503,7 @@ QR-код создаётся заново при каждом открытии �
 
 ### 키워드
 
-свадьба,вечеринка,праздник,мероприятие,гости,альбом,оригинал,видео,поездка,корпоратив,выпускной,лайв
+свадьба,вечеринка,праздник,мероприятие,альбом,видео,поездка,корпоратив,выпускной,снимки,фотографии
 
 ### 지원 URL
 
@@ -651,7 +651,7 @@ Fotos, die über iCloud kommen, werden beim Öffnen des Events hinzugefügt.
 
 ### 키워드
 
-Hochzeit,Party,Feier,Gäste,Album,Geburtstag,Reise,Video,Teilen,Gruppe,Übertragen,Familie,Freunde
+Hochzeit,Party,Feier,Gäste,Album,Geburtstag,Bilder,Event,Teilen,Gruppenfoto,Reise,Video,Taufe,Kamera
 
 ### 지원 URL
 
@@ -725,7 +725,7 @@ Les photos passées par iCloud sont ajoutées quand vous ouvrez l’événement.
 
 ### 키워드
 
-mariage,fête,soirée,invités,album,anniversaire,voyage,vidéo,partage,groupe,transfert,famille,amis
+mariage,fête,soirée,invités,album,anniversaire,partage,images,voyage,vidéo,groupe,transfert,famille
 
 ### 지원 URL
 
@@ -799,7 +799,7 @@ Le foto arrivate tramite iCloud vengono aggiunte a Foto quando apri l'evento.
 
 ### 키워드
 
-matrimonio,festa,compleanno,invitati,album,condividere,immagini,video,viaggio,evento,laurea,live
+matrimonio,festa,compleanno,invitati,album,condividere,immagini,video,viaggio,evento,laurea,gita
 
 ### 지원 URL
 
@@ -947,7 +947,7 @@ QR ใหม่จะถูกสร้างทุกครั้งที่�
 
 ### 키워드
 
-งานแต่ง,ปาร์ตี้,วันเกิด,แขก,อัลบั้ม,แชร์,ภาพถ่าย,วิดีโอ,ไลฟ์,ท่องเที่ยว,รียูเนียน,รับปริญญา,ส่งภาพ
+งานแต่ง,ปาร์ตี้,วันเกิด,แขก,อัลบั้ม,แชร์,ภาพถ่าย,วิดีโอ,ท่องเที่ยว,รับปริญญา,ส่งภาพ,รูปหมู่,ทริป
 
 ### 지원 URL
 
@@ -1021,7 +1021,7 @@ Mỗi lần bạn mở sự kiện, một mã QR mới sẽ được tạo.
 
 ### 키워드
 
-cưới,tiệc,sinh,nhật,khách,mời,album,video,chia,sẻ,live,họp,mặt,tốt,nghiệp,du,lịch,camera,clip
+cưới,tiệc,sinh,nhật,khách,mời,album,video,chia,sẻ,hình,chụp,nhóm,gia,đình,họp,mặt,tốt,nghiệp,du,lịch
 
 ### 지원 URL
 
@@ -1243,7 +1243,7 @@ Botaejwo: Φωτό εκδηλώσεων
 
 ### 키워드
 
-γάμος,πάρτι,καλεσμένοι,άλμπουμ,γενέθλια,ταξίδι,κάμερα,βίντεο,οικογένεια,διακοπές,βάπτιση,live
+γάμος,πάρτι,καλεσμένοι,άλμπουμ,γενέθλια,ταξίδι,βίντεο,βάπτιση,γιορτή,φίλοι,εικόνες,οικογένεια,κάμερα
 
 ### 지원 URL
 
@@ -1687,7 +1687,7 @@ Bilder som skickats via iCloud läggs till när du öppnar eventet.
 
 ### 키워드
 
-bröllop,fest,födelsedag,event,dela,bilder,gäster,album,samla,live,kamera,resa,studenten,kalas,minnen
+bröllop,fest,födelsedag,event,dela,bilder,gäster,album,kalas,studenten,minnen,resa,kamera,live,dop
 
 ### 지원 URL
 
