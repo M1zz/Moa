@@ -1629,150 +1629,150 @@
         }
       }
     },
-    "받는 사람이 보태줘 앱에서 이벤트를 열면 QR이 나와요." : {
+    "받는 사람이 보내죠 앱에서 이벤트를 열면 QR이 나와요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The person collecting photos opens an event in Botaejwo to show a QR code."
+            "value" : "The person collecting photos opens an event in SendMe to show a QR code."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Whoever is collecting the photos opens an event in Botaejwo to show a QR code."
+            "value" : "Whoever is collecting the photos opens an event in SendMe to show a QR code."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收照片的人在 Botaejwo 中打开活动，就会显示二维码。"
+            "value" : "接收照片的人在 SendMe 中打开活动，就会显示二维码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收照片的人在 Botaejwo 中開啟活動，就會顯示 QR Code。"
+            "value" : "接收照片的人在 SendMe 中開啟活動，就會顯示 QR Code。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "受け取る人がボテジョでイベントを開くと、QRが表示されます。"
+            "value" : "受け取る人がSendMeでイベントを開くと、QRが表示されます。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы показать QR-код, тот, кто собирает фото, открывает событие в приложении Botaejwo."
+            "value" : "Чтобы показать QR-код, тот, кто собирает фото, открывает событие в приложении SendMe."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quien recoge las fotos abre un evento en Botaejwo para mostrar un código QR."
+            "value" : "Quien recoge las fotos abre un evento en SendMe para mostrar un código QR."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wer die Fotos sammelt, öffnet in Botaejwo ein Event, um den QR-Code zu zeigen."
+            "value" : "Wer die Fotos sammelt, öffnet in SendMe ein Event, um den QR-Code zu zeigen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La personne qui collecte les photos ouvre un événement dans Botaejwo pour afficher un QR code."
+            "value" : "La personne qui collecte les photos ouvre un événement dans SendMe pour afficher un QR code."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chi raccoglie le foto apre un evento in Botaejwo per mostrare il QR."
+            "value" : "Chi raccoglie le foto apre un evento in SendMe per mostrare il QR."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quem está reunindo as fotos abre um evento no Botaejwo para mostrar o QR."
+            "value" : "Quem está reunindo as fotos abre um evento no SendMe para mostrar o QR."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ผู้รวบรวมรูปเปิดอีเวนต์ใน Botaejwo เพื่อแสดง QR"
+            "value" : "ผู้รวบรวมรูปเปิดอีเวนต์ใน SendMe เพื่อแสดง QR"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Người gom ảnh mở sự kiện trong Botaejwo để hiện mã QR."
+            "value" : "Người gom ảnh mở sự kiện trong SendMe để hiện mã QR."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kdo fotky sbírá, otevře v aplikaci Botaejwo událost, na které se zobrazí QR kód."
+            "value" : "Kdo fotky sbírá, otevře v aplikaci SendMe událost, na které se zobrazí QR kód."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den, der samler billederne, åbner en begivenhed i Botaejwo for at vise en QR-kode."
+            "value" : "Den, der samler billederne, åbner en begivenhed i SendMe for at vise en QR-kode."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όποιος μαζεύει τις φωτογραφίες ανοίγει μια εκδήλωση στο Botaejwo για να δείξει ένα QR."
+            "value" : "Όποιος μαζεύει τις φωτογραφίες ανοίγει μια εκδήλωση στο SendMe για να δείξει ένα QR."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuvia keräävä avaa Botaejwo-sovelluksessa tapahtuman, jolloin QR-koodi tulee näkyviin."
+            "value" : "Kuvia keräävä avaa SendMe-sovelluksessa tapahtuman, jolloin QR-koodi tulee näkyviin."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Penerima foto membuka acara di Botaejwo untuk menampilkan QR."
+            "value" : "Penerima foto membuka acara di SendMe untuk menampilkan QR."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den som samler bildene, åpner et arrangement i Botaejwo for å vise en QR-kode."
+            "value" : "Den som samler bildene, åpner et arrangement i SendMe for å vise en QR-kode."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wie de foto's verzamelt, opent een evenement in Botaejwo om een QR-code te tonen."
+            "value" : "Wie de foto's verzamelt, opent een evenement in SendMe om een QR-code te tonen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Osoba zbierająca zdjęcia otwiera wydarzenie w aplikacji Botaejwo, a wtedy pojawia się kod QR."
+            "value" : "Osoba zbierająca zdjęcia otwiera wydarzenie w aplikacji SendMe, a wtedy pojawia się kod QR."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Den som samlar bilderna öppnar ett event i Botaejwo för att visa en QR-kod."
+            "value" : "Den som samlar bilderna öppnar ett event i SendMe för att visa en QR-kod."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğrafları toplayan kişi Botaejwo'da bir etkinlik açınca QR kod görünür."
+            "value" : "Fotoğrafları toplayan kişi SendMe'de bir etkinlik açınca QR kod görünür."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "받는 사람이 보태줘 앱에서 이벤트를 열면 QR이 나와요."
+            "value" : "받는 사람이 보내죠 앱에서 이벤트를 열면 QR이 나와요."
           }
         }
       }
@@ -2665,150 +2665,150 @@
         }
       }
     },
-    "보태줘" : {
+    "보내죠" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ボテジョ"
+            "value" : "SendMe"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "보태줘"
+            "value" : "보내죠"
           }
         }
       }

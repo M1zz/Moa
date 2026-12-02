@@ -336,7 +336,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Moa-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = Botaejwo;
+				INFOPLIST_KEY_CFBundleDisplayName = SendMe;
 				INFOPLIST_KEY_NSCameraUsageDescription = "다른 사람의 이벤트 QR을 찍어 사진을 보내기 위해 필요해요.";
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "근처 사람과 사진을 바로 주고받기 위해 필요해요.";
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "게스트가 보낸 사진을 사진 앱에 넣기 위해 필요해요.";
@@ -372,7 +372,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/Moa-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = Botaejwo;
+				INFOPLIST_KEY_CFBundleDisplayName = SendMe;
 				INFOPLIST_KEY_NSCameraUsageDescription = "다른 사람의 이벤트 QR을 찍어 사진을 보내기 위해 필요해요.";
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "근처 사람과 사진을 바로 주고받기 위해 필요해요.";
 				INFOPLIST_KEY_NSPhotoLibraryAddUsageDescription = "게스트가 보낸 사진을 사진 앱에 넣기 위해 필요해요.";
@@ -408,7 +408,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/MoaClip-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = Botaejwo;
+				INFOPLIST_KEY_CFBundleDisplayName = SendMe;
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "같은 Wi-Fi에 있는 호스트의 iPhone으로 사진을 바로 보내기 위해 필요해요.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -441,7 +441,7 @@
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = "Config/MoaClip-Info.plist";
-				INFOPLIST_KEY_CFBundleDisplayName = Botaejwo;
+				INFOPLIST_KEY_CFBundleDisplayName = SendMe;
 				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "같은 Wi-Fi에 있는 호스트의 iPhone으로 사진을 바로 보내기 위해 필요해요.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;

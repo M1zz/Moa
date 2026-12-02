@@ -137,7 +137,7 @@ private struct ScanInvitationView: View {
                 ContentUnavailableView {
                     Label("카메라를 쓸 수 없어요", systemImage: "camera")
                 } description: {
-                    Text("설정에서 보태줘의 카메라 접근을 허용해 주세요.")
+                    Text("설정에서 보내죠의 카메라 접근을 허용해 주세요.")
                 } actions: {
                     if let url = URL(string: UIApplication.openSettingsURLString) {
                         Link("설정 열기", destination: url)
@@ -150,7 +150,7 @@ private struct ScanInvitationView: View {
                 .clipShape(RoundedRectangle(cornerRadius: 20, style: .continuous))
                 .accessibilityLabel("QR 스캐너")
 
-                Text(wrongCode ? "보태줘 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요."
+                Text(wrongCode ? "보내죠 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요."
                                : "멤버의 앨범 화면에 뜬 QR을 찍거나, 받은 링크를 붙여 넣으세요.")
                     .font(.headline)
                     .multilineTextAlignment(.center)

@@ -21,7 +21,10 @@ struct FoldEventPhotos: View {
             .navigationTitle(event?.name ?? "")
             .navigationBarTitleDisplayMode(.inline)
         }
-        .task(id: event?.albumIdentifier) { gallery.start(albumIdentifier: event?.albumIdentifier) }
+        .task(id: event?.id) {
+            gallery.start(albumIdentifier: event?.albumIdentifier, assetIDs: event?.receivedAssetIDs)
+        }
+        .onChange(of: event?.receivedAssetIDs) { _, ids in gallery.update(assetIDs: ids) }
         .onDisappear { gallery.stop() }
     }
 }

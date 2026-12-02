@@ -16,7 +16,7 @@ struct ClipRootView: View {
                     UploadView()
                 }
             }
-            .navigationTitle("보태줘")
+            .navigationTitle("보내죠")
             .navigationBarTitleDisplayMode(.inline)
         }
         .onChange(of: model.doneCount) { _, done in
@@ -47,7 +47,7 @@ private struct ScanGuideView: View {
                 }
 
                 VStack(alignment: .leading, spacing: 16) {
-                    step(1, "받는 사람이 보태줘 앱에서 이벤트를 열면 QR이 나와요.")
+                    step(1, "받는 사람이 보내죠 앱에서 이벤트를 열면 QR이 나와요.")
                     step(2, "이 iPhone의 카메라 앱으로 그 QR을 찍어요.")
                     step(3, "사진을 고르면 원본 그대로 받는 사람의 사진 앱에 들어가요.")
                 }

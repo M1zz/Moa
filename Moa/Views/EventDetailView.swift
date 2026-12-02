@@ -28,7 +28,7 @@ struct EventDetailView: View {
                     receiver.onShared = { [store] record in
                         store.markSynced(record, eventID: eventID)
                     }
-                    gallery.start(albumIdentifier: event.albumIdentifier)
+                    gallery.start(albumIdentifier: event.albumIdentifier, assetIDs: event.receivedAssetIDs)
                     if !event.isJoined { await startReceiving(event) }
                     // 앱을 닫은 뒤 멤버들이 보탠 사진을 가져와 알려 줄 수 있게 (→ RemoteRefresh)
                     await RemoteRefresh.askForNotifications()
@@ -45,6 +45,7 @@ struct EventDetailView: View {
                     receiver.stop()
                     Task { await startReceiving(event) }
                 }
+                .onChange(of: event.receivedAssetIDs) { _, ids in gallery.update(assetIDs: ids) }
                 .onAppear { UIApplication.shared.isIdleTimerDisabled = !event.isJoined }
                 // 앨범 QR 을 찍어 들어왔으면 보낼 사진부터 고르게 한다.
                 .onChange(of: EventRouter.shared.addPhotosEventID, initial: true) { _, id in
@@ -94,7 +95,7 @@ struct EventDetailView: View {
                 Button {
                     isAdding = true
                 } label: {
-                    Label("사진 보태기", systemImage: "plus.square.on.square")
+                    Label("사진 보내기", systemImage: "plus.square.on.square")
                         .font(.headline)
                         .frame(maxWidth: 360)
                 }
@@ -178,7 +179,7 @@ struct EventDetailView: View {
                 .font(.headline)
             ShareLink(item: invitation.url,
                       subject: Text(invitation.name ?? ""),
-                      message: Text("보태줘 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
+                      message: Text("보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
                 Label("초대 링크 보내기", systemImage: "link")
             }
             .buttonStyle(.bordered)
@@ -283,7 +284,7 @@ private struct AddPhotosSheet: View {
         NavigationStack {
             UploadView()
                 .environment(model)
-                .navigationTitle("사진 보태기")
+                .navigationTitle("사진 보내기")
                 .navigationBarTitleDisplayMode(.inline)
                 .toolbar {
                     ToolbarItem(placement: .cancellationAction) {

@@ -1,5 +1,151 @@
 # 릴리즈 노트
 
+## 2026.49.2
+
+### 앱스토어 (한국어)
+
+앱 이름이 보내죠로 바뀌었어요
+사진을 고를 때 사진 앱처럼 손가락으로 쓸어 여러 장을 한 번에 골라요
+앨범을 만들 때 사진 앱에 앨범을 따로 만들지 고를 수 있어요
+
+### App Store (English)
+
+Botaejwo is now called SendMe
+Swipe across photos to pick many at once, just like in Photos
+Choose whether received photos also get their own album
+
+### App Store (en-GB)
+
+Botaejwo is now called SendMe
+Swipe across photos to pick lots at once, just like in Photos
+Choose whether received photos also get their own album
+
+### 앱스토어 (중국어 간체) (zh-Hans)
+
+Botaejwo 现已更名为 SendMe
+选照片时可像在“照片”App 中一样滑动一次选多张
+创建活动时可选择是否把收到的照片另存为相册
+
+### 앱스토어 (중국어 번체) (zh-Hant)
+
+Botaejwo 現已更名為 SendMe
+選照片時可像在「照片」App 中一樣滑動一次選多張
+建立活動時可選擇是否把收到的照片另存成相簿
+
+### 앱스토어 (일본어) (ja)
+
+ボテジョはSendMeに名前が変わりました
+写真アプリのように指でなぞって何枚もまとめて選べます
+イベント作成時に受け取った写真をアルバムにまとめるか選べます
+
+### 앱스토어 (러시아어) (ru)
+
+Botaejwo теперь называется SendMe
+Выбирайте сразу много фото свайпом, как в приложении «Фото»
+Решайте, собирать ли полученные фото в отдельный альбом
+
+### 앱스토어 (스페인어) (es)
+
+Botaejwo ahora se llama SendMe
+Desliza sobre las fotos para elegir varias a la vez, como en Fotos
+Elige si las fotos recibidas también van a su propio álbum
+
+### 앱스토어 (독일어) (de)
+
+Botaejwo heißt jetzt SendMe
+Wische über Fotos, um viele auf einmal auszuwählen, wie in Fotos
+Lege fest, ob empfangene Fotos zusätzlich ein eigenes Album bekommen
+
+### 앱스토어 (프랑스어) (fr)
+
+Botaejwo s’appelle désormais SendMe
+Balayez les photos pour en choisir plusieurs d’un coup, comme dans Photos
+Choisissez si les photos reçues ont aussi leur propre album
+
+### 앱스토어 (이탈리아어) (it)
+
+Botaejwo ora si chiama SendMe
+Scorri sulle foto per sceglierne tante insieme, come in Foto
+Scegli se raccogliere le foto ricevute anche in un album dedicato
+
+### 앱스토어 (포르투갈어 브라질) (pt-BR)
+
+O Botaejwo agora se chama SendMe
+Deslize sobre as fotos para escolher várias de uma vez, como no Fotos
+Escolha se as fotos recebidas também ganham um álbum próprio
+
+### 앱스토어 (태국어) (th)
+
+Botaejwo เปลี่ยนชื่อเป็น SendMe แล้ว
+ปัดผ่านรูปเพื่อเลือกหลายรูปพร้อมกันได้เหมือนในแอปรูปภาพ
+เลือกได้ว่าจะรวมรูปที่ได้รับไว้ในอัลบั้มแยกหรือไม่
+
+### 앱스토어 (베트남어) (vi)
+
+Botaejwo nay đã đổi tên thành SendMe
+Vuốt qua ảnh để chọn nhiều ảnh cùng lúc như trong ứng dụng Ảnh
+Chọn có gom ảnh nhận được vào album riêng hay không
+
+### 앱스토어 (체코어) (cs)
+
+Botaejwo se teď jmenuje SendMe
+Přejetím přes fotky jich vyberete víc najednou, stejně jako ve Fotkách
+Vyberte, jestli přijaté fotky dostanou i vlastní album
+
+### 앱스토어 (덴마크어) (da)
+
+Botaejwo hedder nu SendMe
+Stryg hen over billeder for at vælge mange på én gang, som i Fotos
+Vælg, om modtagne billeder også skal have deres eget album
+
+### 앱스토어 (그리스어) (el)
+
+Το Botaejwo λέγεται πλέον SendMe
+Σύρετε πάνω στις φωτογραφίες για να επιλέξετε πολλές μαζί, όπως στις Φωτογραφίες
+Επιλέξτε αν οι ληφθείσες φωτογραφίες θα μπαίνουν και σε δικό τους άλμπουμ
+
+### 앱스토어 (핀란드어) (fi)
+
+Botaejwo on nyt nimeltään SendMe
+Valitse monta kuvaa kerralla pyyhkäisemällä, kuten Kuvat-apissa
+Valitse, kerätäänkö vastaanotetut kuvat myös omaan albumiinsa
+
+### 앱스토어 (인도네시아어) (id)
+
+Botaejwo kini bernama SendMe
+Usap foto untuk memilih banyak sekaligus, seperti di app Foto
+Pilih apakah foto yang diterima juga dikumpulkan di album sendiri
+
+### 앱스토어 (노르웨이어(보크말)) (nb)
+
+Botaejwo heter nå SendMe
+Sveip over bilder for å velge mange samtidig, som i Bilder
+Velg om mottatte bilder også skal få sitt eget album
+
+### 앱스토어 (네덜란드어) (nl)
+
+Botaejwo heet nu SendMe
+Veeg over foto's om er veel tegelijk te kiezen, net als in Foto's
+Kies of ontvangen foto's ook een eigen album krijgen
+
+### 앱스토어 (폴란드어) (pl)
+
+Botaejwo nazywa się teraz SendMe
+Przesuń palcem po zdjęciach, by wybrać wiele naraz, jak w aplikacji Zdjęcia
+Wybierz, czy odebrane zdjęcia mają trafiać też do osobnego albumu
+
+### 앱스토어 (스웨덴어) (sv)
+
+Botaejwo heter nu SendMe
+Svep över bilder för att välja många på en gång, precis som i Bilder
+Välj om mottagna bilder också ska få ett eget album
+
+### 앱스토어 (튀르키예어) (tr)
+
+Botaejwo'nun yeni adı SendMe
+Fotoğraflar'daki gibi parmağınızı kaydırarak birden çok fotoğraf seçin
+Alınan fotoğrafların ayrı bir albümde de toplanıp toplanmayacağını seçin
+
 ## 2026.49.1
 
 ### 앱스토어 (한국어)

@@ -12,7 +12,7 @@ import Foundation
 import LeeoKit
 
 enum MoaSpec: LeeoAppSpec {
-    static let appName = "보태줘"
+    static let appName = "보내죠"
     static let developerEmail = "leeo@kakao.com"
 
     /// 공용 피드백 허브(FeedbackHub)로 수집 — appIdentifier(번들 ID)로 앱을 구분한다.

@@ -6,6 +6,8 @@ struct CreateEventView: View {
 
     @State private var name = ""
     @State private var memberName = MemberName.current
+    /// Remembers the last choice for the next album.
+    @AppStorage("createEvent.makesAlbum") private var makesAlbum = true
     @State private var isSubmitting = false
     @State private var errorMessage: String?
 
@@ -17,8 +19,22 @@ struct CreateEventView: View {
                         .submitLabel(.done)
                 } header: {
                     Text("앨범 이름")
+                }
+
+                Section {
+                    Toggle("사진 앱에 앨범 따로 만들기", isOn: $makesAlbum)
+                } header: {
+                    Text("받은 사진 저장")
+                        .font(.body)
                 } footer: {
-                    Text("사진 앱에 같은 이름의 앨범이 만들어져요. 멤버가 참여하면 그 사람의 사진 앱에도 생겨요.")
+                    Group {
+                        if makesAlbum {
+                            Text("받은 사진이 찍은 날짜 자리에 들어가고, 사진 앱에 같은 이름의 앨범으로도 모여요.")
+                        } else {
+                            Text("앨범 없이 사진 앱 보관함의 찍은 날짜 자리에 바로 들어가요.")
+                        }
+                    }
+                    .font(.body)
                 }
 
                 Section {
@@ -69,7 +85,7 @@ struct CreateEventView: View {
         defer { isSubmitting = false }
         MemberName.set(memberName)
         do {
-            _ = try await store.createEvent(name: trimmedName)
+            _ = try await store.createEvent(name: trimmedName, makesAlbum: makesAlbum)
             dismiss()
         } catch {
             errorMessage = error.localizedDescription

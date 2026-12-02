@@ -1,4 +1,4 @@
-# 보태줘 — App Store 페이지
+# 보내죠 — App Store 페이지
 
 DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 채운다.
 적지 않은 칸은 건드리지 않는다 (빈 줄로 두면 기존 문구가 그대로 남는다).
@@ -7,7 +7,7 @@ DeployBar 가 이 파일을 읽어 App Store Connect 의 스토어 페이지를 
 
 ### 이름
 
-보태줘 - 단체 사진 공유
+보내죠 - 단체 사진 공유
 
 ### 부제
 
@@ -19,10 +19,10 @@ QR 하나로 원본 그대로 모으기
 
 ### 설명
 
-보태줘는 모임에서 찍은 사진을 QR 하나로 그 자리에서 모으는 앱입니다.
+보내죠는 모임에서 찍은 사진을 QR 하나로 그 자리에서 모으는 앱입니다.
 보내는 사람은 앱을 설치할 필요 없이 카메라로 QR만 찍으면 됩니다.
 
-행사가 끝나면 사진을 주고받는 일이 늘 숙제로 남습니다. 단체 대화방에 올린 사진은 화질이 떨어지고 찍은 날짜도 사라집니다. 보태줘는 이 과정을 한 번에 끝냅니다.
+행사가 끝나면 사진을 주고받는 일이 늘 숙제로 남습니다. 단체 대화방에 올린 사진은 화질이 떨어지고 찍은 날짜도 사라집니다. 보내죠는 이 과정을 한 번에 끝냅니다.
 
 이렇게 씁니다
 
@@ -81,7 +81,7 @@ https://m1zz.github.io/moa/
 
 ### 이름
 
-Botaejwo: Group Photo Drop
+SendMe: Group Photo Drop
 
 ### 부제
 
@@ -93,10 +93,10 @@ Stop chasing everyone for photos after the party. Show a QR code and guests send
 
 ### 설명
 
-Botaejwo gathers everyone's photos from your event with a single QR code.
+SendMe gathers everyone's photos from your event with a single QR code.
 Guests just scan it with their camera. There's nothing for them to install.
 
-Getting photos back after a get-together is always a chore. Group chats shrink them and strip the date they were taken. Botaejwo takes care of it in one step.
+Getting photos back after a get-together is always a chore. Group chats shrink them and strip the date they were taken. SendMe takes care of it in one step.
 
 How it works
 
@@ -155,7 +155,7 @@ https://m1zz.github.io/moa/en/
 
 ### 이름
 
-Botaejwo: Gather Group Photos
+SendMe: Gather Group Photos
 
 ### 부제
 
@@ -167,10 +167,10 @@ Stop chasing everyone for photos after the party. Show a QR code and guests send
 
 ### 설명
 
-Botaejwo collects everyone's photos from your event with a single QR code.
+SendMe collects everyone's photos from your event with a single QR code.
 Guests simply scan it with their camera. There's nothing for them to install.
 
-Getting photos back after a get-together is always a chore. Group chats squash them and wipe the date they were taken. Botaejwo sorts it all out in one go.
+Getting photos back after a get-together is always a chore. Group chats squash them and wipe the date they were taken. SendMe sorts it all out in one go.
 
 How it works
 Create an event and show its QR code.
@@ -228,7 +228,7 @@ https://m1zz.github.io/moa/en/
 
 ### 이름
 
-Botaejwo：扫码收齐活动照片
+SendMe：扫码收齐活动照片
 
 ### 부제
 
@@ -240,10 +240,10 @@ Botaejwo：扫码收齐活动照片
 
 ### 설명
 
-Botaejwo 是一款用一个二维码就能当场收集聚会照片的 App。
+SendMe 是一款用一个二维码就能当场收集聚会照片的 App。
 发送照片的人无需安装 App，用相机扫一下二维码即可。
 
-活动结束后，互相传照片总是个麻烦事。发到群聊里的照片画质会下降，拍摄日期也会丢失。Botaejwo 一步就能解决。
+活动结束后，互相传照片总是个麻烦事。发到群聊里的照片画质会下降，拍摄日期也会丢失。SendMe 一步就能解决。
 
 使用方法
 创建活动，并在屏幕上显示二维码。
@@ -301,7 +301,7 @@ https://m1zz.github.io/moa/zh-hans/
 
 ### 이름
 
-Botaejwo：掃 QR 收齊活動照片
+SendMe：掃 QR 收齊活動照片
 
 ### 부제
 
@@ -313,10 +313,10 @@ Botaejwo：掃 QR 收齊活動照片
 
 ### 설명
 
-Botaejwo 是一款用一個 QR Code 就能當場收集聚會照片的 App。
+SendMe 是一款用一個 QR Code 就能當場收集聚會照片的 App。
 傳送照片的人不必安裝 App，用相機掃描 QR Code 即可。
 
-活動結束後，互相傳照片總是件麻煩事。傳到群組聊天室的照片畫質會變差，拍攝日期也會消失。Botaejwo 一個步驟就能解決。
+活動結束後，互相傳照片總是件麻煩事。傳到群組聊天室的照片畫質會變差，拍攝日期也會消失。SendMe 一個步驟就能解決。
 
 使用方式
 建立活動，並在螢幕上顯示 QR Code。
@@ -374,7 +374,7 @@ https://m1zz.github.io/moa/zh-hant/
 
 ### 이름
 
-ボテジョ: 写真をQRで集める
+SendMe: 写真をQRで集める
 
 ### 부제
 
@@ -386,10 +386,10 @@ https://m1zz.github.io/moa/zh-hant/
 
 ### 설명
 
-ボテジョは、イベントで撮った写真をQR一つでその場で集めるアプリです。
+SendMeは、イベントで撮った写真をQR一つでその場で集めるアプリです。
 送る人はアプリをインストールする必要はなく、カメラでQRを読み取るだけです。
 
-イベントのあと、写真のやり取りはいつも宿題になりがちです。グループチャットに投稿した写真は画質が落ち、撮影した日付も失われます。ボテジョなら、この手間が一度で片づきます。
+イベントのあと、写真のやり取りはいつも宿題になりがちです。グループチャットに投稿した写真は画質が落ち、撮影した日付も失われます。SendMeなら、この手間が一度で片づきます。
 
 使い方
 イベントを作成して、画面にQRを表示します。
@@ -447,7 +447,7 @@ https://m1zz.github.io/moa/ja/
 
 ### 이름
 
-Botaejwo: сбор фото с гостей
+SendMe: сбор фото с гостей
 
 ### 부제
 
@@ -459,10 +459,10 @@ Botaejwo: сбор фото с гостей
 
 ### 설명
 
-Botaejwo собирает фото со всего вашего мероприятия с помощью одного QR-кода.
+SendMe собирает фото со всего вашего мероприятия с помощью одного QR-кода.
 Гостям достаточно отсканировать его камерой. Ничего устанавливать не нужно.
 
-После встречи собрать снимки у всех — вечная морока. В общих чатах фото теряют качество и дату съёмки. Botaejwo решает всё за один шаг.
+После встречи собрать снимки у всех — вечная морока. В общих чатах фото теряют качество и дату съёмки. SendMe решает всё за один шаг.
 
 Как это работает
 
@@ -521,7 +521,7 @@ https://m1zz.github.io/moa/ru/
 
 ### 이름
 
-Botaejwo: fotos del evento
+SendMe: fotos del evento
 
 ### 부제
 
@@ -533,10 +533,10 @@ Deja de perseguir a todos por las fotos después de la fiesta. Muestra un QR y t
 
 ### 설명
 
-Botaejwo reúne las fotos de todo tu evento con un solo código QR.
+SendMe reúne las fotos de todo tu evento con un solo código QR.
 Los invitados solo tienen que escanearlo con la cámara. No hay nada que instalar.
 
-Recuperar las fotos después de una reunión siempre es una tarea pesada. Los chats de grupo reducen la calidad y borran la fecha en que se hicieron. Botaejwo lo resuelve en un solo paso.
+Recuperar las fotos después de una reunión siempre es una tarea pesada. Los chats de grupo reducen la calidad y borran la fecha en que se hicieron. SendMe lo resuelve en un solo paso.
 
 Cómo funciona
 
@@ -595,7 +595,7 @@ https://m1zz.github.io/moa/es/
 
 ### 이름
 
-Botaejwo: Fotos sammeln
+SendMe: Fotos sammeln
 
 ### 부제
 
@@ -607,10 +607,10 @@ Lauf nach der Feier nicht mehr allen hinterher. Zeig einen QR-Code, und deine G�
 
 ### 설명
 
-Botaejwo sammelt die Fotos von deinem ganzen Event mit einem einzigen QR-Code.
+SendMe sammelt die Fotos von deinem ganzen Event mit einem einzigen QR-Code.
 Gäste scannen ihn einfach mit der Kamera. Sie müssen nichts installieren.
 
-Nach einem Treffen die Fotos zusammenzubekommen, ist immer mühsam. Gruppenchats verkleinern sie und entfernen das Aufnahmedatum. Botaejwo erledigt das in einem Schritt.
+Nach einem Treffen die Fotos zusammenzubekommen, ist immer mühsam. Gruppenchats verkleinern sie und entfernen das Aufnahmedatum. SendMe erledigt das in einem Schritt.
 
 So funktioniert es
 
@@ -669,7 +669,7 @@ https://m1zz.github.io/moa/de/
 
 ### 이름
 
-Botaejwo: photos d’événement
+SendMe: photos d’événement
 
 ### 부제
 
@@ -681,10 +681,10 @@ Inutile de courir après tout le monde pour les photos après la fête. Montrez 
 
 ### 설명
 
-Botaejwo réunit les photos de tout votre événement avec un seul QR code.
+SendMe réunit les photos de tout votre événement avec un seul QR code.
 Les invités n’ont qu’à le scanner avec l’appareil photo. Rien à installer de leur côté.
 
-Récupérer les photos après une rencontre est toujours une corvée. Les discussions de groupe les réduisent et effacent leur date de prise de vue. Botaejwo règle tout en une seule étape.
+Récupérer les photos après une rencontre est toujours une corvée. Les discussions de groupe les réduisent et effacent leur date de prise de vue. SendMe règle tout en une seule étape.
 
 Comment ça marche
 
@@ -743,7 +743,7 @@ https://m1zz.github.io/moa/fr/
 
 ### 이름
 
-Botaejwo: Foto di gruppo
+SendMe: Foto di gruppo
 
 ### 부제
 
@@ -755,10 +755,10 @@ Basta rincorrere tutti per le foto dopo la festa. Mostra un QR e gli ospiti invi
 
 ### 설명
 
-Botaejwo raccoglie in un attimo le foto del tuo evento con un solo QR.
+SendMe raccoglie in un attimo le foto del tuo evento con un solo QR.
 Chi le invia non deve installare nulla: gli basta inquadrare il QR con la fotocamera.
 
-Dopo un evento, farsi mandare le foto è sempre un compito che resta in sospeso. Quelle condivise nelle chat di gruppo perdono qualità e la data di scatto sparisce. Botaejwo risolve tutto in un solo passaggio.
+Dopo un evento, farsi mandare le foto è sempre un compito che resta in sospeso. Quelle condivise nelle chat di gruppo perdono qualità e la data di scatto sparisce. SendMe risolve tutto in un solo passaggio.
 
 Come si usa
 
@@ -817,7 +817,7 @@ https://m1zz.github.io/moa/it/
 
 ### 이름
 
-Botaejwo: Fotos do Evento
+SendMe: Fotos do Evento
 
 ### 부제
 
@@ -829,10 +829,10 @@ Chega de correr atrás de todo mundo pelas fotos depois da festa. Mostre um QR e
 
 ### 설명
 
-O Botaejwo reúne as fotos do seu evento na hora, com um único QR code.
+O SendMe reúne as fotos do seu evento na hora, com um único QR code.
 Quem vai enviar não precisa instalar nada: basta escanear o QR com a câmera.
 
-Depois de um encontro, conseguir as fotos de todo mundo sempre vira tarefa pendente. As fotos mandadas no grupo perdem qualidade e a data em que foram tiradas some. O Botaejwo resolve tudo de uma vez.
+Depois de um encontro, conseguir as fotos de todo mundo sempre vira tarefa pendente. As fotos mandadas no grupo perdem qualidade e a data em que foram tiradas some. O SendMe resolve tudo de uma vez.
 
 Como funciona
 
@@ -891,7 +891,7 @@ https://m1zz.github.io/moa/pt-br/
 
 ### 이름
 
-Botaejwo: รวมรูปงานอีเวนต์
+SendMe: รวมรูปงานอีเวนต์
 
 ### 부제
 
@@ -903,10 +903,10 @@ Botaejwo: รวมรูปงานอีเวนต์
 
 ### 설명
 
-Botaejwo รวมรูปจากงานของคุณไว้ในที่เดียวด้วย QR code เพียงอันเดียว
+SendMe รวมรูปจากงานของคุณไว้ในที่เดียวด้วย QR code เพียงอันเดียว
 ผู้ส่งไม่ต้องติดตั้งแอป แค่เปิดกล้องสแกน QR ก็พอ
 
-หลังจบงาน การขอรูปจากทุกคนมักกลายเป็นเรื่องค้างคาใจ รูปที่ส่งในกลุ่มแชตถูกบีบอัดจนคุณภาพลด และวันที่ถ่ายก็หายไปด้วย Botaejwo จัดการให้จบในขั้นตอนเดียว
+หลังจบงาน การขอรูปจากทุกคนมักกลายเป็นเรื่องค้างคาใจ รูปที่ส่งในกลุ่มแชตถูกบีบอัดจนคุณภาพลด และวันที่ถ่ายก็หายไปด้วย SendMe จัดการให้จบในขั้นตอนเดียว
 
 วิธีใช้
 
@@ -965,7 +965,7 @@ https://m1zz.github.io/moa/th/
 
 ### 이름
 
-Botaejwo: Gom ảnh sự kiện
+SendMe: Gom ảnh sự kiện
 
 ### 부제
 
@@ -977,10 +977,10 @@ Nhận bản gốc với một mã QR
 
 ### 설명
 
-Botaejwo gom ảnh của mọi người ngay tại sự kiện chỉ bằng một mã QR.
+SendMe gom ảnh của mọi người ngay tại sự kiện chỉ bằng một mã QR.
 Người gửi không cần cài ứng dụng, chỉ cần mở camera quét mã.
 
-Sau mỗi buổi tụ họp, việc xin ảnh của mọi người luôn là chuyện tồn đọng. Ảnh gửi qua nhóm chat bị giảm chất lượng và mất cả ngày chụp. Botaejwo xử lý gọn trong một bước.
+Sau mỗi buổi tụ họp, việc xin ảnh của mọi người luôn là chuyện tồn đọng. Ảnh gửi qua nhóm chat bị giảm chất lượng và mất cả ngày chụp. SendMe xử lý gọn trong một bước.
 
 Cách dùng
 
@@ -1039,7 +1039,7 @@ https://m1zz.github.io/moa/vi/
 
 ### 이름
 
-Botaejwo: Sdílení fotek
+SendMe: Sdílení fotek
 
 ### 부제
 
@@ -1051,10 +1051,10 @@ Po akci už nikoho nehoňte o fotky. Ukažte QR kód a hosté pošlou své hned 
 
 ### 설명
 
-Botaejwo sbírá fotky z vaší akce pomocí jediného QR kódu.
+SendMe sbírá fotky z vaší akce pomocí jediného QR kódu.
 Hosté ho jen naskenují fotoaparátem. Nemusí nic instalovat.
 
-Dostat fotky po společné akci zpátky je vždycky starost. Skupinové chaty je zmenší a smažou datum pořízení. Botaejwo to vyřeší na jeden zátah.
+Dostat fotky po společné akci zpátky je vždycky starost. Skupinové chaty je zmenší a smažou datum pořízení. SendMe to vyřeší na jeden zátah.
 
 Jak to funguje
 
@@ -1113,7 +1113,7 @@ https://m1zz.github.io/moa/cs/
 
 ### 이름
 
-Botaejwo: Samle billeder
+SendMe: Samle billeder
 
 ### 부제
 
@@ -1125,10 +1125,10 @@ Lad være med at jage alle for billeder efter festen. Vis en QR-kode, så sender
 
 ### 설명
 
-Botaejwo samler alles billeder fra jeres begivenhed med én enkelt QR-kode.
+SendMe samler alles billeder fra jeres begivenhed med én enkelt QR-kode.
 Gæsterne scanner den bare med kameraet. De skal ikke installere noget.
 
-Det er altid et bøvl at få billederne tilbage efter et samvær. Gruppechats gør dem mindre og fjerner datoen, de blev taget. Botaejwo klarer det hele i ét trin.
+Det er altid et bøvl at få billederne tilbage efter et samvær. Gruppechats gør dem mindre og fjerner datoen, de blev taget. SendMe klarer det hele i ét trin.
 
 Sådan virker det
 
@@ -1187,7 +1187,7 @@ https://m1zz.github.io/moa/da/
 
 ### 이름
 
-Botaejwo: Φωτό εκδηλώσεων
+SendMe: Φωτό εκδηλώσεων
 
 ### 부제
 
@@ -1199,10 +1199,10 @@ Botaejwo: Φωτό εκδηλώσεων
 
 ### 설명
 
-Το Botaejwo μαζεύει τις φωτογραφίες όλων από την εκδήλωσή σας με έναν μόνο κωδικό QR.
+Το SendMe μαζεύει τις φωτογραφίες όλων από την εκδήλωσή σας με έναν μόνο κωδικό QR.
 Οι καλεσμένοι τον σαρώνουν απλώς με την κάμερα. Δεν χρειάζεται να εγκαταστήσουν τίποτα.
 
-Το να πάρετε πίσω τις φωτογραφίες μετά από μια συγκέντρωση είναι πάντα μπελάς. Οι ομαδικές συνομιλίες τις μικραίνουν και σβήνουν την ημερομηνία λήψης. Το Botaejwo τα λύνει όλα σε ένα βήμα.
+Το να πάρετε πίσω τις φωτογραφίες μετά από μια συγκέντρωση είναι πάντα μπελάς. Οι ομαδικές συνομιλίες τις μικραίνουν και σβήνουν την ημερομηνία λήψης. Το SendMe τα λύνει όλα σε ένα βήμα.
 
 Πώς λειτουργεί
 
@@ -1261,7 +1261,7 @@ https://m1zz.github.io/moa/el/
 
 ### 이름
 
-Botaejwo: Tapahtumakuvat
+SendMe: Tapahtumakuvat
 
 ### 부제
 
@@ -1273,10 +1273,10 @@ Alkuperäiset yhdellä QR:llä
 
 ### 설명
 
-Botaejwo kerää kaikkien kuvat tapahtumastasi yhdellä QR-koodilla.
+SendMe kerää kaikkien kuvat tapahtumastasi yhdellä QR-koodilla.
 Vieraat skannaavat sen vain kameralla. Mitään ei tarvitse asentaa.
 
-Kuvien saaminen takaisin yhteisen tilaisuuden jälkeen on aina vaivalloista. Ryhmächatit pienentävät kuvat ja poistavat ottopäivän. Botaejwo hoitaa kaiken yhdellä kertaa.
+Kuvien saaminen takaisin yhteisen tilaisuuden jälkeen on aina vaivalloista. Ryhmächatit pienentävät kuvat ja poistavat ottopäivän. SendMe hoitaa kaiken yhdellä kertaa.
 
 Näin se toimii
 
@@ -1335,7 +1335,7 @@ https://m1zz.github.io/moa/fi/
 
 ### 이름
 
-Botaejwo: Kumpulkan Foto
+SendMe: Kumpulkan Foto
 
 ### 부제
 
@@ -1347,10 +1347,10 @@ Tak perlu lagi mengejar foto setelah acara. Tunjukkan QR dan tamu langsung mengi
 
 ### 설명
 
-Botaejwo mengumpulkan foto dari acaramu hanya dengan satu kode QR.
+SendMe mengumpulkan foto dari acaramu hanya dengan satu kode QR.
 Tamu cukup memindainya dengan kamera. Tidak ada yang perlu dipasang.
 
-Meminta foto setelah acara selesai selalu merepotkan. Foto di grup chat jadi buram dan tanggal pengambilannya hilang. Botaejwo menyelesaikannya sekaligus.
+Meminta foto setelah acara selesai selalu merepotkan. Foto di grup chat jadi buram dan tanggal pengambilannya hilang. SendMe menyelesaikannya sekaligus.
 
 Cara pakainya
 
@@ -1409,7 +1409,7 @@ https://m1zz.github.io/moa/id/
 
 ### 이름
 
-Botaejwo: Samle bilder
+SendMe: Samle bilder
 
 ### 부제
 
@@ -1421,10 +1421,10 @@ Slipp å mase om bilder etter festen. Vis en QR-kode, så sender gjestene sine p
 
 ### 설명
 
-Botaejwo samler alles bilder fra arrangementet ditt med én QR-kode.
+SendMe samler alles bilder fra arrangementet ditt med én QR-kode.
 Gjestene skanner den bare med kameraet. De trenger ikke installere noe.
 
-Å få bildene tilbake etter en sammenkomst er alltid et styr. I gruppechatter blir bildene dårligere, og datoen de ble tatt forsvinner. Botaejwo ordner alt i ett steg.
+Å få bildene tilbake etter en sammenkomst er alltid et styr. I gruppechatter blir bildene dårligere, og datoen de ble tatt forsvinner. SendMe ordner alt i ett steg.
 
 Slik fungerer det
 
@@ -1483,7 +1483,7 @@ https://m1zz.github.io/moa/nb/
 
 ### 이름
 
-Botaejwo: Foto's verzamelen
+SendMe: Foto's verzamelen
 
 ### 부제
 
@@ -1495,10 +1495,10 @@ Jaag na het feest niet meer achter foto's aan. Laat een QR-code zien en gasten s
 
 ### 설명
 
-Botaejwo verzamelt de foto's van iedereen op je evenement met één QR-code.
+SendMe verzamelt de foto's van iedereen op je evenement met één QR-code.
 Gasten scannen hem gewoon met hun camera. Er valt niets te installeren.
 
-Foto's terugkrijgen na een bijeenkomst is altijd een gedoe. Groepsapps maken ze kleiner en wissen de datum waarop ze zijn gemaakt. Botaejwo regelt het in één stap.
+Foto's terugkrijgen na een bijeenkomst is altijd een gedoe. Groepsapps maken ze kleiner en wissen de datum waarop ze zijn gemaakt. SendMe regelt het in één stap.
 
 Zo werkt het
 
@@ -1557,7 +1557,7 @@ https://m1zz.github.io/moa/nl/
 
 ### 이름
 
-Botaejwo: Zdjęcia z imprez
+SendMe: Zdjęcia z imprez
 
 ### 부제
 
@@ -1569,10 +1569,10 @@ Koniec z uganianiem się za zdjęciami po imprezie. Pokaż kod QR, a goście wy�
 
 ### 설명
 
-Botaejwo zbiera zdjęcia z waszego wydarzenia za pomocą jednego kodu QR.
+SendMe zbiera zdjęcia z waszego wydarzenia za pomocą jednego kodu QR.
 Goście skanują go aparatem. Nie muszą niczego instalować.
 
-Odzyskanie zdjęć po spotkaniu to zawsze kłopot. Czaty grupowe zmniejszają zdjęcia i usuwają datę ich wykonania. Botaejwo załatwia to jednym ruchem.
+Odzyskanie zdjęć po spotkaniu to zawsze kłopot. Czaty grupowe zmniejszają zdjęcia i usuwają datę ich wykonania. SendMe załatwia to jednym ruchem.
 
 Jak to działa
 
@@ -1631,7 +1631,7 @@ https://m1zz.github.io/moa/pl/
 
 ### 이름
 
-Botaejwo: Gruppfoton
+SendMe: Gruppfoton
 
 ### 부제
 
@@ -1643,10 +1643,10 @@ Sluta jaga alla efter bilderna efter festen. Visa en QR-kod så skickar gästern
 
 ### 설명
 
-Botaejwo samlar allas bilder från ert event med en enda QR-kod.
+SendMe samlar allas bilder från ert event med en enda QR-kod.
 Gästerna skannar den med kameran. Det finns inget för dem att installera.
 
-Att få tillbaka bilder efter en tillställning är alltid ett jobb. Gruppchattar krymper dem och tar bort datumet då de togs. Botaejwo ordnar det i ett enda steg.
+Att få tillbaka bilder efter en tillställning är alltid ett jobb. Gruppchattar krymper dem och tar bort datumet då de togs. SendMe ordnar det i ett enda steg.
 
 Så fungerar det
 
@@ -1705,7 +1705,7 @@ https://m1zz.github.io/moa/sv/
 
 ### 이름
 
-Botaejwo: Etkinlik Fotoğrafı
+SendMe: Etkinlik Fotoğrafı
 
 ### 부제
 
@@ -1717,10 +1717,10 @@ Etkinlik bitince herkesin peşine düşüp fotoğraf istemeyin. QR kodu gösteri
 
 ### 설명
 
-Botaejwo, etkinliğinizdeki herkesin fotoğraflarını tek bir QR kodla toplar.
+SendMe, etkinliğinizdeki herkesin fotoğraflarını tek bir QR kodla toplar.
 Misafirler kamerayla okutur, yüklenecek hiçbir şey yoktur.
 
-Bir buluşmadan sonra fotoğrafları toplamak hep dert olur. Grup sohbetleri fotoğrafların boyutunu küçültür ve çekildiği tarihi siler. Botaejwo bunu tek adımda halleder.
+Bir buluşmadan sonra fotoğrafları toplamak hep dert olur. Grup sohbetleri fotoğrafların boyutunu küçültür ve çekildiği tarihi siler. SendMe bunu tek adımda halleder.
 
 Nasıl çalışır
 
@@ -1796,10 +1796,10 @@ reducedMotion
 
 ## 심사 메모
 
-Regarding Guideline 4.3: Botaejwo is not a template or repackaged app. It solves one specific problem that no app on the App Store solves today.
+Regarding Guideline 4.3: SendMe is not a template or repackaged app. It solves one specific problem that no app on the App Store solves today.
 
 THE PROBLEM
-After a wedding, a class trip or a school event, the best photos sit scattered across dozens of guests' iPhones. We built Botaejwo at the Apple Developer Academy, where a single event has around 200 iPhones in one room. AirDrop breaks down at that scale: the share sheet fills with hundreds of nearby devices, every transfer must be accepted one by one, and senders have to find the right person among 200 names. Messaging apps compress photos and drop the time taken. Shared albums need everyone's account and an invitation, and store reduced-size copies.
+After a wedding, a class trip or a school event, the best photos sit scattered across dozens of guests' iPhones. We built SendMe at the Apple Developer Academy, where a single event has around 200 iPhones in one room. AirDrop breaks down at that scale: the share sheet fills with hundreds of nearby devices, every transfer must be accepted one by one, and senders have to find the right person among 200 names. Messaging apps compress photos and drop the time taken. Shared albums need everyone's account and an invitation, and store reduced-size copies.
 
 WHO IT IS FOR AND HOW IT IS USED
 For anyone who wants everyone's photos in one place: a couple at their wedding, a teacher on a field trip, an organizer at a conference or academy showcase.
@@ -1818,14 +1818,14 @@ App Intents, Siri and Spotlight: "Start collecting photos" opens a new event.
 iPad layout as a large QR sign beside the incoming photos, VoiceOver, Dynamic Type, and 24 fully localized languages.
 No server, account, ads or tracking.
 
-We are not aware of any app that lets a crowd of guests, without installing anything or signing in, send original photos into one person's Apple Photos library at their real capture time, or that works with no internet at all. We reuse a small in-house library for common screens such as feedback and tips. The core of Botaejwo described above is written only for this app.
+We are not aware of any app that lets a crowd of guests, without installing anything or signing in, send original photos into one person's Apple Photos library at their real capture time, or that works with no internet at all. We reuse a small in-house library for common screens such as feedback and tips. The core of SendMe described above is written only for this app.
 
 HOW TO REVIEW (two iPhones, no account needed)
-1. On the host iPhone, open Botaejwo, tap +, enter any name and tap Create. The event screen shows a QR code. Keep it open.
+1. On the host iPhone, open SendMe, tap +, enter any name and tap Create. The event screen shows a QR code. Keep it open.
 2. On the guest iPhone, scan the QR with the Camera app and tap Open on the App Clip card (com.leeo.moa.Clip).
 3. Tap Choose Photos and Videos, pick a few and send.
 4. On the host iPhone they appear in Photos, in an album with the event name, at the time each was taken.
-No internet: install Botaejwo on both iPhones, turn on Airplane Mode and then Wi-Fi only. On the guest iPhone tap the paper plane (Send Photos), scan the host's QR, pick photos and send.
+No internet: install SendMe on both iPhones, turn on Airplane Mode and then Wi-Fi only. On the guest iPhone tap the paper plane (Send Photos), scan the host's QR, pick photos and send.
 Far away: if the two iPhones are not on the same network, the App Clip sends through iCloud automatically and the host receives them on the event screen or in the background.
 If a guest cannot scan, tap Send Invite Link on the host's event screen and open the link on the guest iPhone.
 App Clip experience URL: https://m1zz.github.io/moa/c

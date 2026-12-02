@@ -1,4 +1,14 @@
-# 보태줘 todo
+# 보내죠 todo
+
+## 이름 변경 · 앨범 토글 · 쓸어서 고르기 (2026-12-02, 시뮬레이터 빌드 성공 · 실기기 확인 안 함)
+- [x] 앱 이름 보태줘/Botaejwo → 보내죠/SendMe (표시 이름, 24개 언어 문구, 스토어 문구, README, 사용 명세). 번들 ID · 폴더 · `/moa/` 경로는 그대로
+- [x] "사진 보태기" 단추 → "사진 보내기" (옛 이름 말장난, 번역은 기존 "사진 보내기" 항목을 씀)
+- [x] 사진 고르기(`Shared/Sending/MediaPicker.swift`): `.ordered` 를 빼서 사진 앱처럼 쓸어서 여러 장 고르기
+- [x] 앨범 만들 때 "사진 앱에 앨범 따로 만들기" 토글(마지막 선택 기억). 끄면 보관함에만, 앨범 화면 격자는 `receivedAssetIDs` 로. 참여(Join)는 그대로 앨범을 만든다
+- [x] 공개 페이지(m1zz.github.io/moa) 이름 바꿈 (m1zz.github.io 2d23caf)
+- [x] 릴리즈노트 2026.49.2 (24개 언어)
+- [ ] 스토어 스크린샷에 옛 이름(화면 제목)이 찍혀 있으면 다시 찍기. App Clip 카드는 글자가 없어 그대로
+- [ ] 이 Mac 의 `Shared/CloudKitConfig.swift` 는 9월의 빈 사본이라 predeploy 가 막힌다. 배포는 키가 있는 Mac 의 DeployBar 로
 
 ## 아이폰 듀오 대응 (2026-10-30, 듀오 시뮬레이터 빌드 성공 · 실기기 확인 안 함)
 - [x] 루트에 `.foldAware()`, 시트 · 알림창이 접힌 선을 비킨다
@@ -19,8 +29,8 @@
 ```
 No account or sign-in is needed.
 
-Botaejwo needs two iPhones: one host and one guest.
-1. On the host iPhone, open Botaejwo, tap Create Event, enter any name and tap Create. The event screen shows a QR code. Keep this screen open; photos arrive only while it is open.
+SendMe needs two iPhones: one host and one guest.
+1. On the host iPhone, open SendMe, tap Create Event, enter any name and tap Create. The event screen shows a QR code. Keep this screen open; photos arrive only while it is open.
 2. On the guest iPhone, scan the QR code with the built-in Camera app and tap Open on the App Clip card. The App Clip (com.leeo.moa.Clip) opens. Nothing needs to be installed.
 3. In the App Clip, tap Choose Photos and Videos, pick a few items and send them.
 4. On the host iPhone they appear in the Photos app, in an album with the event name, at the time each photo was taken.
@@ -48,10 +58,10 @@ App Clip experience URL: https://m1zz.github.io/moa/c
 - [x] 심사 반려(2.1(a)) 대응: App Clip이 초대 없이 열리면 오류 대신 QR 안내, 앱·App Clip 영어 지원, iCloud 원거리 전송 켬(Development)
 - [x] 한국어·영어 스토어 문구(`APPSTORE.md`), 릴리즈노트, 언어별 스크린샷(`docs/screenshots/`)
 - [x] CloudKit 원거리 전송 켬: 컨테이너·스키마(Production 배포)·서버 키(Development·Production), 두 환경 모두 올리기·조회·삭제 검증
-- [x] 이름 통일: 공개 페이지(소개·개인정보·`/moa/c`)를 보태줘/Botaejwo로, 영어 페이지 `/moa/en/` 추가, 기본 App Clip 카드 작업 "열기"·부제목 변경
+- [x] 이름 통일: 공개 페이지(소개·개인정보·`/moa/c`)를 보내죠/SendMe로, 영어 페이지 `/moa/en/` 추가, 기본 App Clip 카드 작업 "열기"·부제목 변경
 
 ## 공유 앨범으로 탈바꿈 (2026-11-29, iOS 빌드 · 실기기 실행까지 확인, 기기 두 대 전송은 확인 안 함)
-- [ ] 사람: 기기 두 대로 확인 — A 가 앨범 만들기 → B 가 앱의 QR 찍기로 참여 → 서로 사진 보태기 → 양쪽 사진 앱에 원본이 한 번씩만 들어오는지, 멤버 목록에 이름이 보이는지
+- [ ] 사람: 기기 두 대로 확인 — A 가 앨범 만들기 → B 가 앱의 QR 찍기로 참여 → 서로 사진 보내기 → 양쪽 사진 앱에 원본이 한 번씩만 들어오는지, 멤버 목록에 이름이 보이는지
 - [ ] 피드 기록을 지우지 않으니 CloudKit 공개 DB 용량이 계속 는다. 사용량을 보고 보관 기한(예: 1년)이나 앨범 지우기 시 피드 정리를 정한다
 - [ ] 앨범에서 사진을 지우면 내 기기에서만 빠진다. 모두에게서 빼기는 아직 없음
 - [ ] 멤버 내보내기 없음 — 링크를 가진 사람은 계속 멤버. 필요하면 "새 링크로 바꾸기"(키 교체)

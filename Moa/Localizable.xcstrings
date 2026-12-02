@@ -8291,446 +8291,446 @@
         }
       }
     },
-    "보태줘" : {
+    "보내죠" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ボテジョ"
+            "value" : "SendMe"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo"
+            "value" : "SendMe"
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "보태줘"
+            "value" : "보내죠"
           }
         }
       }
     },
-    "보태줘 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요." : {
+    "보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Join my shared album on Botaejwo. Open the link and we can gather photos together right away."
+            "value" : "Join my shared album on SendMe. Open the link and we can gather photos together right away."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Join my shared album on Botaejwo. Open the link and we can gather photos together straight away."
+            "value" : "Join my shared album on SendMe. Open the link and we can gather photos together straight away."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "邀请你加入 Botaejwo 共享相簿。打开链接就能马上一起收集照片。"
+            "value" : "邀请你加入 SendMe 共享相簿。打开链接就能马上一起收集照片。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "邀請你加入 Botaejwo 共享相簿。打開連結就能馬上一起收集照片。"
+            "value" : "邀請你加入 SendMe 共享相簿。打開連結就能馬上一起收集照片。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwoの共有アルバムに招待します。リンクを開けば、すぐ一緒に写真を集められます。"
+            "value" : "SendMeの共有アルバムに招待します。リンクを開けば、すぐ一緒に写真を集められます。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Приглашаю в общий альбом Botaejwo. Открой ссылку — и сразу собираем фото вместе."
+            "value" : "Приглашаю в общий альбом SendMe. Открой ссылку — и сразу собираем фото вместе."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Te invito a mi álbum compartido de Botaejwo. Abre el enlace y juntamos las fotos al momento."
+            "value" : "Te invito a mi álbum compartido de SendMe. Abre el enlace y juntamos las fotos al momento."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Komm in mein geteiltes Botaejwo‑Album. Öffne den Link, dann sammeln wir die Fotos gleich zusammen."
+            "value" : "Komm in mein geteiltes SendMe‑Album. Öffne den Link, dann sammeln wir die Fotos gleich zusammen."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Rejoins mon album partagé Botaejwo. Ouvre le lien et on rassemble nos photos tout de suite."
+            "value" : "Rejoins mon album partagé SendMe. Ouvre le lien et on rassemble nos photos tout de suite."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Unisciti al mio album condiviso su Botaejwo. Apri il link e raccogliamo subito le foto insieme."
+            "value" : "Unisciti al mio album condiviso su SendMe. Apri il link e raccogliamo subito le foto insieme."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Entre no meu álbum compartilhado do Botaejwo. Abra o link e já juntamos as fotos."
+            "value" : "Entre no meu álbum compartilhado do SendMe. Abra o link e já juntamos as fotos."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ขอชวนเข้าอัลบั้มที่แชร์ใน Botaejwo เปิดลิงก์แล้วมารวมรูปกันได้เลย"
+            "value" : "ขอชวนเข้าอัลบั้มที่แชร์ใน SendMe เปิดลิงก์แล้วมารวมรูปกันได้เลย"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mời bạn vào album chia sẻ trên Botaejwo. Mở liên kết là mình cùng gom ảnh ngay."
+            "value" : "Mời bạn vào album chia sẻ trên SendMe. Mở liên kết là mình cùng gom ảnh ngay."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zvu tě do sdíleného alba v Botaejwo. Otevři odkaz a můžeme hned dávat fotky dohromady."
+            "value" : "Zvu tě do sdíleného alba v SendMe. Otevři odkaz a můžeme hned dávat fotky dohromady."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kom med i mit delte album i Botaejwo. Åbn linket, så kan vi samle billederne med det samme."
+            "value" : "Kom med i mit delte album i SendMe. Åbn linket, så kan vi samle billederne med det samme."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σε προσκαλώ στο κοινόχρηστο άλμπουμ μου στο Botaejwo. Άνοιξε τον σύνδεσμο και μαζεύουμε αμέσως τις φωτογραφίες."
+            "value" : "Σε προσκαλώ στο κοινόχρηστο άλμπουμ μου στο SendMe. Άνοιξε τον σύνδεσμο και μαζεύουμε αμέσως τις φωτογραφίες."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tule mukaan jaettuun Botaejwo-albumiini. Avaa linkki, niin kootaan kuvat heti yhteen."
+            "value" : "Tule mukaan jaettuun SendMe-albumiini. Avaa linkki, niin kootaan kuvat heti yhteen."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yuk gabung album bersamaku di Botaejwo. Buka tautannya dan kita langsung kumpulkan foto bareng."
+            "value" : "Yuk gabung album bersamaku di SendMe. Buka tautannya dan kita langsung kumpulkan foto bareng."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bli med i det delte albumet mitt i Botaejwo. Åpne lenken, så samler vi bildene med en gang."
+            "value" : "Bli med i det delte albumet mitt i SendMe. Åpne lenken, så samler vi bildene med en gang."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Doe mee met mijn gedeelde album in Botaejwo. Open de link en we verzamelen meteen samen foto’s."
+            "value" : "Doe mee met mijn gedeelde album in SendMe. Open de link en we verzamelen meteen samen foto’s."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dołącz do mojego wspólnego albumu w Botaejwo. Otwórz link i od razu zbieramy zdjęcia razem."
+            "value" : "Dołącz do mojego wspólnego albumu w SendMe. Otwórz link i od razu zbieramy zdjęcia razem."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gå med i mitt delade album i Botaejwo. Öppna länken så samlar vi bilderna direkt."
+            "value" : "Gå med i mitt delade album i SendMe. Öppna länken så samlar vi bilderna direkt."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo’daki paylaşılan albümüme gel. Bağlantıyı aç, fotoğrafları hemen birlikte toplayalım."
+            "value" : "SendMe’deki paylaşılan albümüme gel. Bağlantıyı aç, fotoğrafları hemen birlikte toplayalım."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "보태줘 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요."
+            "value" : "보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요."
           }
         }
       }
     },
-    "보태줘 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요." : {
+    "보내죠 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "That isn’t a Botaejwo album QR code or link. Scan the QR code on an album screen."
+            "value" : "That isn’t a SendMe album QR code or link. Scan the QR code on an album screen."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "That isn’t a Botaejwo album QR code or link. Scan the QR code on an album screen."
+            "value" : "That isn’t a SendMe album QR code or link. Scan the QR code on an album screen."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "这不是 Botaejwo 相簿的二维码或链接。请扫描相簿页面上的二维码。"
+            "value" : "这不是 SendMe 相簿的二维码或链接。请扫描相簿页面上的二维码。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這不是 Botaejwo 相簿的 QR 碼或連結。請掃描相簿畫面上的 QR 碼。"
+            "value" : "這不是 SendMe 相簿的 QR 碼或連結。請掃描相簿畫面上的 QR 碼。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwoのアルバムのコードやリンクではありません。アルバム画面に表示されたQRコードを読み取ってください。"
+            "value" : "SendMeのアルバムのコードやリンクではありません。アルバム画面に表示されたQRコードを読み取ってください。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Это не QR-код и не ссылка альбома Botaejwo. Отсканируйте QR-код на экране альбома."
+            "value" : "Это не QR-код и не ссылка альбома SendMe. Отсканируйте QR-код на экране альбома."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No es un código QR ni un enlace de un álbum de Botaejwo. Escanea el código QR de la pantalla de un álbum."
+            "value" : "No es un código QR ni un enlace de un álbum de SendMe. Escanea el código QR de la pantalla de un álbum."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Das ist kein QR‑Code oder Link eines Botaejwo‑Albums. Scanne den QR‑Code auf einem Albumbildschirm."
+            "value" : "Das ist kein QR‑Code oder Link eines SendMe‑Albums. Scanne den QR‑Code auf einem Albumbildschirm."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce n’est pas un code QR ni un lien d’album Botaejwo. Scannez le code QR affiché sur l’écran d’un album."
+            "value" : "Ce n’est pas un code QR ni un lien d’album SendMe. Scannez le code QR affiché sur l’écran d’un album."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non è un codice QR o un link di un album Botaejwo. Inquadra il codice QR nella schermata di un album."
+            "value" : "Non è un codice QR o un link di un album SendMe. Inquadra il codice QR nella schermata di un album."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Isso não é um QR code nem um link de álbum do Botaejwo. Escaneie o QR code na tela de um álbum."
+            "value" : "Isso não é um QR code nem um link de álbum do SendMe. Escaneie o QR code na tela de um álbum."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "นี่ไม่ใช่ QR หรือลิงก์ของอัลบั้ม Botaejwo โปรดสแกน QR ที่แสดงบนหน้าอัลบั้ม"
+            "value" : "นี่ไม่ใช่ QR หรือลิงก์ของอัลบั้ม SendMe โปรดสแกน QR ที่แสดงบนหน้าอัลบั้ม"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đây không phải mã QR hay liên kết album Botaejwo. Hãy quét mã QR trên màn hình album."
+            "value" : "Đây không phải mã QR hay liên kết album SendMe. Hãy quét mã QR trên màn hình album."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tohle není QR kód ani odkaz alba Botaejwo. Naskenujte QR kód na obrazovce alba."
+            "value" : "Tohle není QR kód ani odkaz alba SendMe. Naskenujte QR kód na obrazovce alba."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det er ikke en QR-kode eller et link til et Botaejwo-album. Scan QR-koden på en albumskærm."
+            "value" : "Det er ikke en QR-kode eller et link til et SendMe-album. Scan QR-koden på en albumskærm."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αυτός δεν είναι κωδικός QR ή σύνδεσμος άλμπουμ Botaejwo. Σαρώστε τον κωδικό QR στην οθόνη ενός άλμπουμ."
+            "value" : "Αυτός δεν είναι κωδικός QR ή σύνδεσμος άλμπουμ SendMe. Σαρώστε τον κωδικό QR στην οθόνη ενός άλμπουμ."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämä ei ole Botaejwo-albumin QR-koodi tai linkki. Skannaa albuminäkymän QR-koodi."
+            "value" : "Tämä ei ole SendMe-albumin QR-koodi tai linkki. Skannaa albuminäkymän QR-koodi."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ini bukan kode QR atau tautan album Botaejwo. Pindai kode QR di layar album."
+            "value" : "Ini bukan kode QR atau tautan album SendMe. Pindai kode QR di layar album."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dette er ikke en QR-kode eller lenke til et Botaejwo-album. Skann QR-koden på en albumskjerm."
+            "value" : "Dette er ikke en QR-kode eller lenke til et SendMe-album. Skann QR-koden på en albumskjerm."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dit is geen QR-code of link van een Botaejwo-album. Scan de QR-code op een albumscherm."
+            "value" : "Dit is geen QR-code of link van een SendMe-album. Scan de QR-code op een albumscherm."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "To nie jest kod QR ani link albumu Botaejwo. Zeskanuj kod QR z ekranu albumu."
+            "value" : "To nie jest kod QR ani link albumu SendMe. Zeskanuj kod QR z ekranu albumu."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det här är ingen QR-kod eller länk till ett Botaejwo-album. Skanna QR-koden på en albumskärm."
+            "value" : "Det här är ingen QR-kod eller länk till ett SendMe-album. Skanna QR-koden på en albumskärm."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu bir Botaejwo albüm QR kodu ya da bağlantısı değil. Bir albüm ekranındaki QR kodunu tarayın."
+            "value" : "Bu bir SendMe albüm QR kodu ya da bağlantısı değil. Bir albüm ekranındaki QR kodunu tarayın."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "보태줘 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요."
+            "value" : "보내죠 앨범의 QR이나 링크가 아니에요. 앨범 화면에 뜬 QR을 찍어 주세요."
           }
         }
       }
@@ -9328,154 +9328,6 @@
         }
       }
     },
-    "사진 보태기" : {
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add Photos"
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Add Photos"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "添加照片"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "加入照片"
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "写真を追加"
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Добавить фото"
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Añadir fotos"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fotos beisteuern"
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ajouter des photos"
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Aggiungi foto"
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Adicionar fotos"
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "เพิ่มรูป"
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Thêm ảnh"
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Přidat fotky"
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tilføj billeder"
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Προσθήκη φωτογραφιών"
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lisää kuvia"
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Tambah Foto"
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Legg til bilder"
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Foto’s toevoegen"
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Dodaj zdjęcia"
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lägg till bilder"
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Fotoğraf Ekle"
-          }
-        },
-        "ko" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "사진 보태기"
-          }
-        }
-      }
-    },
     "사진 삭제" : {
       "localizations" : {
         "en" : {
@@ -9772,150 +9624,570 @@
         }
       }
     },
-    "사진 앱에 같은 이름의 앨범이 만들어져요. 멤버가 참여하면 그 사람의 사진 앱에도 생겨요." : {
+    "받은 사진 저장" : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "An album with this name is made in Photos. When someone joins, it appears in their Photos app too."
+            "value" : "Saving Received Photos"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "An album with this name is made in Photos. When someone joins, it appears in their Photos app too."
+            "value" : "Saving Received Photos"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "“照片”App 中会建立同名相簿。有人加入时，他的“照片”App 里也会出现。"
+            "value" : "收到的照片存放方式"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "「照片」App 中會建立同名相簿。有人加入時，他的「照片」App 裡也會出現。"
+            "value" : "收到的照片存放方式"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "写真アプリに同じ名前のアルバムが作られます。メンバーが参加すると、その人の写真アプリにもできます。"
+            "value" : "受け取った写真の保存"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "В «Фото» появится альбом с этим названием. Когда кто-то присоединится, он появится и в его «Фото»."
+            "value" : "Сохранение полученных фото"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se creará un álbum con este nombre en Fotos. Cuando alguien se una, también aparecerá en su app Fotos."
+            "value" : "Guardar fotos recibidas"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Fotos wird ein Album mit diesem Namen angelegt. Wer beitritt, bekommt es auch in seiner Fotos‑App."
+            "value" : "Empfangene Fotos sichern"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un album portant ce nom est créé dans Photos. Quand quelqu’un le rejoint, il apparaît aussi dans son app Photos."
+            "value" : "Enregistrement des photos reçues"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "In Foto viene creato un album con questo nome. Quando qualcuno si unisce, compare anche nella sua app Foto."
+            "value" : "Salvataggio delle foto ricevute"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Um álbum com este nome é criado no Fotos. Quando alguém entra, ele aparece também no app Fotos dessa pessoa."
+            "value" : "Como salvar as fotos recebidas"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "จะมีอัลบั้มชื่อเดียวกันในแอปรูปภาพ เมื่อมีคนเข้าร่วม อัลบั้มก็จะขึ้นในแอปรูปภาพของคนนั้นด้วย"
+            "value" : "การบันทึกรูปที่ได้รับ"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Một album cùng tên sẽ được tạo trong Ảnh. Khi ai đó tham gia, album cũng xuất hiện trong ứng dụng Ảnh của họ."
+            "value" : "Lưu ảnh nhận được"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ve Fotkách se vytvoří album s tímto názvem. Když se někdo připojí, objeví se i v jeho Fotkách."
+            "value" : "Ukládání přijatých fotek"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der oprettes et album med dette navn i Fotos. Når nogen deltager, kommer det også i deres Fotos-app."
+            "value" : "Gemning af modtagne billeder"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δημιουργείται άλμπουμ με αυτό το όνομα στις Φωτογραφίες. Όταν κάποιος συμμετέχει, εμφανίζεται και στις δικές του Φωτογραφίες."
+            "value" : "Αποθήκευση ληφθεισών φωτογραφιών"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuvat-appiin tehdään samanniminen albumi. Kun joku liittyy, se ilmestyy myös hänen Kuvat-appiinsa."
+            "value" : "Vastaanotettujen kuvien tallennus"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Album dengan nama ini dibuat di Foto. Saat seseorang bergabung, album ini juga muncul di app Foto miliknya."
+            "value" : "Penyimpanan foto yang diterima"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Det lages et album med dette navnet i Bilder. Når noen blir med, dukker det også opp i Bilder-appen deres."
+            "value" : "Lagring av mottatte bilder"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Er wordt een album met deze naam gemaakt in Foto’s. Wie deelneemt, krijgt het ook in zijn eigen Foto’s-app."
+            "value" : "Ontvangen foto's bewaren"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "W Zdjęciach powstanie album o tej nazwie. Gdy ktoś dołączy, pojawi się też w jego aplikacji Zdjęcia."
+            "value" : "Zapisywanie odebranych zdjęć"
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ett album med det här namnet skapas i Bilder. När någon går med dyker det upp i deras Bilder-app också."
+            "value" : "Spara mottagna bilder"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğraflar’da bu adla bir albüm oluşturulur. Biri katıldığında onun Fotoğraflar uygulamasında da görünür."
+            "value" : "Alınan fotoğrafları kaydetme"
           }
-        },
-        "ko" : {
+        }
+      }
+    },
+    "받은 사진이 찍은 날짜 자리에 들어가고, 사진 앱에 같은 이름의 앨범으로도 모여요." : {
+      "localizations" : {
+        "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "사진 앱에 같은 이름의 앨범이 만들어져요. 멤버가 참여하면 그 사람의 사진 앱에도 생겨요."
+            "value" : "Photos go in at the date they were taken and are also gathered in an album with the same name in Photos."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos go in at the date they were taken and are also gathered in an album with the same name in Photos."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "收到的照片会按拍摄日期放入“照片”App，并同时收进同名相册。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "收到的照片會按拍攝日期放進「照片」App，並同時收進同名相簿。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "受け取った写真は撮影日の位置に入り、写真アプリの同じ名前のアルバムにもまとまります。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фото попадают на дату съёмки и дополнительно собираются в альбоме с таким же названием в приложении «Фото»."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Las fotos se colocan en la fecha en que se hicieron y también se reúnen en un álbum con el mismo nombre en Fotos."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotos landen beim Aufnahmedatum und werden in Fotos zusätzlich in einem gleichnamigen Album gesammelt."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Les photos sont placées à leur date de prise de vue et regroupées aussi dans un album du même nom dans Photos."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Le foto finiscono alla data di scatto e vengono raccolte anche in un album con lo stesso nome in Foto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "As fotos entram na data em que foram tiradas e também ficam reunidas em um álbum com o mesmo nome no Fotos."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รูปจะเข้าไปอยู่ตามวันที่ถ่าย และรวมไว้ในอัลบั้มชื่อเดียวกันในแอปรูปภาพด้วย"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ảnh được xếp đúng ngày chụp và cũng được gom vào album cùng tên trong ứng dụng Ảnh."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotky se zařadí k datu pořízení a zároveň se shromáždí v albu se stejným názvem v aplikaci Fotky."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Billederne lægges ind på den dato, de blev taget, og samles også i et album med samme navn i Fotos."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Οι φωτογραφίες μπαίνουν στην ημερομηνία λήψης τους και συγκεντρώνονται επίσης σε άλμπουμ με το ίδιο όνομα στις Φωτογραφίες."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kuvat sijoittuvat ottopäivänsä kohdalle ja kerätään lisäksi samannimiseen albumiin Kuvat-apissa."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto masuk di tanggal pengambilannya dan juga dikumpulkan dalam album bernama sama di app Foto."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bildene havner på datoen de ble tatt, og samles også i et album med samme navn i Bilder."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foto's komen op de datum waarop ze zijn gemaakt en worden ook verzameld in een album met dezelfde naam in Foto's."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zdjęcia trafiają pod datę wykonania i są też zbierane w albumie o tej samej nazwie w aplikacji Zdjęcia."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bilderna hamnar på datumet de togs och samlas också i ett album med samma namn i Bilder."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotoğraflar çekildikleri tarihe yerleşir ve Fotoğraflar'da aynı adı taşıyan bir albümde de toplanır."
+          }
+        }
+      }
+    },
+    "사진 앱에 앨범 따로 만들기" : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a Separate Album in Photos"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Make a Separate Album in Photos"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在“照片”中另建相册"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "在「照片」中另建相簿"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "写真アプリに別のアルバムを作る"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отдельный альбом в «Фото»"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crear un álbum aparte en Fotos"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eigenes Album in Fotos anlegen"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Créer un album à part dans Photos"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crea un album a parte in Foto"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Criar um álbum separado no Fotos"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "สร้างอัลบั้มแยกในแอปรูปภาพ"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tạo album riêng trong Ảnh"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vytvořit ve Fotkách samostatné album"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Opret et separat album i Fotos"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ξεχωριστό άλμπουμ στις Φωτογραφίες"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Luo Kuviin erillinen albumi"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Buat album terpisah di Foto"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lag et eget album i Bilder"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Apart album maken in Foto's"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utwórz osobny album w Zdjęciach"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skapa ett separat album i Bilder"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fotoğraflar'da ayrı albüm oluştur"
+          }
+        }
+      }
+    },
+    "앨범 없이 사진 앱 보관함의 찍은 날짜 자리에 바로 들어가요." : {
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos go straight into your Photos library at the date they were taken, without an album."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Photos go straight into your Photos library at the date they were taken, without an album."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不建相册，照片直接按拍摄日期放入“照片”图库。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "不建相簿，照片直接按拍攝日期放進「照片」圖庫。"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "アルバムを作らず、写真アプリのライブラリの撮影日の位置にそのまま入ります。"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без альбома: фото сразу попадают в медиатеку «Фото» на дату съёмки."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sin álbum: las fotos van directamente a tu fototeca en la fecha en que se hicieron."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ohne Album: Fotos landen direkt in deiner Fotomediathek beim Aufnahmedatum."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sans album : les photos vont directement dans votre photothèque, à leur date de prise de vue."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Senza album: le foto vanno direttamente nella libreria di Foto alla data di scatto."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sem álbum: as fotos vão direto para a fototeca, na data em que foram tiradas."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ไม่สร้างอัลบั้ม รูปจะเข้าไปในคลังรูปภาพตามวันที่ถ่ายโดยตรง"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Không tạo album, ảnh vào thẳng thư viện Ảnh đúng ngày chụp."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez alba: fotky půjdou rovnou do knihovny Fotek k datu pořízení."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uden album: Billederne lægges direkte i dit fotobibliotek på den dato, de blev taget."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Χωρίς άλμπουμ: οι φωτογραφίες μπαίνουν κατευθείαν στη βιβλιοθήκη Φωτογραφιών στην ημερομηνία λήψης."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ilman albumia: kuvat menevät suoraan kuvakirjastoon ottopäivänsä kohdalle."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tanpa album: foto langsung masuk ke perpustakaan Foto di tanggal pengambilannya."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Uten album: Bildene går rett inn i bildebiblioteket på datoen de ble tatt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zonder album: foto's gaan direct naar je fotobibliotheek op de datum waarop ze zijn gemaakt."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bez albumu: zdjęcia trafiają prosto do biblioteki Zdjęć pod datę wykonania."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utan album: bilderna hamnar direkt i bildbiblioteket på datumet de togs."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Albüm olmadan: fotoğraflar doğrudan Fotoğraflar arşivine, çekildikleri tarihe yerleşir."
           }
         }
       }
@@ -10216,150 +10488,150 @@
         }
       }
     },
-    "사진 접근 권한이 필요해요. 설정 > 보태줘 > 사진에서 '전체 접근'을 허용해 주세요." : {
+    "사진 접근 권한이 필요해요. 설정 > 보내죠 > 사진에서 '전체 접근'을 허용해 주세요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Photo access is needed. In Settings > Botaejwo > Photos, choose Full Access."
+            "value" : "Photo access is needed. In Settings > SendMe > Photos, choose Full Access."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Photo access is needed. Go to Settings > Botaejwo > Photos and choose Full Access."
+            "value" : "Photo access is needed. Go to Settings > SendMe > Photos and choose Full Access."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要照片访问权限。请前往“设置”>“Botaejwo”>“照片”，选择“所有照片”。"
+            "value" : "需要照片访问权限。请前往“设置”>“SendMe”>“照片”，选择“所有照片”。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "需要照片取用權限。請前往「設定」>「Botaejwo」>「照片」，選擇「所有照片」。"
+            "value" : "需要照片取用權限。請前往「設定」>「SendMe」>「照片」，選擇「所有照片」。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "写真へのアクセス許可が必要です。設定 > ボテジョ > 写真 で「すべての写真」を許可してください。"
+            "value" : "写真へのアクセス許可が必要です。設定 > SendMe > 写真 で「すべての写真」を許可してください。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужен доступ к фото. В разделе «Настройки» > Botaejwo > «Фото» выберите «Полный доступ»."
+            "value" : "Нужен доступ к фото. В разделе «Настройки» > SendMe > «Фото» выберите «Полный доступ»."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Se necesita acceso a las fotos. En Ajustes > Botaejwo > Fotos, elige «Acceso completo»."
+            "value" : "Se necesita acceso a las fotos. En Ajustes > SendMe > Fotos, elige «Acceso completo»."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zugriff auf Fotos erforderlich. Wähle unter Einstellungen > Botaejwo > Fotos „Vollzugriff“."
+            "value" : "Zugriff auf Fotos erforderlich. Wähle unter Einstellungen > SendMe > Fotos „Vollzugriff“."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’accès aux photos est nécessaire. Dans Réglages > Botaejwo > Photos, choisissez « Accès complet »."
+            "value" : "L’accès aux photos est nécessaire. Dans Réglages > SendMe > Photos, choisissez « Accès complet »."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Serve l'accesso alle foto. In Impostazioni > Botaejwo > Foto, scegli “Accesso completo”."
+            "value" : "Serve l'accesso alle foto. In Impostazioni > SendMe > Foto, scegli “Accesso completo”."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "É preciso ter acesso às fotos. Em Ajustes > Botaejwo > Fotos, escolha “Acesso Total”."
+            "value" : "É preciso ter acesso às fotos. Em Ajustes > SendMe > Fotos, escolha “Acesso Total”."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ต้องได้รับสิทธิ์เข้าถึงรูปภาพ ไปที่ การตั้งค่า > Botaejwo > รูปภาพ แล้วเลือก “เข้าถึงทั้งหมด”"
+            "value" : "ต้องได้รับสิทธิ์เข้าถึงรูปภาพ ไปที่ การตั้งค่า > SendMe > รูปภาพ แล้วเลือก “เข้าถึงทั้งหมด”"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần quyền truy cập ảnh. Vào Cài đặt > Botaejwo > Ảnh rồi chọn “Truy cập đầy đủ”."
+            "value" : "Cần quyền truy cập ảnh. Vào Cài đặt > SendMe > Ảnh rồi chọn “Truy cập đầy đủ”."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Je potřeba přístup k fotkám. V Nastavení > Botaejwo > Fotky vyberte Úplný přístup."
+            "value" : "Je potřeba přístup k fotkám. V Nastavení > SendMe > Fotky vyberte Úplný přístup."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der skal bruges adgang til billeder. Vælg Fuld adgang under Indstillinger > Botaejwo > Fotos."
+            "value" : "Der skal bruges adgang til billeder. Vælg Fuld adgang under Indstillinger > SendMe > Fotos."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Απαιτείται πρόσβαση στις φωτογραφίες. Στις Ρυθμίσεις > Botaejwo > Φωτογραφίες επιλέξτε Πλήρης πρόσβαση."
+            "value" : "Απαιτείται πρόσβαση στις φωτογραφίες. Στις Ρυθμίσεις > SendMe > Φωτογραφίες επιλέξτε Πλήρης πρόσβαση."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pääsy kuviin tarvitaan. Valitse Asetukset > Botaejwo > Kuvat -kohdasta Täysi pääsy."
+            "value" : "Pääsy kuviin tarvitaan. Valitse Asetukset > SendMe > Kuvat -kohdasta Täysi pääsy."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Akses ke foto diperlukan. Di Pengaturan > Botaejwo > Foto, pilih Akses Penuh."
+            "value" : "Akses ke foto diperlukan. Di Pengaturan > SendMe > Foto, pilih Akses Penuh."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilgang til bilder kreves. Velg Full tilgang i Innstillinger > Botaejwo > Bilder."
+            "value" : "Tilgang til bilder kreves. Velg Full tilgang i Innstillinger > SendMe > Bilder."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toegang tot foto's is nodig. Kies in Instellingen > Botaejwo > Foto's de optie 'Volledige toegang'."
+            "value" : "Toegang tot foto's is nodig. Kies in Instellingen > SendMe > Foto's de optie 'Volledige toegang'."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Potrzebny jest dostęp do zdjęć. W Ustawienia > Botaejwo > Zdjęcia wybierz „Pełny dostęp”."
+            "value" : "Potrzebny jest dostęp do zdjęć. W Ustawienia > SendMe > Zdjęcia wybierz „Pełny dostęp”."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Åtkomst till bilder behövs. Välj Full åtkomst under Inställningar > Botaejwo > Bilder."
+            "value" : "Åtkomst till bilder behövs. Välj Full åtkomst under Inställningar > SendMe > Bilder."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğraflara erişim izni gerekli. Ayarlar > Botaejwo > Fotoğraflar bölümünde Tam Erişim'i seçin."
+            "value" : "Fotoğraflara erişim izni gerekli. Ayarlar > SendMe > Fotoğraflar bölümünde Tam Erişim'i seçin."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "사진 접근 권한이 필요해요. 설정 > 보태줘 > 사진에서 '전체 접근'을 허용해 주세요."
+            "value" : "사진 접근 권한이 필요해요. 설정 > 보내죠 > 사진에서 '전체 접근'을 허용해 주세요."
           }
         }
       }
@@ -11252,150 +11524,150 @@
         }
       }
     },
-    "설정에서 보태줘의 카메라 접근을 허용해 주세요." : {
+    "설정에서 보내죠의 카메라 접근을 허용해 주세요." : {
       "localizations" : {
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allow camera access for Botaejwo in Settings."
+            "value" : "Allow camera access for SendMe in Settings."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allow camera access for Botaejwo in Settings."
+            "value" : "Allow camera access for SendMe in Settings."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "请在“设置”中允许 Botaejwo 访问相机。"
+            "value" : "请在“设置”中允许 SendMe 访问相机。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請在「設定」中允許 Botaejwo 取用相機。"
+            "value" : "請在「設定」中允許 SendMe 取用相機。"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "設定でBotaejwoのカメラへのアクセスを許可してください。"
+            "value" : "設定でSendMeのカメラへのアクセスを許可してください。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Разрешите Botaejwo доступ к камере в Настройках."
+            "value" : "Разрешите SendMe доступ к камере в Настройках."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permite el acceso a la cámara para Botaejwo en Ajustes."
+            "value" : "Permite el acceso a la cámara para SendMe en Ajustes."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erlaube Botaejwo in den Einstellungen den Kamerazugriff."
+            "value" : "Erlaube SendMe in den Einstellungen den Kamerazugriff."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Autorisez l’accès à l’appareil photo pour Botaejwo dans Réglages."
+            "value" : "Autorisez l’accès à l’appareil photo pour SendMe dans Réglages."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Consenti l’accesso alla fotocamera per Botaejwo in Impostazioni."
+            "value" : "Consenti l’accesso alla fotocamera per SendMe in Impostazioni."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Permita o acesso à câmera para o Botaejwo em Ajustes."
+            "value" : "Permita o acesso à câmera para o SendMe em Ajustes."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อนุญาตให้ Botaejwo เข้าถึงกล้องในการตั้งค่า"
+            "value" : "อนุญาตให้ SendMe เข้าถึงกล้องในการตั้งค่า"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cho phép Botaejwo truy cập camera trong Cài đặt."
+            "value" : "Cho phép SendMe truy cập camera trong Cài đặt."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Povolte Botaejwo přístup ke kameře v Nastavení."
+            "value" : "Povolte SendMe přístup ke kameře v Nastavení."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giv Botaejwo adgang til kameraet i Indstillinger."
+            "value" : "Giv SendMe adgang til kameraet i Indstillinger."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επιτρέψτε στο Botaejwo την πρόσβαση στην κάμερα από τις Ρυθμίσεις."
+            "value" : "Επιτρέψτε στο SendMe την πρόσβαση στην κάμερα από τις Ρυθμίσεις."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Salli Botaejwolle kameran käyttö Asetuksissa."
+            "value" : "Salli SendMelle kameran käyttö Asetuksissa."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Izinkan akses kamera untuk Botaejwo di Pengaturan."
+            "value" : "Izinkan akses kamera untuk SendMe di Pengaturan."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gi Botaejwo tilgang til kameraet i Innstillinger."
+            "value" : "Gi SendMe tilgang til kameraet i Innstillinger."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Geef Botaejwo toegang tot de camera in Instellingen."
+            "value" : "Geef SendMe toegang tot de camera in Instellingen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zezwól Botaejwo na dostęp do aparatu w Ustawieniach."
+            "value" : "Zezwól SendMe na dostęp do aparatu w Ustawieniach."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tillåt kameraåtkomst för Botaejwo i Inställningar."
+            "value" : "Tillåt kameraåtkomst för SendMe i Inställningar."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ayarlar’da Botaejwo için kamera erişimine izin verin."
+            "value" : "Ayarlar’da SendMe için kamera erişimine izin verin."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "설정에서 보태줘의 카메라 접근을 허용해 주세요."
+            "value" : "설정에서 보내죠의 카메라 접근을 허용해 주세요."
           }
         }
       }
@@ -12887,31 +13159,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "About Botaejwo"
+            "value" : "About SendMe"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "About Botaejwo"
+            "value" : "About SendMe"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "关于 Botaejwo"
+            "value" : "关于 SendMe"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "關於 Botaejwo"
+            "value" : "關於 SendMe"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ボテジョについて"
+            "value" : "SendMeについて"
           }
         },
         "ru" : {
@@ -12923,85 +13195,85 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Acerca de Botaejwo"
+            "value" : "Acerca de SendMe"
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Über Botaejwo"
+            "value" : "Über SendMe"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "À propos de Botaejwo"
+            "value" : "À propos de SendMe"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Informazioni su Botaejwo"
+            "value" : "Informazioni su SendMe"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sobre o Botaejwo"
+            "value" : "Sobre o SendMe"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เกี่ยวกับ Botaejwo"
+            "value" : "เกี่ยวกับ SendMe"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Giới thiệu Botaejwo"
+            "value" : "Giới thiệu SendMe"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O aplikaci Botaejwo"
+            "value" : "O aplikaci SendMe"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Botaejwo"
+            "value" : "Om SendMe"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σχετικά με το Botaejwo"
+            "value" : "Σχετικά με το SendMe"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tietoja sovelluksesta Botaejwo"
+            "value" : "Tietoja sovelluksesta SendMe"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tentang Botaejwo"
+            "value" : "Tentang SendMe"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Botaejwo"
+            "value" : "Om SendMe"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Over Botaejwo"
+            "value" : "Over SendMe"
           }
         },
         "pl" : {
@@ -13013,13 +13285,13 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Om Botaejwo"
+            "value" : "Om SendMe"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Botaejwo Hakkında"
+            "value" : "SendMe Hakkında"
           }
         },
         "ko" : {

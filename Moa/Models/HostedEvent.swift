@@ -30,6 +30,9 @@ struct HostedEvent: Codable, Identifiable, Hashable {
     var syncedRecords: [String]?
     /// Names of everyone who has joined or added to the album, from its feed.
     var members: [String]?
+    /// Every Photos asset brought into this album, oldest first. Albums made without a Photos
+    /// album find their photos through this. Optional so events saved before it still load.
+    var receivedAssetIDs: [String]?
 
     var isJoined: Bool { joined ?? false }
 

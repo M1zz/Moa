@@ -25,11 +25,13 @@ final class EventStore {
 
     // MARK: Lifecycle
 
-    func createEvent(name: String) async throws -> HostedEvent {
+    /// - Parameter makesAlbum: Also gather the photos into a Photos album named after this one.
+    ///   Either way they land in the library at the date they were taken.
+    func createEvent(name: String, makesAlbum: Bool = true) async throws -> HostedEvent {
         guard await PhotoLibraryService.requestAccess() else { throw PhotoLibraryError.accessDenied }
 
         // An album is nice to have; importing still works without one (e.g. limited access).
-        let albumID = try? await PhotoLibraryService.createAlbum(named: name)
+        let albumID = makesAlbum ? try? await PhotoLibraryService.createAlbum(named: name) : nil
 
         let event = HostedEvent(
             id: UUID().uuidString,
@@ -39,7 +41,8 @@ final class EventStore {
             receivedCount: 0,
             lastReceivedAt: nil,
             uploaders: [:],
-            inviteKey: Self.makeInviteKey()
+            inviteKey: Self.makeInviteKey(),
+            receivedAssetIDs: []
         )
         events.insert(event, at: 0)
         save()
@@ -201,6 +204,9 @@ final class EventStore {
         // 행사마다 첫 장만 센다 — QR 이 실제로 사진을 데려온 순간. 장마다 세면 행사 하나가 수백 건이 된다.
         if events[index].receivedCount == 1 {
             LeeoAnalyticsCenter.track(.custom(name: "photos_received", parameters: [:]))
+        }
+        if let assetID {
+            events[index].receivedAssetIDs = (events[index].receivedAssetIDs ?? []) + [assetID]
         }
         if let assetID, let uploader, !uploader.isEmpty {
             var uploaders = events[index].uploaders ?? [:]

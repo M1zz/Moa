@@ -59,7 +59,7 @@ struct EventListView: View {
                     }
                 }
             }
-            .navigationTitle("보태줘")
+            .navigationTitle("보내죠")
             .navigationDestination(for: String.self) { id in
                 EventDetailView(eventID: id)
             }
@@ -118,7 +118,7 @@ struct EventListView: View {
             .sheet(isPresented: $isJoining) {
                 JoinAlbumView { id in path = [id] }
             }
-            // 카메라로 찍은 앨범 QR: 이미 멤버면 바로, 아니면 참여를 확인한 뒤 사진 보태기까지 연다.
+            // 카메라로 찍은 앨범 QR: 이미 멤버면 바로, 아니면 참여를 확인한 뒤 사진 보내기까지 연다.
             .onChange(of: eventRouter.scannedInvitation, initial: true) { _, invitation in
                 guard let invitation else { return }
                 eventRouter.scannedInvitation = nil
