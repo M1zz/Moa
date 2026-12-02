@@ -5,6 +5,8 @@ struct CreateEventView: View {
     @Environment(\.dismiss) private var dismiss
 
     @State private var name = ""
+    /// Remembers the host's last choice for the next event.
+    @AppStorage("createEvent.makesAlbum") private var makesAlbum = true
     @State private var isSubmitting = false
     @State private var errorMessage: String?
 
@@ -16,8 +18,22 @@ struct CreateEventView: View {
                         .submitLabel(.done)
                 } header: {
                     Text("이벤트 이름")
+                }
+
+                Section {
+                    Toggle("이벤트 앨범 따로 만들기", isOn: $makesAlbum)
+                } header: {
+                    Text("받은 사진 저장")
+                        .font(.body)
                 } footer: {
-                    Text("사진 앱에 같은 이름의 앨범이 만들어져요.")
+                    Group {
+                        if makesAlbum {
+                            Text("받은 사진이 찍은 날짜 자리에 들어가고, 사진 앱에 이벤트 이름의 앨범으로도 모여요.")
+                        } else {
+                            Text("앨범 없이 사진 앱 보관함의 찍은 날짜 자리에 바로 들어가요.")
+                        }
+                    }
+                    .font(.body)
                 }
 
                 if let errorMessage {
@@ -60,7 +76,7 @@ struct CreateEventView: View {
         errorMessage = nil
         defer { isSubmitting = false }
         do {
-            _ = try await store.createEvent(name: trimmedName)
+            _ = try await store.createEvent(name: trimmedName, makesAlbum: makesAlbum)
             dismiss()
         } catch {
             errorMessage = error.localizedDescription

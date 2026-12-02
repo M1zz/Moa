@@ -12,4 +12,7 @@ struct HostedEvent: Codable, Identifiable, Hashable {
     var lastReceivedAt: Date?
     /// Photos asset id → who sent it. Optional so events saved before this existed still load.
     var uploaders: [String: String]?
+    /// Every Photos asset received for this event, oldest first. Events made without an album
+    /// find their photos through this. Optional so events saved before this existed still load.
+    var receivedAssetIDs: [String]?
 }

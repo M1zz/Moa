@@ -9,7 +9,10 @@ struct MediaPicker: UIViewControllerRepresentable {
     func makeUIViewController(context: Context) -> PHPickerViewController {
         var configuration = PHPickerConfiguration()
         configuration.selectionLimit = 0
-        configuration.selection = .ordered
+        // Default selection, not `.ordered`: ordered selection turns off swipe-to-select,
+        // and guests should be able to drag across photos like in the Photos app.
+        // Order doesn't matter — the host files photos by capture time.
+        configuration.selection = .default
         configuration.filter = .any(of: [.images, .livePhotos, .videos])
         // Keep originals (HEIC, full metadata) instead of transcoding to JPEG.
         configuration.preferredAssetRepresentationMode = .current

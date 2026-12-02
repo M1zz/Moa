@@ -7,10 +7,10 @@
 ## English (붙여넣기)
 
 ```
-Botaejwo collects photos from guests through an App Clip. Testing needs two devices: one runs the app (the host) and the other scans its QR code (the guest).
+SendMe collects photos from guests through an App Clip. Testing needs two devices: one runs the app (the host) and the other scans its QR code (the guest).
 
 Host device
-1. Open Botaejwo and create an event. Allow Photos access and Local Network access.
+1. Open SendMe and create an event. Allow Photos access and Local Network access.
 2. Open the event. A QR code appears. Keep this screen open while testing.
 
 Guest device
@@ -27,10 +27,10 @@ A short screen recording of the full flow on two devices is attached.
 ## 한국어 (확인용)
 
 ```
-보태줘는 App Clip으로 게스트의 사진을 모읍니다. 테스트하려면 기기 두 대가 필요합니다. 한 대는 앱을 실행하고(호스트), 다른 한 대는 그 QR을 찍습니다(게스트).
+보내죠는 App Clip으로 게스트의 사진을 모읍니다. 테스트하려면 기기 두 대가 필요합니다. 한 대는 앱을 실행하고(호스트), 다른 한 대는 그 QR을 찍습니다(게스트).
 
 호스트 기기
-1. 보태줘를 열고 이벤트를 만듭니다. 사진 접근과 로컬 네트워크 접근을 허용합니다.
+1. 보내죠를 열고 이벤트를 만듭니다. 사진 접근과 로컬 네트워크 접근을 허용합니다.
 2. 이벤트를 열면 QR이 나옵니다. 테스트하는 동안 이 화면을 열어 둡니다.
 
 게스트 기기

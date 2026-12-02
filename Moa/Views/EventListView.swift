@@ -52,7 +52,7 @@ struct EventListView: View {
                     }
                 }
             }
-            .navigationTitle("보태줘")
+            .navigationTitle("보내죠")
             .navigationDestination(for: String.self) { id in
                 EventDetailView(eventID: id)
             }

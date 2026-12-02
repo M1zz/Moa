@@ -1,4 +1,12 @@
-# 보태줘 todo
+# 보내죠 todo
+
+## 이름 변경 · 앨범 토글 · 드래그 선택 (2026-12-02, 시뮬레이터 빌드 성공 · 실기기 확인 안 함)
+- [x] 앱 이름 보태줘/Botaejwo → 보내죠/SendMe (앱 · App Clip 표시 이름, 24개 언어 문구, 스토어 문구, README). 번들 ID · 폴더 · `/moa/` 경로는 그대로
+- [x] App Clip 사진 고르기: `.ordered` 를 빼서 사진 앱처럼 손가락으로 쓸어 여러 장 고르기
+- [x] 이벤트 만들 때 "이벤트 앨범 따로 만들기" 토글(마지막 선택 기억). 끄면 앨범 없이 보관함에만, 받은 사진 격자는 `receivedAssetIDs` 로 보여 준다
+- [x] 스토어 이름 · 부제목은 `APPSTORE.md` 로 DeployBar 가 배포 때 채운다. 릴리즈노트 2026.49.2 (24개 언어)
+- [ ] 스토어 스크린샷에 옛 이름(App Clip 화면 제목)이 찍혀 있으면 다시 찍기. App Clip 카드는 글자가 없어 그대로 둠
+- [x] 공개 페이지(m1zz.github.io/moa) 이름 바꿈 (m1zz.github.io 2d23caf)
 
 ## 아이폰 듀오 대응 (2026-10-30, 듀오 시뮬레이터 빌드 성공 · 실기기 확인 안 함)
 - [x] 루트에 `.foldAware()`, 시트 · 알림창이 접힌 선을 비킨다
@@ -19,8 +27,8 @@
 ```
 No account or sign-in is needed.
 
-Botaejwo needs two iPhones: one host and one guest.
-1. On the host iPhone, open Botaejwo, tap Create Event, enter any name and tap Create. The event screen shows a QR code. Keep this screen open; photos arrive only while it is open.
+SendMe needs two iPhones: one host and one guest.
+1. On the host iPhone, open SendMe, tap Create Event, enter any name and tap Create. The event screen shows a QR code. Keep this screen open; photos arrive only while it is open.
 2. On the guest iPhone, scan the QR code with the built-in Camera app and tap Open on the App Clip card. The App Clip (com.leeo.moa.Clip) opens. Nothing needs to be installed.
 3. In the App Clip, tap Choose Photos and Videos, pick a few items and send them.
 4. On the host iPhone they appear in the Photos app, in an album with the event name, at the time each photo was taken.
@@ -48,7 +56,7 @@ App Clip experience URL: https://m1zz.github.io/moa/c
 - [x] 심사 반려(2.1(a)) 대응: App Clip이 초대 없이 열리면 오류 대신 QR 안내, 앱·App Clip 영어 지원, iCloud 원거리 전송 켬(Development)
 - [x] 한국어·영어 스토어 문구(`APPSTORE.md`), 릴리즈노트, 언어별 스크린샷(`docs/screenshots/`)
 - [x] CloudKit 원거리 전송 켬: 컨테이너·스키마(Production 배포)·서버 키(Development·Production), 두 환경 모두 올리기·조회·삭제 검증
-- [x] 이름 통일: 공개 페이지(소개·개인정보·`/moa/c`)를 보태줘/Botaejwo로, 영어 페이지 `/moa/en/` 추가, 기본 App Clip 카드 작업 "열기"·부제목 변경
+- [x] 이름 통일: 공개 페이지(소개·개인정보·`/moa/c`)를 보내죠/SendMe로, 영어 페이지 `/moa/en/` 추가, 기본 App Clip 카드 작업 "열기"·부제목 변경
 
 ## 다음
 - [ ] App Store Connect에 개인정보 처리방침 URL(`https://m1zz.github.io/moa/privacy.html`)과 마케팅 URL(`https://m1zz.github.io/moa/`) 입력

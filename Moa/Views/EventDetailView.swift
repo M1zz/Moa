@@ -21,7 +21,7 @@ struct EventDetailView: View {
                     receiver.onImport = { [store] assetID, uploader in
                         store.recordImport(eventID: eventID, assetID: assetID, uploader: uploader)
                     }
-                    gallery.start(albumIdentifier: event.albumIdentifier)
+                    gallery.start(albumIdentifier: event.albumIdentifier, assetIDs: event.receivedAssetIDs)
                     await receiver.start(
                         name: event.name,
                         eventID: event.id,
@@ -29,6 +29,7 @@ struct EventDetailView: View {
                     )
                     await pollRemote(event: event)
                 }
+                .onChange(of: event.receivedAssetIDs) { _, ids in gallery.update(assetIDs: ids) }
                 .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
                 .onDisappear {
                     receiver.stop()

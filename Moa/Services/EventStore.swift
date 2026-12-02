@@ -24,11 +24,13 @@ final class EventStore {
 
     // MARK: Lifecycle
 
-    func createEvent(name: String) async throws -> HostedEvent {
+    /// - Parameter makesAlbum: Also gather the photos into an album named after the event.
+    ///   Either way they land in the library at the date they were taken.
+    func createEvent(name: String, makesAlbum: Bool = true) async throws -> HostedEvent {
         guard await PhotoLibraryService.requestAccess() else { throw PhotoLibraryError.accessDenied }
 
         // An album is nice to have; importing still works without one (e.g. limited access).
-        let albumID = try? await PhotoLibraryService.createAlbum(named: name)
+        let albumID = makesAlbum ? try? await PhotoLibraryService.createAlbum(named: name) : nil
 
         let event = HostedEvent(
             id: UUID().uuidString,
@@ -37,7 +39,8 @@ final class EventStore {
             albumIdentifier: albumID,
             receivedCount: 0,
             lastReceivedAt: nil,
-            uploaders: [:]
+            uploaders: [:],
+            receivedAssetIDs: []
         )
         events.insert(event, at: 0)
         save()
@@ -56,6 +59,9 @@ final class EventStore {
         guard let index = events.firstIndex(where: { $0.id == eventID }) else { return }
         events[index].receivedCount += 1
         events[index].lastReceivedAt = .now
+        if let assetID {
+            events[index].receivedAssetIDs = (events[index].receivedAssetIDs ?? []) + [assetID]
+        }
         if let assetID, let uploader, !uploader.isEmpty {
             var uploaders = events[index].uploaders ?? [:]
             uploaders[assetID] = uploader
@@ -90,12 +96,14 @@ final class EventStore {
         let now = Date.now
         let main = HostedEvent(
             id: UUID().uuidString, name: mainName, createdAt: now, albumIdentifier: albumID,
-            receivedCount: assets.count, lastReceivedAt: now.addingTimeInterval(-120), uploaders: uploaders
+            receivedCount: assets.count, lastReceivedAt: now.addingTimeInterval(-120), uploaders: uploaders,
+            receivedAssetIDs: assets.map(\.localIdentifier)
         )
         func past(_ name: String, days: Double, count: Int) -> HostedEvent {
             let date = now.addingTimeInterval(-days * 86_400)
             return HostedEvent(id: UUID().uuidString, name: name, createdAt: date, albumIdentifier: nil,
-                               receivedCount: count, lastReceivedAt: date.addingTimeInterval(7_200), uploaders: nil)
+                               receivedCount: count, lastReceivedAt: date.addingTimeInterval(7_200), uploaders: nil,
+                               receivedAssetIDs: nil)
         }
         events = [
             main,

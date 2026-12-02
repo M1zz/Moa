@@ -208,7 +208,7 @@ def render(lang, kind):
     body = search_html(lang) if kind == "search" else header_html(lang)
     page = (f'<!doctype html><html lang="{html_lang(lang)}"><head><meta charset="utf-8"><style>'
             f'{BASE_CSS % {"W": W, "H": H}}</style></head><body>{body}{FIT_JS}</body></html>')
-    html_path = pathlib.Path(tempfile.gettempdir()) / f"botaejwo-creative-{lang}-{kind}.html"
+    html_path = pathlib.Path(tempfile.gettempdir()) / f"sendme-creative-{lang}-{kind}.html"
     html_path.write_text(page, encoding="utf-8")
     # 글이 끝까지 안 맞으면 그림을 만들지 않는다(잘린 글이 스토어에 올라가는 것보다 낫다).
     dom = subprocess.run([CHROME, "--headless=new", "--dump-dom", f"--window-size={W},{H}",
