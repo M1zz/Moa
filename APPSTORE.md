@@ -29,7 +29,10 @@ QR 하나로 원본 그대로 모으기
 이벤트를 만들고 QR을 화면에 띄웁니다.
 사진을 보낼 사람이 iPhone 카메라로 QR을 찍습니다.
 보낼 사진과 동영상을 고릅니다.
-사진이 내 사진 앱에 바로 들어옵니다.
+받은 사진을 살펴보고 한 번에 사진 앱에 담습니다.
+
+받기 전에 살펴봅니다
+받은 사진은 먼저 앱 안의 확인할 사진에 모입니다. 크게 보고 잘못 왔거나 원하지 않는 사진은 받지 않기로 표시하세요. 표시한 사진은 사진 앱에 들어가지 않고 지워집니다.
 
 설치도 가입도 필요 없습니다
 보내는 사람은 App Clip으로 보냅니다. 앱을 내려받거나 계정을 만들지 않아도 됩니다.
@@ -59,7 +62,7 @@ HEIC 사진, 라이브 포토, 동영상을 압축하지 않고 그대로 받습
 알아두면 좋은 점
 사진을 받는 동안에는 이벤트 화면을 열어 두세요.
 QR은 이벤트 화면을 열 때마다 새로 만들어집니다.
-iCloud를 거쳐 온 사진은 이벤트 화면을 열면 사진 앱에 들어갑니다.
+iCloud를 거쳐 온 사진은 이벤트 화면을 열면 확인할 사진에 들어옵니다.
 
 ### 키워드
 
@@ -103,7 +106,10 @@ How it works
 Create an event and show its QR code.
 Guests scan it with the iPhone camera.
 They pick the photos and videos they want to share.
-Everything lands in your Photos app right away.
+Look through what came in and add it to Photos in one tap.
+
+Look before you keep
+Received photos wait in the app until you've seen them. View each one large and mark anything you don't want as Don't Accept. Marked items are deleted and never reach Photos.
 
 No app, no account
 Guests send through an App Clip. They don't download anything or sign up.
@@ -133,7 +139,7 @@ Classes and talks
 Good to know
 Keep the event screen open while photos are coming in.
 A fresh QR code is made each time you open an event.
-Photos sent through iCloud are added when you open the event.
+Photos sent through iCloud show up for review when you open the event.
 
 ### 키워드
 
@@ -176,7 +182,10 @@ How it works
 Create an event and show its QR code.
 Guests scan it with the iPhone camera.
 They choose the photos and videos they'd like to share.
-Everything lands in your Photos app straight away.
+Have a look at what's come in and add it to Photos in one tap.
+
+Have a look before you keep
+Received photos wait in the app until you've seen them. View each one large and mark anything you don't want as Don't Accept. Marked items are deleted and never reach Photos.
 
 No app, no account
 Guests send through an App Clip. They don't download anything or sign up.
@@ -206,7 +215,7 @@ Classes and talks
 Good to know
 Keep the event screen open while photos are coming in.
 A fresh QR code is generated every time you open an event.
-Photos that arrive via iCloud are added when you open the event.
+Photos that arrive via iCloud appear for review when you open the event.
 
 ### 키워드
 
@@ -249,7 +258,10 @@ SendMe 是一款用一个二维码就能当场收集聚会照片的 App。
 创建活动，并在屏幕上显示二维码。
 想发照片的人用 iPhone 相机扫描二维码。
 选择要发送的照片和视频。
-照片会直接存入你的“照片”App。
+查看收到的照片，一键存入“照片”App。
+
+先看再收
+收到的照片会先留在 App 里待查看。可以逐张放大查看，不想要的标记为“不接收”。标记过的照片不会存入“照片”App，而是直接删除。
 
 无需安装，无需注册
 发送的人通过 App Clip 发送，不必下载 App，也不用创建账号。
@@ -279,7 +291,7 @@ HEIC 照片、实况照片和视频都不经压缩，原样接收。
 温馨提示
 接收照片期间，请保持活动屏幕打开。
 每次打开活动屏幕，二维码都会重新生成。
-通过 iCloud 传来的照片，会在你打开活动屏幕时存入“照片”App。
+通过 iCloud 传来的照片，会在你打开活动屏幕时进入待查看列表。
 
 ### 키워드
 
@@ -322,7 +334,10 @@ SendMe 是一款用一個 QR Code 就能當場收集聚會照片的 App。
 建立活動，並在螢幕上顯示 QR Code。
 想傳照片的人用 iPhone 相機掃描 QR Code。
 選擇要傳送的照片和影片。
-照片會直接存入你的「照片」App。
+查看收到的照片，一鍵存入「照片」App。
+
+先看再收
+收到的照片會先留在 App 裡待查看。可以逐張放大檢視，不想要的標記為「不接收」。標記過的照片不會存入「照片」App，而是直接刪除。
 
 不必安裝，也不必註冊
 傳送的人透過 App Clip 傳送，不必下載 App，也不用建立帳號。
@@ -352,7 +367,7 @@ HEIC 照片、實況照片和影片都不經壓縮，原樣接收。
 貼心提醒
 接收照片期間，請保持活動畫面開啟。
 每次開啟活動畫面，QR Code 都會重新產生。
-透過 iCloud 傳來的照片，會在你開啟活動畫面時存入「照片」App。
+透過 iCloud 傳來的照片，會在你開啟活動畫面時進入待查看清單。
 
 ### 키워드
 
@@ -395,7 +410,10 @@ SendMeは、イベントで撮った写真をQR一つでその場で集めるア
 イベントを作成して、画面にQRを表示します。
 写真を送る人が、iPhoneのカメラでQRを読み取ります。
 送りたい写真や動画を選びます。
-写真があなたの写真アプリにそのまま入ります。
+届いた写真を確認して、まとめて写真アプリに追加します。
+
+追加する前に確認できます
+届いた写真は、まずアプリ内で確認待ちになります。1枚ずつ大きく見て、間違って届いたものや不要なものは「これは受け取らない」に。印を付けた写真は写真アプリに入らず、削除されます。
 
 インストールも登録も不要です
 送る人はApp Clipで送信します。アプリのダウンロードもアカウント作成も必要ありません。
@@ -425,7 +443,7 @@ HEIC写真、ライブフォト、動画を圧縮せず、そのまま受け取�
 知っておくと便利なこと
 写真を受け取っている間は、イベント画面を開いたままにしてください。
 QRはイベント画面を開くたびに新しく作られます。
-iCloud経由で届いた写真は、イベント画面を開くと写真アプリに入ります。
+iCloud経由で届いた写真は、イベント画面を開くと確認待ちに入ります。
 
 ### 키워드
 
@@ -469,7 +487,10 @@ SendMe собирает фото со всего вашего мероприят
 Создайте событие и покажите его QR-код.
 Гости сканируют его камерой iPhone.
 Они выбирают фото и видео, которыми хотят поделиться.
-Всё сразу попадает в ваше приложение «Фото».
+Просмотрите полученное и добавьте в «Фото» одним касанием.
+
+Сначала посмотрите
+Полученные фото сначала ждут в приложении. Откройте любое крупно и отметьте ненужные как «Не принимать». Отмеченные удаляются и в «Фото» не попадают.
 
 Без приложения и регистрации
 Гости отправляют файлы через App Clip. Скачивать ничего и регистрироваться не нужно.
@@ -499,7 +520,7 @@ SendMe собирает фото со всего вашего мероприят
 Хорошо знать
 Пока фото приходят, держите экран события открытым.
 QR-код создаётся заново при каждом открытии события.
-Фото, пришедшие через iCloud, добавляются, когда вы открываете событие.
+Фото, пришедшие через iCloud, появляются на проверку, когда вы открываете событие.
 
 ### 키워드
 
@@ -543,7 +564,10 @@ Cómo funciona
 Crea un evento y muestra su código QR.
 Los invitados lo escanean con la cámara del iPhone.
 Eligen las fotos y los vídeos que quieren compartir.
-Todo llega al momento a tu app Fotos.
+Revisa lo que ha llegado y añádelo a Fotos con un toque.
+
+Mira antes de guardar
+Las fotos recibidas esperan primero en la app. Ábrelas en grande y marca como No aceptar las que no quieras. Las marcadas se eliminan y nunca llegan a Fotos.
 
 Sin app y sin cuenta
 Los invitados envían a través de un App Clip. No descargan nada ni se registran.
@@ -573,7 +597,7 @@ Clases y charlas
 Conviene saber
 Mantén abierta la pantalla del evento mientras llegan las fotos.
 Cada vez que abres un evento se genera un QR nuevo.
-Las fotos enviadas por iCloud se añaden cuando abres el evento.
+Las fotos enviadas por iCloud aparecen para revisar cuando abres el evento.
 
 ### 키워드
 
@@ -617,7 +641,10 @@ So funktioniert es
 Erstelle ein Event und zeig den QR-Code.
 Gäste scannen ihn mit der iPhone-Kamera.
 Sie wählen die Fotos und Videos aus, die sie teilen möchten.
-Alles landet sofort in deiner Fotos-App.
+Sieh dir an, was angekommen ist, und füg es mit einem Tippen zu Fotos hinzu.
+
+Erst ansehen, dann behalten
+Empfangene Fotos warten zuerst in der App. Sieh sie dir groß an und markiere Unerwünschtes mit „Nicht annehmen“. Markiertes wird gelöscht und landet nie in Fotos.
 
 Keine App, kein Konto
 Gäste senden über einen App Clip. Sie laden nichts herunter und melden sich nirgends an.
@@ -647,7 +674,7 @@ Kurse und Vorträge
 Gut zu wissen
 Lass den Event-Bildschirm geöffnet, während Fotos ankommen.
 Bei jedem Öffnen eines Events wird ein neuer QR-Code erstellt.
-Fotos, die über iCloud kommen, werden beim Öffnen des Events hinzugefügt.
+Fotos, die über iCloud kommen, erscheinen zum Prüfen, sobald du das Event öffnest.
 
 ### 키워드
 
@@ -691,7 +718,10 @@ Comment ça marche
 Créez un événement et affichez son QR code.
 Les invités le scannent avec l’appareil photo de l’iPhone.
 Ils choisissent les photos et vidéos à partager.
-Tout arrive aussitôt dans votre app Photos.
+Parcourez ce que vous avez reçu et ajoutez-le à Photos d’un seul geste.
+
+Un coup d’œil avant de garder
+Les photos reçues attendent d’abord dans l’app. Agrandissez-les et marquez celles dont vous ne voulez pas comme « Ne pas accepter ». Les éléments marqués sont supprimés et n’arrivent jamais dans Photos.
 
 Pas d’app, pas de compte
 Les invités envoient via un App Clip. Ils ne téléchargent rien et ne créent aucun compte.
@@ -721,7 +751,7 @@ Cours et conférences
 Bon à savoir
 Gardez l’écran de l’événement ouvert pendant la réception des photos.
 Un nouveau QR code est créé chaque fois que vous ouvrez un événement.
-Les photos passées par iCloud sont ajoutées quand vous ouvrez l’événement.
+Les photos passées par iCloud apparaissent à vérifier quand vous ouvrez l’événement.
 
 ### 키워드
 
@@ -765,7 +795,10 @@ Come si usa
 Crea un evento e mostra il QR sullo schermo.
 Chi vuole inviare le foto inquadra il QR con la fotocamera dell'iPhone.
 Sceglie le foto e i video da inviare.
-Le foto arrivano subito nella tua app Foto.
+Controlla le foto ricevute e aggiungile a Foto con un tocco.
+
+Prima guardi, poi tieni
+Le foto ricevute aspettano prima nell'app. Guardale in grande e contrassegna come Non accettare quelle che non vuoi. Quelle contrassegnate vengono eliminate e non finiscono mai in Foto.
 
 Niente app, niente account
 Chi invia usa una App Clip. Non deve scaricare nulla né creare un account.
@@ -795,7 +828,7 @@ Corsi di studio e conferenze
 Da sapere
 Tieni aperta la schermata dell'evento mentre ricevi le foto.
 Il QR viene rigenerato ogni volta che apri la schermata dell'evento.
-Le foto arrivate tramite iCloud vengono aggiunte a Foto quando apri l'evento.
+Le foto arrivate tramite iCloud compaiono da controllare quando apri l'evento.
 
 ### 키워드
 
@@ -839,7 +872,10 @@ Como funciona
 Crie um evento e mostre o QR na tela.
 Quem vai enviar fotos escaneia o QR com a câmera do iPhone.
 A pessoa escolhe as fotos e os vídeos que quer mandar.
-As fotos entram direto no seu app Fotos.
+Revise o que chegou e adicione ao Fotos com um toque.
+
+Veja antes de guardar
+As fotos recebidas esperam primeiro no app. Amplie cada uma e marque como Não aceitar o que você não quer. Os itens marcados são apagados e nunca entram no Fotos.
 
 Sem app, sem cadastro
 Quem envia usa um App Clip. Não precisa baixar nada nem criar conta.
@@ -869,7 +905,7 @@ Aulas e palestras
 Bom saber
 Deixe a tela do evento aberta enquanto as fotos chegam.
 Um QR novo é gerado toda vez que você abre um evento.
-As fotos que passaram pelo iCloud entram no Fotos quando você abre o evento.
+As fotos que passaram pelo iCloud aparecem para revisar quando você abre o evento.
 
 ### 키워드
 
@@ -913,7 +949,10 @@ SendMe รวมรูปจากงานของคุณไว้ในท�
 สร้างอีเวนต์แล้วแสดง QR บนหน้าจอ
 คนที่จะส่งรูปสแกน QR ด้วยกล้อง iPhone
 เลือกรูปและวิดีโอที่ต้องการส่ง
-รูปจะเข้าแอปรูปภาพของคุณทันที
+ตรวจดูรูปที่ได้รับ แล้วเพิ่มลงแอปรูปภาพได้ในแตะเดียว
+
+ดูก่อนค่อยเก็บ
+รูปที่ได้รับจะรอให้คุณตรวจดูในแอปก่อน แตะดูภาพใหญ่ แล้วทำเครื่องหมาย “ไม่รับ” กับรูปที่ไม่ต้องการ รูปที่ทำเครื่องหมายไว้จะถูกลบและไม่เข้าแอปรูปภาพ
 
 ไม่ต้องโหลดแอป ไม่ต้องสมัครสมาชิก
 ผู้ส่งใช้ App Clip ไม่ต้องดาวน์โหลดอะไรหรือสร้างบัญชี
@@ -943,7 +982,7 @@ SendMe รวมรูปจากงานของคุณไว้ในท�
 ควรรู้
 เปิดหน้าจออีเวนต์ค้างไว้ขณะที่รูปกำลังเข้ามา
 QR ใหม่จะถูกสร้างทุกครั้งที่คุณเปิดอีเวนต์
-รูปที่ส่งผ่าน iCloud จะเข้าแอปรูปภาพเมื่อคุณเปิดอีเวนต์
+รูปที่ส่งผ่าน iCloud จะมารอให้ตรวจดูเมื่อคุณเปิดอีเวนต์
 
 ### 키워드
 
@@ -987,7 +1026,10 @@ Cách dùng
 Tạo sự kiện và hiện mã QR trên màn hình.
 Người muốn gửi ảnh dùng camera iPhone quét mã QR.
 Họ chọn ảnh và video muốn gửi.
-Ảnh vào thẳng ứng dụng Ảnh của bạn.
+Xem lại ảnh đã nhận và thêm vào Ảnh chỉ với một chạm.
+
+Xem trước rồi mới nhận
+Ảnh nhận được sẽ chờ trong ứng dụng trước. Chạm để xem lớn và đánh dấu Không nhận cho ảnh bạn không muốn. Mục đã đánh dấu sẽ bị xóa và không bao giờ vào Ảnh.
 
 Không cần ứng dụng, không cần tài khoản
 Người gửi dùng App Clip. Không phải tải gì hay đăng ký tài khoản.
@@ -1017,7 +1059,7 @@ Lớp học và buổi diễn thuyết
 Lưu ý
 Hãy mở màn hình sự kiện trong lúc ảnh đang về.
 Mỗi lần bạn mở sự kiện, một mã QR mới sẽ được tạo.
-Ảnh gửi qua iCloud sẽ vào ứng dụng Ảnh khi bạn mở sự kiện.
+Ảnh gửi qua iCloud sẽ chờ bạn xem lại khi bạn mở sự kiện.
 
 ### 키워드
 
@@ -1061,7 +1103,10 @@ Jak to funguje
 Vytvořte událost a ukažte její QR kód.
 Hosté ho naskenují fotoaparátem iPhonu.
 Vyberou fotky a videa, které chtějí sdílet.
-Všechno se hned objeví ve vaší aplikaci Fotky.
+Prohlédněte si, co přišlo, a jedním klepnutím to přidejte do Fotek.
+
+Nejdřív se podívat, pak uložit
+Přijaté fotky nejprve čekají v aplikaci. Prohlédněte si je zvětšené a nechtěné označte jako Nepřijímat. Označené se smažou a do Fotek se nikdy nedostanou.
 
 Bez aplikace, bez účtu
 Hosté posílají přes App Clip. Nic nestahují a nikde se neregistrují.
@@ -1091,7 +1136,7 @@ Hodiny a přednášky
 Dobré vědět
 Během příjmu fotek nechte obrazovku události otevřenou.
 Při každém otevření události se vytvoří nový QR kód.
-Fotky odeslané přes iCloud se přidají, až událost otevřete.
+Fotky odeslané přes iCloud se objeví ke kontrole, až událost otevřete.
 
 ### 키워드
 
@@ -1135,7 +1180,10 @@ Sådan virker det
 Opret en begivenhed og vis dens QR-kode.
 Gæsterne scanner den med iPhones kamera.
 De vælger de billeder og videoer, de vil dele.
-Det hele lander med det samme i din Fotos-app.
+Gennemse det, du har fået, og føj det til Fotos med ét tryk.
+
+Se først, gem bagefter
+Modtagne billeder venter først i appen. Se dem i stor størrelse, og marker det, du ikke vil have, som Modtag ikke. Markerede emner slettes og kommer aldrig ind i Fotos.
 
 Ingen app, ingen konto
 Gæsterne sender via et App Clip. De henter ikke noget og opretter ingen konto.
@@ -1165,7 +1213,7 @@ Undervisning og foredrag
 Godt at vide
 Lad begivenhedens skærm være åben, mens billederne kommer ind.
 Der laves en ny QR-kode, hver gang du åbner en begivenhed.
-Billeder sendt via iCloud tilføjes, når du åbner begivenheden.
+Billeder sendt via iCloud dukker op til gennemsyn, når du åbner begivenheden.
 
 ### 키워드
 
@@ -1209,7 +1257,10 @@ SendMe: Φωτό εκδηλώσεων
 Δημιουργήστε μια εκδήλωση και δείξτε το QR της.
 Οι καλεσμένοι το σαρώνουν με την κάμερα του iPhone.
 Επιλέγουν τις φωτογραφίες και τα βίντεο που θέλουν να μοιραστούν.
-Όλα μπαίνουν αμέσως στην εφαρμογή Φωτογραφίες σας.
+Ελέγξτε όσα λάβατε και προσθέστε τα στις Φωτογραφίες με ένα άγγιγμα.
+
+Πρώτα κοιτάτε, μετά κρατάτε
+Οι φωτογραφίες που λαμβάνετε περιμένουν πρώτα μέσα στην εφαρμογή. Δείτε τες σε μεγέθυνση και επισημάνετε ό,τι δεν θέλετε ως «Να μη γίνει αποδοχή». Όσα επισημάνατε διαγράφονται και δεν μπαίνουν ποτέ στις Φωτογραφίες.
 
 Χωρίς εφαρμογή, χωρίς λογαριασμό
 Οι καλεσμένοι στέλνουν μέσω App Clip. Δεν κατεβάζουν τίποτα και δεν κάνουν εγγραφή.
@@ -1239,7 +1290,7 @@ SendMe: Φωτό εκδηλώσεων
 Καλό είναι να ξέρετε
 Κρατήστε ανοιχτή την οθόνη της εκδήλωσης όσο έρχονται φωτογραφίες.
 Νέο QR δημιουργείται κάθε φορά που ανοίγετε μια εκδήλωση.
-Οι φωτογραφίες που στάλθηκαν μέσω iCloud προστίθενται όταν ανοίξετε την εκδήλωση.
+Οι φωτογραφίες που στάλθηκαν μέσω iCloud εμφανίζονται για έλεγχο όταν ανοίξετε την εκδήλωση.
 
 ### 키워드
 
@@ -1283,7 +1334,10 @@ Näin se toimii
 Luo tapahtuma ja näytä sen QR-koodi.
 Vieraat skannaavat sen iPhonen kameralla.
 He valitsevat jaettavat kuvat ja videot.
-Kaikki päätyy heti Kuvat-appiisi.
+Katso saapuneet kuvat ja lisää ne Kuviin yhdellä napautuksella.
+
+Katso ennen kuin tallennat
+Saapuneet kuvat odottavat ensin apissa. Katso ne suurempana ja merkitse ei-toivotut valinnalla Älä hyväksy. Merkityt poistetaan, eivätkä ne koskaan päädy Kuviin.
 
 Ei sovellusta, ei tiliä
 Vieraat lähettävät App Clipin kautta. He eivät lataa mitään eivätkä rekisteröidy.
@@ -1313,7 +1367,7 @@ Kursseille ja esitelmiin
 Hyvä tietää
 Pidä tapahtuman näyttö auki, kun kuvia tulee sisään.
 Uusi QR-koodi luodaan aina, kun avaat tapahtuman.
-iCloudin kautta lähetetyt kuvat lisätään, kun avaat tapahtuman.
+iCloudin kautta lähetetyt kuvat tulevat tarkistettaviksi, kun avaat tapahtuman.
 
 ### 키워드
 
@@ -1357,7 +1411,10 @@ Cara pakainya
 Buat acara dan tampilkan kode QR-nya.
 Tamu memindainya dengan kamera iPhone.
 Mereka memilih foto dan video yang ingin dikirim.
-Semuanya langsung masuk ke app Foto di iPhone-mu.
+Tinjau foto yang masuk, lalu tambahkan ke Foto dengan sekali ketuk.
+
+Lihat dulu sebelum disimpan
+Foto yang diterima menunggu dulu di dalam app. Lihat dalam ukuran besar dan tandai yang tidak kamu inginkan sebagai Jangan Terima. Yang ditandai akan dihapus dan tidak pernah masuk ke Foto.
 
 Tanpa app, tanpa akun
 Tamu mengirim lewat App Clip. Tidak perlu mengunduh apa pun atau mendaftar.
@@ -1387,7 +1444,7 @@ Kelas dan seminar
 Perlu diketahui
 Biarkan layar acara tetap terbuka selama foto masuk.
 Kode QR baru dibuat setiap kali kamu membuka acara.
-Foto yang dikirim lewat iCloud masuk saat kamu membuka acara.
+Foto yang dikirim lewat iCloud muncul untuk ditinjau saat kamu membuka acara.
 
 ### 키워드
 
@@ -1431,7 +1488,10 @@ Slik fungerer det
 Opprett et arrangement og vis QR-koden.
 Gjestene skanner den med iPhone-kameraet.
 De velger bildene og videoene de vil dele.
-Alt havner med en gang i Bilder-appen din.
+Se gjennom det du har fått, og legg det til i Bilder med ett trykk.
+
+Se først, behold etterpå
+Mottatte bilder venter først i appen. Se dem i stort format, og merk det du ikke vil ha, som Ikke godta. Merkede objekter slettes og havner aldri i Bilder.
 
 Ingen app, ingen konto
 Gjestene sender via et App Clip. De laster ikke ned noe og trenger ikke registrere seg.
@@ -1461,7 +1521,7 @@ Kurs og foredrag
 Greit å vite
 Ha arrangementsskjermen åpen mens bildene kommer inn.
 Det lages en ny QR-kode hver gang du åpner et arrangement.
-Bilder sendt via iCloud legges til når du åpner arrangementet.
+Bilder sendt via iCloud dukker opp til gjennomsyn når du åpner arrangementet.
 
 ### 키워드
 
@@ -1505,7 +1565,10 @@ Zo werkt het
 Maak een evenement aan en laat de QR-code zien.
 Gasten scannen hem met de iPhone-camera.
 Ze kiezen de foto's en video's die ze willen delen.
-Alles staat meteen in je Foto's-app.
+Bekijk wat er binnen is en zet het met één tik in Foto's.
+
+Eerst kijken, dan bewaren
+Ontvangen foto's wachten eerst in de app. Bekijk ze groot en markeer wat je niet wilt als Niet accepteren. Gemarkeerde onderdelen worden verwijderd en komen nooit in Foto's.
 
 Geen app, geen account
 Gasten sturen via een App Clip. Ze downloaden niets en hoeven zich nergens aan te melden.
@@ -1535,7 +1598,7 @@ Lessen en lezingen
 Goed om te weten
 Houd het evenementscherm open terwijl er foto's binnenkomen.
 Elke keer dat je een evenement opent, wordt een nieuwe QR-code gemaakt.
-Foto's die via iCloud zijn verstuurd, worden toegevoegd zodra je het evenement opent.
+Foto's die via iCloud zijn verstuurd, staan klaar om te bekijken zodra je het evenement opent.
 
 ### 키워드
 
@@ -1579,7 +1642,10 @@ Jak to działa
 Utwórz wydarzenie i pokaż jego kod QR.
 Goście skanują go aparatem iPhone'a.
 Wybierają zdjęcia i filmy, które chcą wysłać.
-Wszystko od razu trafia do Twojej aplikacji Zdjęcia.
+Przejrzyj, co przyszło, i jednym stuknięciem dodaj do Zdjęć.
+
+Najpierw oglądasz, potem zachowujesz
+Odebrane zdjęcia najpierw czekają w aplikacji. Obejrzyj je w powiększeniu, a niechciane oznacz jako Nie przyjmuj. Oznaczone zostaną usunięte i nigdy nie trafią do Zdjęć.
 
 Bez aplikacji i konta
 Goście wysyłają zdjęcia przez App Clip. Nic nie pobierają i nie zakładają konta.
@@ -1609,7 +1675,7 @@ Zajęciach i wykładach
 Warto wiedzieć
 Podczas odbierania zdjęć zostaw otwarty ekran wydarzenia.
 Nowy kod QR powstaje przy każdym otwarciu wydarzenia.
-Zdjęcia przesłane przez iCloud trafiają do Zdjęć po otwarciu wydarzenia.
+Zdjęcia przesłane przez iCloud czekają na sprawdzenie po otwarciu wydarzenia.
 
 ### 키워드
 
@@ -1653,7 +1719,10 @@ Så fungerar det
 Skapa ett event och visa dess QR-kod.
 Gästerna skannar den med iPhone-kameran.
 De väljer de bilder och videor de vill dela.
-Allt hamnar direkt i din Bilder-app.
+Gå igenom det du fått och lägg till det i Bilder med ett tryck.
+
+Titta först, spara sen
+Mottagna bilder väntar först i appen. Se dem i stort format och markera det du inte vill ha som Ta inte emot. Markerade objekt raderas och hamnar aldrig i Bilder.
 
 Ingen app, inget konto
 Gästerna skickar via ett App Clip. De behöver inte ladda ner något eller registrera sig.
@@ -1683,7 +1752,7 @@ Kurser och föredrag
 Bra att veta
 Låt eventskärmen vara öppen medan bilder kommer in.
 En ny QR-kod skapas varje gång du öppnar ett event.
-Bilder som skickats via iCloud läggs till när du öppnar eventet.
+Bilder som skickats via iCloud dyker upp för granskning när du öppnar eventet.
 
 ### 키워드
 
@@ -1727,7 +1796,10 @@ Nasıl çalışır
 Bir etkinlik oluşturun ve QR kodunu gösterin.
 Misafirler iPhone kamerasıyla okutur.
 Paylaşmak istedikleri fotoğraf ve videoları seçerler.
-Her şey hemen Fotoğraflar uygulamanıza girer.
+Gelenleri inceleyin ve tek dokunuşla Fotoğraflar'a ekleyin.
+
+Önce bakın, sonra saklayın
+Gelen fotoğraflar önce uygulamada bekler. Büyüterek bakın ve istemediklerinizi Kabul Etme olarak işaretleyin. İşaretlenenler silinir, Fotoğraflar'a hiç eklenmez.
 
 Uygulama yok, hesap yok
 Misafirler App Clip ile gönderir. Hiçbir şey indirmez, kayıt olmaz.
@@ -1757,7 +1829,7 @@ Dersler ve konuşmalar
 Bilmekte fayda var
 Fotoğraflar gelirken etkinlik ekranını açık tutun.
 Etkinliği her açtığınızda yeni bir QR kod oluşur.
-iCloud üzerinden gelen fotoğraflar etkinliği açınca Fotoğraflar'a eklenir.
+iCloud üzerinden gelen fotoğraflar, etkinliği açtığınızda incelemenizi bekler.
 
 ### 키워드
 
@@ -1803,12 +1875,12 @@ After a wedding, a class trip or a school event, the best photos sit scattered a
 
 WHO IT IS FOR AND HOW IT IS USED
 For anyone who wants everyone's photos in one place: a couple at their wedding, a teacher on a field trip, an organizer at a conference or academy showcase.
-The host shows one QR code. Each guest scans it with the Camera app and picks photos. Nothing to install, no account, no sign-in. Every photo and video arrives in the host's Photos app as the original file (HEIC, Live Photos, video) in an album named after the event, at the moment it was actually taken, so the event reads as one timeline.
+The host shows one QR code. Each guest scans it with the Camera app and picks photos. Nothing to install, no account, no sign-in. Photos wait in the app for the host to review, then go into Photos as originals (HEIC, Live Photos, video) in an album named after the event, at the moment each was taken.
 
 WHAT IS UNIQUE, BUILT ON APPLE TECHNOLOGIES
 App Clip: guests send without installing anything, opened from a QR through an advanced App Clip experience.
 Network framework: photos go phone to phone over the local network with no server in between.
-Peer-to-peer Wi-Fi with Bonjour: guests who have the app can send with no internet and no router at all, iPhone to iPhone, even in halls with no usable Wi-Fi. Only someone who scanned the host's QR code holds the key, so being nearby is not enough to send.
+Peer-to-peer Wi-Fi with Bonjour: guests who have the app can send with no internet and no router at all, iPhone to iPhone. Only someone who scanned the host's QR code holds the key, so being nearby is not enough to send.
 VisionKit DataScannerViewController: the app scans the host's QR on device, offline.
 PhotoKit: originals are imported with their paired Live Photo video, with the creation date and location set explicitly.
 PHPicker in current representation mode: originals leave the guest's phone without any photo library permission.
@@ -1824,7 +1896,7 @@ HOW TO REVIEW (two iPhones, no account needed)
 1. On the host iPhone, open SendMe, tap +, enter any name and tap Create. The event screen shows a QR code. Keep it open.
 2. On the guest iPhone, scan the QR with the Camera app and tap Open on the App Clip card (com.leeo.moa.Clip).
 3. Tap Choose Photos and Videos, pick a few and send.
-4. On the host iPhone they appear in Photos, in an album with the event name, at the time each was taken.
+4. On the host iPhone they wait under To Review on the event screen. Tap Add All to Photos: they go into Photos, in an album with the event name, at the time each was taken.
 No internet: install SendMe on both iPhones, turn on Airplane Mode and then Wi-Fi only. On the guest iPhone tap the paper plane (Send Photos), scan the host's QR, pick photos and send.
 Far away: if the two iPhones are not on the same network, the App Clip sends through iCloud automatically and the host receives them on the event screen or in the background.
 If a guest cannot scan, tap Send Invite Link on the host's event screen and open the link on the guest iPhone.
