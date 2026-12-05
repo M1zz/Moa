@@ -3,8 +3,9 @@ import Network
 import Observation
 import UIKit
 
-/// Listens on the local network and imports whatever guests nearby send straight into Photos,
-/// then shares it with the album's other members through its feed (`RemoteSender`).
+/// Listens on the local network and keeps whatever guests nearby send for the user to look at
+/// (`PendingPhoto`) — it goes into Photos only once they say so — then shares it with the
+/// album's other members through its feed (`RemoteSender`).
 @MainActor
 @Observable
 final class DirectReceiver {
@@ -20,20 +21,19 @@ final class DirectReceiver {
     private(set) var receivedCount = 0
     private(set) var failedCount = 0
     private(set) var lastMessage: String?
-    /// Called on the main actor after each item lands in Photos, with the new asset's id and
-    /// who sent it, so the host can show the sender next to the photo later.
-    var onImport: ((_ assetID: String?, _ uploader: String?) -> Void)?
+    /// Called on the main actor with each item received, now waiting to be put in Photos.
+    var onReceive: ((PendingPhoto) -> Void)?
     /// Called with the feed record once a received item is shared with the album, so this
     /// iPhone doesn't bring it in a second time.
     var onShared: ((_ record: String) -> Void)?
 
     private var listener: NWListener?
-    private var albumIdentifier: String?
+    private var eventID: String?
     private let queue = DispatchQueue(label: "moa.direct.receiver")
 
     /// Listens with the event's own key, on `preferredPort` when it is free, so a QR shown
     /// earlier in the event still reaches this iPhone.
-    func start(name: String?, eventID: String, albumIdentifier: String?, key: String, preferredPort: UInt16?) async {
+    func start(name: String?, eventID: String, key: String, preferredPort: UInt16?) async {
         guard listener == nil else { return }
         state = .starting
 
@@ -41,7 +41,7 @@ final class DirectReceiver {
             state = .failed(PhotoLibraryError.accessDenied.localizedDescription)
             return
         }
-        self.albumIdentifier = albumIdentifier
+        self.eventID = eventID
 
         // No Wi-Fi network is fine: app users nearby still find this iPhone directly (`NearbyTransfer`).
         let address = LocalAddress.current()
@@ -111,7 +111,10 @@ final class DirectReceiver {
 
     private func accept(_ connection: NWConnection, key: String) {
         let queue = queue
-        let albumIdentifier = albumIdentifier
+        guard let eventID else {
+            connection.cancel()
+            return
+        }
         // Leaving the app mid-transfer shouldn't drop the photo already on its way:
         // ask for a little time to finish this one item.
         let background = BackgroundTime(name: "moa.receive") { connection.cancel() }
@@ -129,27 +132,16 @@ final class DirectReceiver {
                 defer { watchdog.stop() }
                 let item = try await Self.receiveItem(from: connection, key: key, watchdog: watchdog)
                 received = item
-                let assetID = try await PhotoLibraryService.importAsset(
-                    photo: item.files[.photo],
-                    pairedVideo: item.files[.pairedVideo],
-                    video: item.files[.video],
-                    capturedAt: item.capturedAt,
-                    location: item.location,
-                    albumIdentifier: albumIdentifier
+                // Not into Photos yet: it waits where the user can look at it first.
+                let pending = try PendingFiles.stash(
+                    files: item.files, uploader: item.uploader, capturedAt: item.capturedAt,
+                    location: item.location, eventID: eventID
                 )
                 reply = DirectTransfer.replyOK
                 receivedCount += 1
-                #if DEBUG
-                NSLog("[moa] imported: \(await PhotoLibraryService.debugDescribeLatest(albumIdentifier: albumIdentifier))")
-                #endif
-                onImport?(assetID, item.uploader)
-                let isVideo = item.files[.video] != nil
-                lastMessage = switch (item.uploader, isVideo) {
-                case let (name?, true): String(localized: "\(name) 님이 보낸 동영상을 넣었어요.")
-                case let (name?, false): String(localized: "\(name) 님이 보낸 사진을 넣었어요.")
-                case (nil, true): String(localized: "동영상을 하나 넣었어요.")
-                case (nil, false): String(localized: "사진을 하나 넣었어요.")
-                }
+                onReceive?(pending)
+                // The new arrival shows up in the waiting grid itself; only failures need a line.
+                lastMessage = nil
             } catch DirectTransferError.rejected {
                 // Wrong key: someone else on the network. Don't count it as a failed photo.
             } catch {

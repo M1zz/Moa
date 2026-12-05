@@ -1,5 +1,127 @@
 # 릴리즈 노트
 
+## 2026.49.3
+
+### 앱스토어 (한국어)
+
+받은 사진을 사진첩에 담기 전에 먼저 살펴볼 수 있어요
+잘못 왔거나 원하지 않는 사진은 이건 받지 않기로 표시하고 나머지만 한 번에 담아요
+
+### App Store (English)
+
+Review received photos before they go into Photos
+Mark anything unwanted as Don’t Accept and add the rest in one tap
+
+### App Store (en-GB)
+
+Review received photos before they go into Photos
+Mark anything unwanted as Don’t Accept and add the rest in one tap
+
+### 앱스토어 (중국어 간체) (zh-Hans)
+
+收到的照片可先查看再存入“照片”
+不想要的可标记为不接收，其余一次全部存入
+
+### 앱스토어 (중국어 번체) (zh-Hant)
+
+收到的照片可先查看再存入「照片」
+不想要的可標記為不接收，其餘一次全部存入
+
+### 앱스토어 (일본어) (ja)
+
+受け取った写真を写真アプリに入れる前に確認できます
+不要なものは受け取らないにして、残りをまとめて追加できます
+
+### 앱스토어 (러시아어) (ru)
+
+Полученные фото можно просмотреть до добавления в Фото
+Отметьте ненужные как Не принимать и добавьте остальные одним касанием
+
+### 앱스토어 (스페인어) (es)
+
+Revisa las fotos recibidas antes de que entren en Fotos
+Marca las que no quieras como No aceptar y añade el resto de una vez
+
+### 앱스토어 (독일어) (de)
+
+Prüfe empfangene Fotos, bevor sie in Fotos landen
+Markiere Unerwünschtes mit Nicht annehmen und füge den Rest auf einmal hinzu
+
+### 앱스토어 (프랑스어) (fr)
+
+Vérifiez les photos reçues avant leur ajout à Photos
+Marquez les indésirables comme Ne pas accepter et ajoutez le reste en une fois
+
+### 앱스토어 (이탈리아어) (it)
+
+Controlla le foto ricevute prima che entrino in Foto
+Contrassegna quelle indesiderate come Non accettare e aggiungi il resto in un tocco
+
+### 앱스토어 (포르투갈어 브라질) (pt-BR)
+
+Revise as fotos recebidas antes de irem para o Fotos
+Marque as indesejadas como Não aceitar e adicione o restante de uma vez
+
+### 앱스토어 (태국어) (th)
+
+ตรวจดูรูปที่ได้รับก่อนเพิ่มลงในแอปรูปภาพ
+ทำเครื่องหมายไม่รับกับรูปที่ไม่ต้องการ แล้วเพิ่มที่เหลือในครั้งเดียว
+
+### 앱스토어 (베트남어) (vi)
+
+Xem ảnh đã nhận trước khi thêm vào Ảnh
+Đánh dấu Không nhận cho ảnh không mong muốn và thêm phần còn lại trong một lần chạm
+
+### 앱스토어 (체코어) (cs)
+
+Přijaté fotky si prohlédněte, než se přidají do Fotek
+Nechtěné označte jako Nepřijímat a zbytek přidejte najednou
+
+### 앱스토어 (덴마크어) (da)
+
+Gennemse modtagne billeder, før de lægges i Fotos
+Marker uønskede som Modtag ikke, og tilføj resten på én gang
+
+### 앱스토어 (그리스어) (el)
+
+Ελέγξτε τις φωτογραφίες που λάβατε πριν μπουν στις Φωτογραφίες
+Επισημάνετε τις ανεπιθύμητες χωρίς αποδοχή και προσθέστε τις υπόλοιπες με μία κίνηση
+
+### 앱스토어 (핀란드어) (fi)
+
+Tarkista vastaanotetut kuvat ennen kuin ne lisätään Kuviin
+Merkitse ei-toivotut valinnalla Älä hyväksy ja lisää loput kerralla
+
+### 앱스토어 (인도네시아어) (id)
+
+Tinjau foto yang diterima sebelum masuk ke Foto
+Tandai yang tidak diinginkan sebagai Jangan Terima dan tambahkan sisanya sekaligus
+
+### 앱스토어 (노르웨이어(보크말)) (nb)
+
+Se gjennom mottatte bilder før de legges i Bilder
+Merk uønskede som Ikke godta, og legg til resten på én gang
+
+### 앱스토어 (네덜란드어) (nl)
+
+Bekijk ontvangen foto’s voordat ze in Foto’s komen
+Markeer ongewenste als Niet accepteren en voeg de rest in één keer toe
+
+### 앱스토어 (폴란드어) (pl)
+
+Przejrzyj otrzymane zdjęcia, zanim trafią do Zdjęć
+Oznacz niechciane jako Nie przyjmuj i dodaj resztę jednym stuknięciem
+
+### 앱스토어 (스웨덴어) (sv)
+
+Granska mottagna bilder innan de läggs i Bilder
+Markera oönskade som Ta inte emot och lägg till resten på en gång
+
+### 앱스토어 (튀르키예어) (tr)
+
+Alınan fotoğrafları Fotoğraflar’a eklenmeden önce inceleyin
+İstemediklerinizi Kabul Etme olarak işaretleyip kalanını tek dokunuşla ekleyin
+
 ## 2026.49.2
 
 ### 앱스토어 (한국어)

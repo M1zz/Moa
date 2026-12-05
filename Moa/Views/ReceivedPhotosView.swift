@@ -9,6 +9,8 @@ struct ReceivedPhotosView: View {
     let uploaders: [String: String]
     /// 앨범 이름. 여울에 순간으로 남길 때 제목이 된다.
     var albumName = ""
+    /// Off while photos are still waiting to be looked at: the album isn't really empty then.
+    var showsEmptyHint = true
 
     @State private var opened: OpenedAsset?
 
@@ -17,10 +19,12 @@ struct ReceivedPhotosView: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 12) {
             if assets.isEmpty {
+                if showsEmptyHint {
                 Text("아직 받은 사진이 없어요. QR을 보여주면 여기에 쌓여요.")
                     .font(.body)
                     .foregroundStyle(.secondary)
                     .frame(maxWidth: .infinity, alignment: .leading)
+                }
             } else {
                 HStack(alignment: .firstTextBaseline) {
                     Text("받은 사진 \(assets.count)개")

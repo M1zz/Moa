@@ -33,6 +33,9 @@ struct HostedEvent: Codable, Identifiable, Hashable {
     /// Every Photos asset brought into this album, oldest first. Albums made without a Photos
     /// album find their photos through this. Optional so events saved before it still load.
     var receivedAssetIDs: [String]?
+    /// Received but not in Photos yet: waiting for the user to look and put them in
+    /// (`PendingPhoto`). Optional so events saved before it still load.
+    var pending: [PendingPhoto]?
 
     var isJoined: Bool { joined ?? false }
 

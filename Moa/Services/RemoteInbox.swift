@@ -2,16 +2,16 @@ import CryptoKit
 import Foundation
 
 /// Reads an album's shared feed in iCloud (see `RemoteTransfer`): every item this device
-/// hasn't seen yet is decrypted and put in its own Photos album. Nothing is deleted — the
-/// other members still need it.
+/// hasn't seen yet is decrypted and kept for the user to look at (`PendingPhoto`) before it
+/// goes into Photos. Nothing is deleted from the feed — the other members still need it.
 enum RemoteInbox {
     private static let service = CloudKitWebService()
 
     static var isConfigured: Bool { RemoteTransfer.isConfigured }
 
     struct FetchResult {
-        /// Photos asset id and who sent it, for each item imported in this pass.
-        var imported: [(assetID: String?, uploader: String?)] = []
+        /// Each item brought in on this pass, now waiting to be put in Photos.
+        var imported: [PendingPhoto] = []
         var failed = 0
         /// Records that are done with for this device: imported, or nothing to import.
         var seen: [String] = []
@@ -24,7 +24,6 @@ enum RemoteInbox {
     static func fetch(
         eventID: String,
         invitationKey: String,
-        albumIdentifier: String?,
         skipping seen: Set<String>
     ) async throws -> FetchResult {
         guard RemoteTransfer.isConfigured else { throw RemoteTransferError.notConfigured }
@@ -45,8 +44,7 @@ enum RemoteInbox {
             // Background time ran out: stop between items, the rest come next time.
             if Task.isCancelled { continue }
             do {
-                let assetID = try await importItem(item, key: key, albumIdentifier: albumIdentifier)
-                result.imported.append((assetID: assetID, uploader: item.meta.uploader))
+                result.imported.append(try await importItem(item, key: key, eventID: eventID))
                 result.seen.append(item.recordName)
             } catch {
                 result.failed += 1
@@ -109,8 +107,8 @@ enum RemoteInbox {
     private static func importItem(
         _ item: RemoteTransfer.RemoteItem,
         key: SymmetricKey,
-        albumIdentifier: String?
-    ) async throws -> String? {
+        eventID: String
+    ) async throws -> PendingPhoto {
         let directory = FileManager.default.temporaryDirectory
             .appendingPathComponent("remote-\(UUID().uuidString)", isDirectory: true)
         try FileManager.default.createDirectory(at: directory, withIntermediateDirectories: true)
@@ -129,13 +127,9 @@ enum RemoteInbox {
             files[resource.kind] = url
         }
 
-        return try await PhotoLibraryService.importAsset(
-            photo: files[.photo],
-            pairedVideo: files[.pairedVideo],
-            video: files[.video],
-            capturedAt: item.meta.capturedAt,
-            location: item.meta.location,
-            albumIdentifier: albumIdentifier
+        return try PendingFiles.stash(
+            files: files, uploader: item.meta.uploader, capturedAt: item.meta.capturedAt,
+            location: item.meta.location, eventID: eventID
         )
     }
 }

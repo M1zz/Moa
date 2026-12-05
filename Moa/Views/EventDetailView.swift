@@ -22,8 +22,8 @@ struct EventDetailView: View {
         if let event = store.event(id: eventID) {
             content(for: event)
                 .task(id: event.id) {
-                    receiver.onImport = { [store] assetID, uploader in
-                        store.recordImport(eventID: eventID, assetID: assetID, uploader: uploader)
+                    receiver.onReceive = { [store] item in
+                        store.addPending(item, eventID: eventID)
                     }
                     receiver.onShared = { [store] record in
                         store.markSynced(record, eventID: eventID)
@@ -71,7 +71,6 @@ struct EventDetailView: View {
         await receiver.start(
             name: event.name,
             eventID: event.id,
-            albumIdentifier: event.albumIdentifier,
             key: key,
             preferredPort: event.invitePort
         )
@@ -109,7 +108,10 @@ struct EventDetailView: View {
                 if !fold.isUnfolded {
                     Divider()
 
-                    ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name)
+                    PendingPhotosView(event: event)
+
+                    ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name,
+                                       showsEmptyHint: (event.pending ?? []).isEmpty)
                         .id("photos")
                 }
             }

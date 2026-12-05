@@ -15,8 +15,12 @@ struct FoldEventPhotos: View {
     var body: some View {
         NavigationStack {
             ScrollView {
-                ReceivedPhotosView(assets: gallery.assets, uploaders: event?.uploaders ?? [:], albumName: event?.name ?? "")
-                    .padding()
+                VStack(spacing: 24) {
+                    if let event { PendingPhotosView(event: event) }
+                    ReceivedPhotosView(assets: gallery.assets, uploaders: event?.uploaders ?? [:], albumName: event?.name ?? "",
+                                       showsEmptyHint: (event?.pending ?? []).isEmpty)
+                }
+                .padding()
             }
             .navigationTitle(event?.name ?? "")
             .navigationBarTitleDisplayMode(.inline)

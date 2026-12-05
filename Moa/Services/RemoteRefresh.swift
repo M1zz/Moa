@@ -6,7 +6,7 @@ import UserNotifications
 ///
 /// CloudKit 공개 DB 의 구독(푸시)은 Production 에서 만들 수 없다(LeeoFeedbackService 주석의 실측).
 /// 그래서 앱이 뒤로 갈 때 백그라운드 새로고침을 예약해 두고, iOS 가 앱을 깨우면 최근 이벤트의
-/// iCloud 함을 비워 사진 앱에 넣은 뒤 로컬 알림으로 알린다. 언제 깨울지는 iOS 가 정하니 실시간은
+/// iCloud 함에서 가져와 확인 대기함에 둔 뒤 로컬 알림으로 알린다. 언제 깨울지는 iOS 가 정하니 실시간은
 /// 아니다 — 앱을 열 때(`MoaApp`)와 이벤트 화면(30초마다)이 같은 일을 해서 메운다.
 enum RemoteRefresh {
     /// `Config/Moa-Info.plist` 의 BGTaskSchedulerPermittedIdentifiers 에도 있어야 한다.
@@ -50,8 +50,8 @@ enum RemoteRefresh {
     private static func notify(event: HostedEvent, count: Int) async {
         let content = UNMutableNotificationContent()
         content.title = event.name
-        content.body = String(localized: "멤버들이 보탠 사진 \(count)개를 사진 앱에 넣었어요",
-                              comment: "Notification after photos other album members added were imported in the background")
+        content.body = String(localized: "멤버들이 보탠 사진 \(count)개가 도착했어요. 살펴보고 사진첩에 담아 주세요",
+                              comment: "Notification after photos other album members added arrived in the background; they wait in the app until the user reviews them and adds them to Photos")
         content.sound = .default
         content.threadIdentifier = event.id
         content.userInfo = [eventIDKey: event.id]

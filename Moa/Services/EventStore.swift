@@ -123,10 +123,13 @@ final class EventStore {
     /// Leaves the album on this device only. Photos already brought in stay in the library,
     /// and the other members keep theirs.
     func delete(at offsets: IndexSet) {
+        // What was still waiting to be looked at goes with it.
+        let removed = offsets.filter(events.indices.contains).map { events[$0].id }
         events = events.enumerated()
             .filter { !offsets.contains($0.offset) }
             .map(\.element)
         save()
+        for id in removed { PendingFiles.removeAll(eventID: id) }
     }
 
     // MARK: Invitation
@@ -170,12 +173,10 @@ final class EventStore {
         pulling.insert(eventID)
         defer { pulling.remove(eventID) }
         let result = try await RemoteInbox.fetch(
-            eventID: eventID, invitationKey: key, albumIdentifier: event.albumIdentifier,
+            eventID: eventID, invitationKey: key,
             skipping: Set(event.syncedRecords ?? [])
         )
-        for item in result.imported {
-            recordImport(eventID: eventID, assetID: item.assetID, uploader: item.uploader)
-        }
+        for item in result.imported { addPending(item, eventID: eventID) }
         update(eventID) { event in
             event.syncedRecords = (event.syncedRecords ?? []) + result.seen.filter { !(event.syncedRecords ?? []).contains($0) }
             if !result.members.isEmpty {
@@ -184,6 +185,71 @@ final class EventStore {
             }
         }
         return result
+    }
+
+    // MARK: Waiting to be put in Photos
+
+    /// Albums whose waiting photos are on their way into Photos right now.
+    private(set) var savingPending: Set<String> = []
+
+    func addPending(_ item: PendingPhoto, eventID: String) {
+        guard event(id: eventID) != nil else {
+            // The album was removed while this was on its way.
+            PendingFiles.remove(item, eventID: eventID)
+            return
+        }
+        // 행사마다 첫 장만 센다 — QR 이 실제로 사진을 데려온 순간(사진첩에 담기 전, 도착했을 때).
+        // 장마다 세면 행사 하나가 수백 건이 된다.
+        if let event = event(id: eventID), event.receivedCount == 0, (event.pending ?? []).isEmpty {
+            LeeoAnalyticsCenter.track(.custom(name: "photos_received", parameters: [:]))
+        }
+        update(eventID) { $0.pending = ($0.pending ?? []) + [item] }
+    }
+
+    /// "Don't accept this one" — or taking that back.
+    func setDeclined(_ declined: Bool, itemID: String, eventID: String) {
+        update(eventID) { event in
+            guard let index = event.pending?.firstIndex(where: { $0.id == itemID }) else { return }
+            event.pending?[index].declined = declined
+        }
+    }
+
+    /// Puts everything waiting into Photos, except what was marked "don't accept": that is
+    /// thrown away instead. Returns how many could not be put in; those keep waiting.
+    func savePending(eventID: String) async throws -> Int {
+        guard !savingPending.contains(eventID), let event = event(id: eventID) else { return 0 }
+        savingPending.insert(eventID)
+        defer { savingPending.remove(eventID) }
+        guard await PhotoLibraryService.requestAccess() else { throw PhotoLibraryError.accessDenied }
+
+        var failed = 0
+        // Only what is here now: the mark on anything arriving meanwhile hasn't been decided.
+        for item in event.pending ?? [] {
+            // The mark may have changed since the pass began.
+            guard let current = self.event(id: eventID)?.pending?.first(where: { $0.id == item.id }) else { continue }
+            if !current.declined {
+                do {
+                    let assetID = try await PhotoLibraryService.importAsset(
+                        photo: PendingFiles.url(current.photo, of: current, eventID: eventID),
+                        pairedVideo: PendingFiles.url(current.pairedVideo, of: current, eventID: eventID),
+                        video: PendingFiles.url(current.video, of: current, eventID: eventID),
+                        capturedAt: current.capturedAt,
+                        location: current.location,
+                        albumIdentifier: event.albumIdentifier
+                    )
+                    recordImport(eventID: eventID, assetID: assetID, uploader: current.uploader)
+                } catch {
+                    failed += 1
+                    #if DEBUG
+                    NSLog("[moa] putting a waiting photo in Photos failed: \(error)")
+                    #endif
+                    continue
+                }
+            }
+            update(eventID) { $0.pending?.removeAll { $0.id == current.id } }
+            PendingFiles.remove(current, eventID: eventID)
+        }
+        return failed
     }
 
     /// Checks every album and returns how many items each brought in.
@@ -201,10 +267,6 @@ final class EventStore {
         guard let index = events.firstIndex(where: { $0.id == eventID }) else { return }
         events[index].receivedCount += 1
         events[index].lastReceivedAt = .now
-        // 행사마다 첫 장만 센다 — QR 이 실제로 사진을 데려온 순간. 장마다 세면 행사 하나가 수백 건이 된다.
-        if events[index].receivedCount == 1 {
-            LeeoAnalyticsCenter.track(.custom(name: "photos_received", parameters: [:]))
-        }
         if let assetID {
             events[index].receivedAssetIDs = (events[index].receivedAssetIDs ?? []) + [assetID]
         }
