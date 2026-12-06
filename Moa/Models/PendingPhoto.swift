@@ -35,13 +35,14 @@ enum PendingFiles {
     }
 
     /// Copies the received files in (the caller still owns, and cleans up, its own).
+    /// `async` so the copy runs off the main actor: a video can be gigabytes.
     static func stash(
         files: [ResourceKind: URL],
         uploader: String?,
         capturedAt: Date?,
         location: CaptureLocation?,
         eventID: String
-    ) throws -> PendingPhoto {
+    ) async throws -> PendingPhoto {
         guard files[.photo] != nil || files[.video] != nil else { throw PhotoLibraryError.noResources }
         let id = UUID().uuidString
         let directory = directory(eventID: eventID, itemID: id)

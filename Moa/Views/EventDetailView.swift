@@ -23,7 +23,7 @@ struct EventDetailView: View {
             content(for: event)
                 .task(id: event.id) {
                     receiver.onReceive = { [store] item in
-                        store.addPending(item, eventID: eventID)
+                        store.addPending([item], eventID: eventID)
                     }
                     receiver.onShared = { [store] record in
                         store.markSynced(record, eventID: eventID)

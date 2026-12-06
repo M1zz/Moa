@@ -133,7 +133,7 @@ final class DirectReceiver {
                 let item = try await Self.receiveItem(from: connection, key: key, watchdog: watchdog)
                 received = item
                 // Not into Photos yet: it waits where the user can look at it first.
-                let pending = try PendingFiles.stash(
+                let pending = try await PendingFiles.stash(
                     files: item.files, uploader: item.uploader, capturedAt: item.capturedAt,
                     location: item.location, eventID: eventID
                 )

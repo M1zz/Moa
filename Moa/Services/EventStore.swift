@@ -56,7 +56,10 @@ final class EventStore {
         if let existing = event(id: invitation.eventID) { return existing }
         guard await PhotoLibraryService.requestAccess() else { throw PhotoLibraryError.accessDenied }
         let name = invitation.name ?? String(localized: "공유 앨범")
+        // The same link opened twice at once (QR and a tap): the first one already added it.
+        if let existing = event(id: invitation.eventID) { return existing }
         let albumID = try? await PhotoLibraryService.createAlbum(named: name)
+        if let existing = event(id: invitation.eventID) { return existing }
 
         let event = HostedEvent(
             id: invitation.eventID,
@@ -176,7 +179,7 @@ final class EventStore {
             eventID: eventID, invitationKey: key,
             skipping: Set(event.syncedRecords ?? [])
         )
-        for item in result.imported { addPending(item, eventID: eventID) }
+        addPending(result.imported, eventID: eventID)
         update(eventID) { event in
             event.syncedRecords = (event.syncedRecords ?? []) + result.seen.filter { !(event.syncedRecords ?? []).contains($0) }
             if !result.members.isEmpty {
@@ -192,10 +195,12 @@ final class EventStore {
     /// Albums whose waiting photos are on their way into Photos right now.
     private(set) var savingPending: Set<String> = []
 
-    func addPending(_ item: PendingPhoto, eventID: String) {
+    /// All in one write: a pass can bring in hundreds, and every write rewrites the whole file.
+    func addPending(_ items: [PendingPhoto], eventID: String) {
+        guard !items.isEmpty else { return }
         guard event(id: eventID) != nil else {
             // The album was removed while this was on its way.
-            PendingFiles.remove(item, eventID: eventID)
+            for item in items { PendingFiles.remove(item, eventID: eventID) }
             return
         }
         // 행사마다 첫 장만 센다 — QR 이 실제로 사진을 데려온 순간(사진첩에 담기 전, 도착했을 때).
@@ -203,7 +208,7 @@ final class EventStore {
         if let event = event(id: eventID), event.receivedCount == 0, (event.pending ?? []).isEmpty {
             LeeoAnalyticsCenter.track(.custom(name: "photos_received", parameters: [:]))
         }
-        update(eventID) { $0.pending = ($0.pending ?? []) + [item] }
+        update(eventID) { $0.pending = ($0.pending ?? []) + items }
     }
 
     /// "Don't accept this one" — or taking that back.

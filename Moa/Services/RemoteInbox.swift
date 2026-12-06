@@ -127,7 +127,7 @@ enum RemoteInbox {
             files[resource.kind] = url
         }
 
-        return try PendingFiles.stash(
+        return try await PendingFiles.stash(
             files: files, uploader: item.meta.uploader, capturedAt: item.meta.capturedAt,
             location: item.meta.location, eventID: eventID
         )
