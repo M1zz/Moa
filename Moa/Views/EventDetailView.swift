@@ -82,10 +82,8 @@ struct EventDetailView: View {
     /// The album's link. On the iPhone that made it, the receiver's current address; until it
     /// is listening, one without a reachable address still works through the feed.
     private func invitation(for event: HostedEvent) -> DirectInvitation {
-        if let joined = event.joinedInvitation { return joined }
-        if case let .listening(invitation, _) = receiver.state { return invitation }
-        return DirectInvitation(host: "-", port: event.invitePort ?? 0,
-                                key: store.inviteKey(for: event.id) ?? "", name: event.name, eventID: event.id)
+        if event.joinedInvitation == nil, case let .listening(invitation, _) = receiver.state { return invitation }
+        return store.feedInvitation(for: event)
     }
 
     private func content(for event: HostedEvent) -> some View {

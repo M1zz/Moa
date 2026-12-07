@@ -3,6 +3,9 @@
 //  Moa
 //
 //  "보내죠 사진 모으기 시작" — 모임이 시작되면 말로 새 사진 모으기를 연다. 이름을 정하면 QR 이 나온다.
+//  "보내죠 <앨범> 사진 몇 장 왔어" — 앱을 열지 않고 들어온 사진 수를 말하고 숫자(Int)로 돌려준다.
+//  "보내죠 <앨범> QR 보여줘" — 그 앨범의 QR 화면을 연다(게스트가 비춰야 하니 화면이 필요하다).
+//  단축어 '앨범 링크 가져오기' — 초대 링크(URL)를 돌려준다. 링크를 가진 사람이 곧 멤버라 잠긴 폰에서는 내주지 않는다.
 //
 //  만든 이벤트는 Spotlight 에 싣는다(iOS 18+). Siri · Spotlight 에서 누르면 그 이벤트가 열린다.
 //
@@ -109,6 +112,89 @@ struct OpenEventIntent: OpenIntent {
     }
 }
 
+// MARK: - 사진 수 · 링크
+
+enum EventIntentError: Error, CustomLocalizedStringResourceConvertible {
+    case noEvent
+
+    var localizedStringResource: LocalizedStringResource {
+        LocalizedStringResource("아직 앨범이 없어요.", comment: "Siri: the user has no photo-collecting album yet")
+    }
+}
+
+extension EventStore {
+    /// 고른 앨범, 고르지 않았으면 가장 최근 앨범(목록 맨 앞). 고른 것이 그새 지워졌으면 다른 앨범으로 바꾸지 않는다.
+    func event(_ chosen: EventEntity?) throws -> HostedEvent {
+        let found = chosen.map { event(id: $0.id) } ?? events.first
+        guard let found else { throw EventIntentError.noEvent }
+        return found
+    }
+
+    /// 화면 없이 내주는 초대 링크. 참여한 앨범은 받은 링크, 내가 만든 앨범은 피드로 닿는 링크다
+    /// (근처 직접 전송 주소는 앨범 화면이 열려 받는 중일 때만 생긴다 — EventDetailView 와 같은 규칙).
+    func feedInvitation(for event: HostedEvent) -> DirectInvitation {
+        if let joined = event.joinedInvitation { return joined }
+        return DirectInvitation(host: "-", port: event.invitePort ?? 0,
+                                key: inviteKey(for: event.id) ?? "", name: event.name, eventID: event.id)
+    }
+}
+
+/// "보내죠 <앨범> 사진 몇 장 왔어" — 앨범에 들어온 사진 수.
+struct PhotoCountIntent: AppIntent {
+    static let title = LocalizedStringResource("들어온 사진 수", comment: "Siri: how many photos came into an album")
+    static let description = IntentDescription(
+        LocalizedStringResource("앨범에 들어온 사진이 몇 장인지 알려 줍니다. 고르지 않으면 가장 최근 앨범입니다.", comment: "Siri: photo count description")
+    )
+
+    @Parameter(title: LocalizedStringResource("앨범", comment: "Siri: album parameter"),
+               description: LocalizedStringResource("비워 두면 가장 최근 앨범", comment: "Siri: album parameter description, empty means latest"))
+    var event: EventEntity?
+
+    @Dependency private var store: EventStore
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$event)에 들어온 사진 수")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<Int> & ProvidesDialog {
+        let album = try store.event(event)
+        let waiting = album.pending?.count ?? 0
+        let dialog = waiting > 0
+            ? IntentDialog(LocalizedStringResource("‘\(album.name)’에 들어온 사진: \(album.receivedCount)장. 확인을 기다리는 사진: \(waiting)장.",
+                                                   comment: "Siri: photo count with photos waiting for review. Arguments: album name, count, waiting count"))
+            : IntentDialog(LocalizedStringResource("‘\(album.name)’에 들어온 사진: \(album.receivedCount)장.",
+                                                   comment: "Siri: photo count. Arguments: album name, count"))
+        return .result(value: album.receivedCount, dialog: dialog)
+    }
+}
+
+/// 앨범 초대 링크를 돌려준다. 메시지 · 메일로 이어 보내라고.
+struct GetEventLinkIntent: AppIntent {
+    static let title = LocalizedStringResource("앨범 링크 가져오기", comment: "Siri: get the invite link of an album")
+    static let description = IntentDescription(
+        LocalizedStringResource("앨범의 초대 링크를 가져옵니다. 링크를 연 사람은 누구나 사진을 보내고 받을 수 있어요.", comment: "Siri: get link description")
+    )
+    static let authenticationPolicy: IntentAuthenticationPolicy = .requiresAuthentication
+
+    @Parameter(title: LocalizedStringResource("앨범", comment: "Siri: album parameter"),
+               description: LocalizedStringResource("비워 두면 가장 최근 앨범", comment: "Siri: album parameter description, empty means latest"))
+    var event: EventEntity?
+
+    @Dependency private var store: EventStore
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$event) 링크 가져오기")
+    }
+
+    @MainActor
+    func perform() async throws -> some IntentResult & ReturnsValue<URL> & ProvidesDialog {
+        let album = try store.event(event)
+        return .result(value: store.feedInvitation(for: album).url,
+                       dialog: IntentDialog(LocalizedStringResource("‘\(album.name)’ 초대 링크예요.", comment: "Siri: here is the invite link. Argument is the album name")))
+    }
+}
+
 extension EventStore {
     /// Spotlight 에 싣는 이벤트를 지금 것에 맞춘다. 앱을 열 때와 뒤로 보낼 때 부른다.
     func reindex() async {
@@ -127,6 +213,25 @@ struct MoaShortcuts: AppShortcutsProvider {
             intent: NewEventIntent(),
             phrases: ["Start collecting photos with \(.applicationName)", "New photo drop in \(.applicationName)"],
             shortTitle: "Collect Photos",
+            systemImageName: "photo.stack"
+        )
+        AppShortcut(
+            intent: PhotoCountIntent(),
+            phrases: [
+                "How many photos came in to \(\.$event) in \(.applicationName)",
+                "How many photos in \(.applicationName)",
+                "Check new photos in \(.applicationName)"
+            ],
+            shortTitle: "Photo Count",
+            systemImageName: "number"
+        )
+        AppShortcut(
+            intent: OpenEventIntent(),
+            phrases: [
+                "Show the \(\.$target) QR in \(.applicationName)",
+                "Show the QR code in \(.applicationName)"
+            ],
+            shortTitle: "Show QR",
             systemImageName: "qrcode"
         )
     }
