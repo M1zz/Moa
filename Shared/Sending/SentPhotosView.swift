@@ -97,9 +97,9 @@ private struct StatusBadge: View {
                 .controlSize(.small)
                 .tint(.white)
         case .done(let remote):
-            badge(remote ? "checkmark.icloud.fill" : "checkmark.circle.fill", .green)
+            badge(remote ? "checkmark.icloud.fill" : "checkmark.circle.fill", Color("Delivered"))
         case .failed:
-            badge("exclamationmark.circle.fill", .red)
+            badge("exclamationmark.circle.fill", Color("Sunset"))
         }
     }
 

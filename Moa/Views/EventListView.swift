@@ -39,6 +39,7 @@ struct EventListView: View {
                     } actions: {
                         Button("앨범 만들기") { isCreating = true }
                             .buttonStyle(.borderedProminent)
+                            .foregroundStyle(Color("OnLagoon"))
                         // 초대받은 사람으로 설치했을 때
                         Button("받은 앨범에 참여") { isJoining = true }
                             .buttonStyle(.bordered)

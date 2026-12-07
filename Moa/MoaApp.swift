@@ -25,6 +25,8 @@ struct MoaApp: App {
     var body: some Scene {
         WindowGroup {
             WidePadPanes { EventListView() }
+                // 에셋의 AccentColor 가 화면에 닿지 않고 시스템 파랑으로 나와, 앱 색(Lagoon)을 직접 입힌다.
+                .tint(Color("AccentColor"))
                 // 개발자가 보낸 의견에 답장하면, 앱이 앞으로 올 때 답장을 시트로 보여 준다 (LeeoKit).
                 .leeoFeedbackReplyNotice(MoaSpec.self)
                 // 모든 사용자가 한 번은 감사를 받는다 (LeeoKit 3.46)

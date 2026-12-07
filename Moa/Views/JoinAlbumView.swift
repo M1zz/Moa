@@ -81,7 +81,7 @@ struct JoinAlbumView: View {
                 Text("멤버들에게 보일 이름")
             }
             if let errorMessage {
-                Section { Text(errorMessage).foregroundStyle(.red) }
+                Section { Text(errorMessage).foregroundStyle(Color("Sunset")) }
             }
             Section {
                 Button {
@@ -96,6 +96,7 @@ struct JoinAlbumView: View {
                     }
                 }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("OnLagoon"))
                 .controlSize(.large)
                 .disabled(isJoining)
                 .listRowInsets(EdgeInsets())

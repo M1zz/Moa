@@ -99,6 +99,7 @@ struct EventDetailView: View {
                         .frame(maxWidth: 360)
                 }
                 .buttonStyle(.borderedProminent)
+                .foregroundStyle(Color("OnLagoon"))
                 .controlSize(.large)
 
                 MembersView(names: members(of: event))

@@ -52,6 +52,7 @@ struct OnboardingView: View {
                     .frame(maxWidth: .infinity)
             }
             .buttonStyle(.borderedProminent)
+            .foregroundStyle(Color("OnLagoon"))
             .controlSize(.large)
             .padding(.horizontal, 24)
             .padding(.bottom, 32)
