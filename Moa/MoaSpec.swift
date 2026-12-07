@@ -35,6 +35,11 @@ enum MoaSpec: LeeoAppSpec {
     /// 수익모델 (LeeoKit 3.x 부터 필수) — 인앱 결제가 없는 무료 앱.
     static let monetization = LeeoMonetization.free
 
+    /// 앞으로 만들 기능 (설정 ▸ 앞으로 만들 기능). 새 화면 짜임은 원하는 사람만 먼저 켠다 — 기본은 꺼짐.
+    static var roadmap: [LeeoRoadmapItem] {[
+        .newDesign(),
+    ]}
+
     /// 개발자 응원(팁). 소모성 세 가지, 작은 것부터. 기능을 열지 않는다 — 무료 앱이라 혼자 돈다(`startStandalone`).
     @MainActor static let tipJar = LeeoTipJar(config: LeeoTipJarConfig(productIDs: [
         "com.leeo.moa.tip.small", "com.leeo.moa.tip.medium", "com.leeo.moa.tip.large",

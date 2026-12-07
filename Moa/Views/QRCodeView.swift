@@ -33,9 +33,18 @@ enum QRCodeRenderer {
 
 struct QRCodeView: View {
     let image: UIImage?
+    /// 새 디자인의 안내판: 그림자 없이 가는 테두리만 두른 흰 종이.
+    var flat = false
 
     var body: some View {
-        if let image {
+        if let image, flat {
+            Image(uiImage: image)
+                .interpolation(.none)
+                .resizable()
+                .scaledToFit()
+                .border(.separator)
+                .accessibilityLabel("사진 보내기 QR 코드")
+        } else if let image {
             Image(uiImage: image)
                 .interpolation(.none)
                 .resizable()

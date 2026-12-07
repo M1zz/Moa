@@ -17,6 +17,9 @@ struct EventDetailView: View {
     @Environment(\.foldLayout) private var fold
     @Environment(\.isWidePadPanes) private var widePad
     @Environment(\.scenePhase) private var scenePhase
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 켜면 이 화면이 행사장 QR 안내판처럼 선다:
+    /// 큰 QR 과 한 줄, 그 아래 받은 사진. 초대 링크는 위 막대의 공유로, 사진 보내기는 아래 막대로 간다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         if let event = store.event(id: eventID) {
@@ -88,6 +91,9 @@ struct EventDetailView: View {
     private func content(for event: HostedEvent) -> some View {
         ScrollViewReader { proxy in
         ScrollView {
+            if newDesign {
+                sign(for: event)
+            } else {
             VStack(spacing: 24) {
                 invite(event: event)
 
@@ -117,6 +123,7 @@ struct EventDetailView: View {
                 }
             }
             .padding()
+            }
         }
         #if DEBUG
         // `-moa-scroll-to-photos`: shows the received grid, for the App Store screenshot.
@@ -131,6 +138,86 @@ struct EventDetailView: View {
         }
         .navigationTitle(event.name)
         .navigationBarTitleDisplayMode(.inline)
+        .toolbar {
+            if newDesign {
+                ToolbarItem(placement: .primaryAction) {
+                    let invitation = invitation(for: event)
+                    ShareLink(item: invitation.url,
+                              subject: Text(invitation.name ?? ""),
+                              message: Text("보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
+                        Label("초대 링크 보내기", systemImage: "square.and.arrow.up")
+                    }
+                }
+                ToolbarItem(placement: .bottomBar) {
+                    // 아래 막대는 그림만 남기므로 글자로 둔다. 무엇을 하는 단추인지 읽혀야 한다.
+                    Button("사진 보내기") { isAdding = true }
+                }
+            }
+        }
+    }
+
+    // MARK: 안내판 (새 디자인)
+
+    /// 행사장 입구의 QR 안내판: QR 하나, 한 줄, 그리고 모인 것. 설명 글과 단추는 화면 안에 두지 않는다.
+    private func sign(for event: HostedEvent) -> some View {
+        VStack(spacing: 20) {
+            signCode(event: event)
+
+            let names = members(of: event)
+            if !names.isEmpty {
+                VStack(spacing: 12) {
+                    Divider()
+                    LabeledContent("멤버 \(names.count)명", value: names.joined(separator: ", "))
+                    Divider()
+                }
+            }
+
+            if receiver.failedCount > 0 || receiver.lastMessage != nil || remoteMessage != nil {
+                statusLines
+            }
+
+            if !fold.isUnfolded {
+                PendingPhotosView(event: event)
+
+                // 비어 있으면 비어 있는 대로 둔다. 안내판이 이미 할 말을 했다.
+                ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name,
+                                   showsEmptyHint: false)
+                    .id("photos")
+            }
+        }
+        .padding()
+    }
+
+    @ViewBuilder
+    private func signCode(event: HostedEvent) -> some View {
+        if event.isJoined {
+            signCard(invitation(for: event))
+        } else {
+            switch receiver.state {
+            case .idle, .starting:
+                ProgressView("받을 준비를 하는 중…")
+                    .padding(.vertical, 60)
+            case .failed(let message):
+                ContentUnavailableView(
+                    "받을 준비를 못 했어요",
+                    systemImage: "wifi.exclamationmark",
+                    description: Text(message)
+                )
+            case let .listening(invitation, _):
+                signCard(invitation)
+            }
+        }
+    }
+
+    private func signCard(_ invitation: DirectInvitation) -> some View {
+        VStack(spacing: 16) {
+            QRCodeView(image: QRCodeRenderer.image(for: invitation.url.absoluteString), flat: true)
+                // 넓은 아이패드는 멀리서도 찍히게 크게
+                .frame(maxWidth: widePad ? 440 : 280)
+            Text("이 QR을 찍거나 링크를 연 사람은 바로 멤버가 돼요")
+                .font(.headline)
+                .multilineTextAlignment(.center)
+        }
     }
 
     /// Everyone the feed has named, plus whoever sent straight to this iPhone.
@@ -199,20 +286,22 @@ struct EventDetailView: View {
     private var status: some View {
         let hasLocalNews = receiver.failedCount > 0 || receiver.lastMessage != nil
         if hasLocalNews || remoteMessage != nil {
-            GroupBox {
-                VStack(alignment: .leading, spacing: 12) {
-                    if receiver.failedCount > 0 {
-                        LabeledContent("이번에 실패", value: String(localized: "\(receiver.failedCount)개"))
-                    }
-                    if let lastMessage = receiver.lastMessage {
-                        Text(lastMessage)
-                            .foregroundStyle(.secondary)
-                    }
-                    if let remoteMessage {
-                        if hasLocalNews { Divider() }
-                        LabeledContent("멤버들이 보탠 사진", value: remoteMessage)
-                    }
-                }
+            GroupBox { statusLines }
+        }
+    }
+
+    private var statusLines: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            if receiver.failedCount > 0 {
+                LabeledContent("이번에 실패", value: String(localized: "\(receiver.failedCount)개"))
+            }
+            if let lastMessage = receiver.lastMessage {
+                Text(lastMessage)
+                    .foregroundStyle(.secondary)
+            }
+            if let remoteMessage {
+                if receiver.failedCount > 0 || receiver.lastMessage != nil { Divider() }
+                LabeledContent("멤버들이 보탠 사진", value: remoteMessage)
             }
         }
     }

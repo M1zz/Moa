@@ -7,6 +7,8 @@ import SwiftUI
 struct UploadView: View {
     @Environment(UploadModel.self) private var model
     @State private var isPicking = false
+    /// 새 디자인(`design.new`): App Clip 으로 처음 온 사람에게 누가 세운 안내판인지(앱 이름) 한 줄로 밝힌다.
+    private let newDesign = UserDefaults.standard.bool(forKey: "leeo.preview.design.new")
 
     var body: some View {
         @Bindable var model = model
@@ -15,6 +17,11 @@ struct UploadView: View {
             if case .guest = model.route {
                 Section {
                     VStack(alignment: .leading, spacing: 8) {
+                        if newDesign {
+                            Text(ClipText.appName)
+                                .font(.subheadline)
+                                .foregroundStyle(.secondary)
+                        }
                         Text(model.eventName ?? "")
                             .font(.title2.bold())
                         Text("고른 사진과 동영상이 원본 그대로, 찍은 시각 그대로 앨범 멤버 모두의 사진 앱에 들어가요.")
@@ -99,5 +106,12 @@ struct UploadView: View {
         SentPhotosView(items: items)
             .listRowInsets(EdgeInsets())
             .listRowBackground(Color.clear)
+    }
+}
+
+enum ClipText {
+    /// 홈 화면에 보이는 앱 이름(언어별). 보내죠 · SendMe.
+    static var appName: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? ""
     }
 }

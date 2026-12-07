@@ -13,6 +13,9 @@ struct EventListView: View {
     @State private var path: [String] = []
     @State private var isShowingOnboarding = false
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
+    /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 꺼져 있으면 지금 화면(위 막대에 단추 일곱)이고,
+    /// 켜면 접수 봉투처럼 이름과 장수만 적힌 목록에 단추 셋(설정 · 참여 · 만들기)이다.
+    @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
         // 아이폰 듀오를 펴면 왼쪽(세로면 아래)은 이벤트 목록 · QR, 오른쪽(위)은 그 이벤트에 받은 사진이다.
@@ -47,13 +50,20 @@ struct EventListView: View {
                 } else {
                     List {
                         // 이벤트를 마치고 목록으로 돌아온 자리. 모은 사진이 숫자로 보일 때만, 드물게 응원을 부탁한다.
-                        LeeoTipAskSlot<MoaSpec>(tipJar: MoaSpec.tipJar,
-                                                reached: MoaTipMoments.reached(photos: store.events.reduce(0) { $0 + $1.receivedCount }))
-                            .listRowInsets(EdgeInsets())
-                            .listRowBackground(Color.clear)
+                        // 새 디자인의 첫 화면은 아무것도 부탁하지 않는다. 응원은 설정 안에 있다.
+                        if !newDesign {
+                            LeeoTipAskSlot<MoaSpec>(tipJar: MoaSpec.tipJar,
+                                                    reached: MoaTipMoments.reached(photos: store.events.reduce(0) { $0 + $1.receivedCount }))
+                                .listRowInsets(EdgeInsets())
+                                .listRowBackground(Color.clear)
+                        }
                         ForEach(store.events) { event in
                             NavigationLink(value: event.id) {
-                                EventRow(event: event)
+                                if newDesign {
+                                    EventRow(event: event)
+                                } else {
+                                    LegacyEventRow(event: event)
+                                }
                             }
                         }
                         .onDelete { store.delete(at: $0) }
@@ -66,20 +76,18 @@ struct EventListView: View {
                 EventDetailView(eventID: id)
             }
             .toolbar {
-                ToolbarItemGroup(placement: .topBarLeading) {
-                    Button {
-                        isShowingOnboarding = true
-                    } label: {
-                        Image(systemName: "questionmark.circle")
+                if newDesign {
+                    // 앱 소개 · 소개하기 · 응원 · 백업은 설정 한 곳으로 옮겼다 (→ MoaSettingsView)
+                    ToolbarItem(placement: .topBarLeading) {
+                        NavigationLink {
+                            MoaSettingsView { isShowingOnboarding = true }
+                        } label: {
+                            Label("설정", systemImage: "gearshape")
+                        }
                     }
-                    .accessibilityLabel("앱 소개")
-                    // 친구에게 소개하기 — App Store ID 가 생기면 나타난다.
-                    LeeoShareAppLink<MoaSpec>()
-                    // 개발자 응원하기 — 설정 화면이 없어 여기서 시트로 연다. 판매 중인 팁이 있어야 나타난다.
-                    TipJarButton(tipJar: MoaSpec.tipJar)
-                    // 백업 및 복원 — 설정 화면이 없어 여기서 연다.
-                    NavigationLink { LeeoVaultView(appName: MoaSpec.displayName) } label: {
-                        Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
+                } else {
+                    ToolbarItemGroup(placement: .topBarLeading) {
+                        LegacyLeadingButtons { isShowingOnboarding = true }
                     }
                 }
                 // 앨범이 없을 때는 가운데 두 단추가 같은 일을 한다. 입구를 두 벌 세우지 않는다.
@@ -186,50 +194,23 @@ enum MoaTipMoments {
     }
 }
 
-private struct TipJarButton: View {
-    @ObservedObject var tipJar: LeeoTipJar
-    @State private var isShowing = false
-
-    var body: some View {
-        if tipJar.isAvailable {
-            Button {
-                isShowing = true
-            } label: {
-                Image(systemName: "heart")
-            }
-            .accessibilityLabel(LeeoTipText.entry)
-            .sheet(isPresented: $isShowing) {
-                NavigationStack {
-                    LeeoTipJarView<MoaSpec>(tipJar: tipJar)
-                        .toolbar {
-                            ToolbarItem(placement: .cancellationAction) {
-                                Button { isShowing = false } label: { Label("닫기", systemImage: "xmark") }
-                            }
-                        }
-                }
-            }
-        }
-    }
-}
-
+/// 접수 봉투에 적는 두 줄: 앨범 이름, 그리고 몇 명이 몇 장을 모았는지.
 private struct EventRow: View {
     let event: HostedEvent
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 4) {
+        VStack(alignment: .leading, spacing: 2) {
             Text(event.name)
-                .font(.headline)
-            Text(subtitle)
+            Text("멤버 \(event.memberCount)명 · 사진 \(event.receivedCount)개")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
         }
-        .padding(.vertical, 2)
     }
+}
 
-    private var subtitle: String {
-        let members = Set((event.members ?? []) + (event.uploaders ?? [:]).values).count
-        let count = String(localized: "멤버 \(members)명 · 사진 \(event.receivedCount)개")
-        guard let last = event.lastReceivedAt else { return count }
-        return String(localized: "\(count) · 마지막 \(last.formatted(date: .abbreviated, time: .shortened))")
+extension HostedEvent {
+    /// 피드가 알려 준 멤버와, 이 iPhone 으로 바로 보낸 사람을 합친 수.
+    var memberCount: Int {
+        Set((members ?? []) + (uploaders ?? [:]).values).count
     }
 }
