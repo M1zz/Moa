@@ -16,8 +16,7 @@ struct ClipRootView: View {
                     UploadView()
                 }
             }
-            .navigationTitle("보내죠")
-            .navigationBarTitleDisplayMode(.inline)
+            .toolbar(.hidden, for: .navigationBar)
         }
         .onChange(of: model.doneCount) { _, done in
             if done > 0, !model.isUploading { isOfferingApp = true }

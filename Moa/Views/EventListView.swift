@@ -60,7 +60,8 @@ struct EventListView: View {
                     }
                 }
             }
-            .navigationTitle("보내죠")
+            .navigationTitle("")
+            .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: String.self) { id in
                 EventDetailView(eventID: id)
             }
