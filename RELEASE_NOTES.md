@@ -4,6 +4,7 @@
 
 ### 앱스토어 (한국어)
 
+QR 초대 카드를 꾸며서 보낼 수 있어요
 Siri에게 사진이 몇 장 왔는지 물어봐요
 Siri로 앨범 QR을 바로 띄워요
 큰 동영상을 받아도 화면이 멈추지 않아요
@@ -11,6 +12,7 @@ Siri로 앨범 QR을 바로 띄워요
 
 ### App Store (English)
 
+Send a decorated QR invite card
 Ask Siri how many photos have arrived
 Open an album’s QR code with Siri
 Large videos no longer freeze the screen
@@ -18,6 +20,7 @@ Clearer colors that are easier to read
 
 ### App Store (en-GB)
 
+Send a decorated QR invite card
 Ask Siri how many photos have arrived
 Open an album’s QR code with Siri
 Large videos no longer freeze the screen
@@ -25,6 +28,7 @@ Clearer colours that are easier to read
 
 ### App Store (Chinese Simplified, zh-Hans)
 
+可以发送带二维码的精美邀请卡
 可以问 Siri 相册收到了几张照片
 用 Siri 直接打开相册二维码
 接收大视频时画面不再卡住
@@ -32,6 +36,7 @@ Clearer colours that are easier to read
 
 ### App Store (Chinese Traditional, zh-Hant)
 
+可以傳送附 QR 碼的精美邀請卡
 可以問 Siri 相簿收到了幾張照片
 用 Siri 直接打開相簿 QR 碼
 接收大型影片時畫面不再卡住
@@ -39,6 +44,7 @@ Clearer colours that are easier to read
 
 ### App Store (Japanese, ja)
 
+QR入りの招待カードを飾って送れます
 届いた写真の枚数をSiriに聞けます
 SiriでアルバムのQRコードを開けます
 大きな動画を受け取っても画面が止まりません
@@ -46,6 +52,7 @@ SiriでアルバムのQRコードを開けます
 
 ### App Store (Russian, ru)
 
+Отправляйте красивую карточку с QR-кодом
 Спросите Siri, сколько фото пришло
 Открывайте QR-код альбома через Siri
 Большие видео не подвешивают экран
@@ -53,6 +60,7 @@ SiriでアルバムのQRコードを開けます
 
 ### App Store (Spanish, es)
 
+Envía una tarjeta de invitación con QR
 Pregunta a Siri cuántas fotos llegaron
 Abre el QR del álbum con Siri
 Los vídeos grandes ya no congelan la app
@@ -60,6 +68,7 @@ Colores más nítidos y fáciles de leer
 
 ### App Store (German, de)
 
+Verschicke eine hübsche Einladung mit QR
 Frag Siri, wie viele Fotos da sind
 Öffne den QR-Code eines Albums mit Siri
 Kein Hängen mehr bei großen Videos
@@ -67,6 +76,7 @@ Klarere Farben, besser lesbar
 
 ### App Store (French, fr)
 
+Envoyez une jolie carte d’invitation QR
 Demandez à Siri le nombre de photos
 Ouvrez le QR d’un album avec Siri
 Les grosses vidéos ne figent plus l’app
@@ -74,6 +84,7 @@ Couleurs plus nettes et plus lisibles
 
 ### App Store (Italian, it)
 
+Invia un biglietto d’invito con il QR
 Chiedi a Siri quante foto sono arrivate
 Apri il QR di un album con Siri
 I video pesanti non bloccano più l’app
@@ -81,6 +92,7 @@ Colori più nitidi e facili da leggere
 
 ### App Store (Portuguese Brazil, pt-BR)
 
+Envie um cartão de convite com o QR
 Pergunte à Siri quantas fotos chegaram
 Abra o QR do álbum com a Siri
 Vídeos grandes não travam mais a tela
@@ -88,6 +100,7 @@ Cores mais nítidas e fáceis de ler
 
 ### App Store (Thai, th)
 
+ส่งการ์ดเชิญสวย ๆ พร้อม QR ได้แล้ว
 ถาม Siri ได้ว่ามีรูปเข้ามากี่รูป
 เปิด QR ของอัลบั้มด้วย Siri
 รับวิดีโอไฟล์ใหญ่ได้โดยจอไม่ค้าง
@@ -95,6 +108,7 @@ Cores mais nítidas e fáceis de ler
 
 ### App Store (Vietnamese, vi)
 
+Gửi thiệp mời có mã QR thật xinh
 Hỏi Siri xem đã nhận được bao nhiêu ảnh
 Mở mã QR của album bằng Siri
 Nhận video lớn không còn bị treo máy
@@ -102,6 +116,7 @@ Màu sắc rõ hơn, dễ đọc hơn
 
 ### App Store (Czech, cs)
 
+Pošlete hezkou pozvánku s QR kódem
 Zeptejte se Siri, kolik fotek dorazilo
 Otevřete QR kód alba přes Siri
 Velká videa už nezasekávají obrazovku
@@ -109,6 +124,7 @@ Zřetelnější barvy, lepší čitelnost
 
 ### App Store (Danish, da)
 
+Send et flot invitationskort med QR
 Spørg Siri, hvor mange fotos du har fået
 Åbn albummets QR-kode med Siri
 Store videoer fryser ikke skærmen mere
@@ -116,6 +132,7 @@ Tydeligere farver, lettere at læse
 
 ### App Store (Greek, el)
 
+Στείλε όμορφη κάρτα πρόσκλησης με QR
 Ρώτα τη Siri πόσες φωτογραφίες ήρθαν
 Άνοιξε το QR του άλμπουμ με τη Siri
 Τα μεγάλα βίντεο δεν παγώνουν την οθόνη
@@ -123,6 +140,7 @@ Tydeligere farver, lettere at læse
 
 ### App Store (Finnish, fi)
 
+Lähetä nätti kutsukortti QR-koodilla
 Kysy Siriltä, montako kuvaa on saapunut
 Avaa albumin QR-koodi Sirillä
 Isot videot eivät enää jumita näyttöä
@@ -130,6 +148,7 @@ Selkeämmät värit, helpompi lukea
 
 ### App Store (Indonesian, id)
 
+Kirim kartu undangan cantik berisi QR
 Tanya Siri berapa foto yang sudah masuk
 Buka kode QR album lewat Siri
 Video besar tak lagi membuat layar macet
@@ -137,6 +156,7 @@ Warna lebih jelas dan mudah dibaca
 
 ### App Store (Norwegian, nb)
 
+Send et fint invitasjonskort med QR
 Spør Siri hvor mange bilder du har fått
 Åpne albumets QR-kode med Siri
 Store videoer fryser ikke skjermen mer
@@ -144,6 +164,7 @@ Tydeligere farger som er lettere å lese
 
 ### App Store (Dutch, nl)
 
+Stuur een mooie uitnodigingskaart met QR
 Vraag Siri hoeveel foto’s er binnen zijn
 Open de QR-code van een album met Siri
 Geen vastlopers meer bij grote video’s
@@ -151,6 +172,7 @@ Helderdere kleuren, beter leesbaar
 
 ### App Store (Polish, pl)
 
+Wyślij ładną kartę z zaproszeniem i QR
 Zapytaj Siri, ile zdjęć już dotarło
 Otwórz kod QR albumu przez Siri
 Duże filmy nie zawieszają już ekranu
@@ -158,6 +180,7 @@ Wyraźniejsze kolory, łatwiej czytać
 
 ### App Store (Swedish, sv)
 
+Skicka ett fint inbjudningskort med QR
 Fråga Siri hur många bilder som kommit
 Öppna albumets QR-kod med Siri
 Stora videor fryser inte längre skärmen
@@ -165,6 +188,7 @@ Tydligare färger som är lättare att läsa
 
 ### App Store (Turkish, tr)
 
+QR’lı şık bir davet kartı gönder
 Siri’ye kaç fotoğraf geldiğini sor
 Albümün QR kodunu Siri ile aç
 Büyük videolar artık ekranı dondurmuyor
