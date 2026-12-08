@@ -44,6 +44,10 @@ enum RemoteRefresh {
     /// 이벤트를 처음 열 때 한 번 묻는다. 거절해도 사진은 그대로 받는다 — 알림만 없다.
     static func askForNotifications() async {
         guard RemoteInbox.isConfigured else { return }
+        #if DEBUG
+        // 스토어 스크린샷(`-moa-screenshots`)에 시스템 알림 창이 끼지 않게 한다.
+        if ProcessInfo.processInfo.arguments.contains("-moa-screenshots") { return }
+        #endif
         _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])
     }
 
