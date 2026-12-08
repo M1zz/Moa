@@ -154,9 +154,12 @@ final class EventStore {
         save()
     }
 
-    func setInviteMessage(_ message: String?, for eventID: String) {
-        guard event(id: eventID)?.inviteMessage != message else { return }
-        update(eventID) { $0.inviteMessage = message }
+    func setInvite(message: String?, style: String?, for eventID: String) {
+        guard let event = event(id: eventID), event.inviteMessage != message || event.inviteStyle != style else { return }
+        update(eventID) {
+            $0.inviteMessage = message
+            $0.inviteStyle = style
+        }
     }
 
     private static func makeInviteKey() -> String {

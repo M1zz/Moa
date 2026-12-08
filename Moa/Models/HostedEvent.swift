@@ -38,6 +38,8 @@ struct HostedEvent: Codable, Identifiable, Hashable {
     var pending: [PendingPhoto]?
     /// The words on this album's invite card, when the user wrote their own. nil: the default.
     var inviteMessage: String?
+    /// The background picked for the invite card (`InviteCardStyle`). nil: the plain one.
+    var inviteStyle: String?
 
     var isJoined: Bool { joined ?? false }
 
