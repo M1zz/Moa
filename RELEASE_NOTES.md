@@ -1,5 +1,175 @@
 # 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+Siri에게 사진이 몇 장 왔는지 물어봐요
+Siri로 앨범 QR을 바로 띄워요
+큰 동영상을 받아도 화면이 멈추지 않아요
+색이 더 또렷해져 읽기 편해요
+
+### App Store (English)
+
+Ask Siri how many photos have arrived
+Open an album’s QR code with Siri
+Large videos no longer freeze the screen
+Clearer colors that are easier to read
+
+### App Store (en-GB)
+
+Ask Siri how many photos have arrived
+Open an album’s QR code with Siri
+Large videos no longer freeze the screen
+Clearer colours that are easier to read
+
+### App Store (Chinese Simplified, zh-Hans)
+
+可以问 Siri 相册收到了几张照片
+用 Siri 直接打开相册二维码
+接收大视频时画面不再卡住
+颜色更清晰，更易阅读
+
+### App Store (Chinese Traditional, zh-Hant)
+
+可以問 Siri 相簿收到了幾張照片
+用 Siri 直接打開相簿 QR 碼
+接收大型影片時畫面不再卡住
+顏色更清晰，更容易閱讀
+
+### App Store (Japanese, ja)
+
+届いた写真の枚数をSiriに聞けます
+SiriでアルバムのQRコードを開けます
+大きな動画を受け取っても画面が止まりません
+色がはっきりして読みやすくなりました
+
+### App Store (Russian, ru)
+
+Спросите Siri, сколько фото пришло
+Открывайте QR-код альбома через Siri
+Большие видео не подвешивают экран
+Цвета стали чётче, читать легче
+
+### App Store (Spanish, es)
+
+Pregunta a Siri cuántas fotos llegaron
+Abre el QR del álbum con Siri
+Los vídeos grandes ya no congelan la app
+Colores más nítidos y fáciles de leer
+
+### App Store (German, de)
+
+Frag Siri, wie viele Fotos da sind
+Öffne den QR-Code eines Albums mit Siri
+Kein Hängen mehr bei großen Videos
+Klarere Farben, besser lesbar
+
+### App Store (French, fr)
+
+Demandez à Siri le nombre de photos
+Ouvrez le QR d’un album avec Siri
+Les grosses vidéos ne figent plus l’app
+Couleurs plus nettes et plus lisibles
+
+### App Store (Italian, it)
+
+Chiedi a Siri quante foto sono arrivate
+Apri il QR di un album con Siri
+I video pesanti non bloccano più l’app
+Colori più nitidi e facili da leggere
+
+### App Store (Portuguese Brazil, pt-BR)
+
+Pergunte à Siri quantas fotos chegaram
+Abra o QR do álbum com a Siri
+Vídeos grandes não travam mais a tela
+Cores mais nítidas e fáceis de ler
+
+### App Store (Thai, th)
+
+ถาม Siri ได้ว่ามีรูปเข้ามากี่รูป
+เปิด QR ของอัลบั้มด้วย Siri
+รับวิดีโอไฟล์ใหญ่ได้โดยจอไม่ค้าง
+สีคมชัดขึ้น อ่านง่ายขึ้น
+
+### App Store (Vietnamese, vi)
+
+Hỏi Siri xem đã nhận được bao nhiêu ảnh
+Mở mã QR của album bằng Siri
+Nhận video lớn không còn bị treo máy
+Màu sắc rõ hơn, dễ đọc hơn
+
+### App Store (Czech, cs)
+
+Zeptejte se Siri, kolik fotek dorazilo
+Otevřete QR kód alba přes Siri
+Velká videa už nezasekávají obrazovku
+Zřetelnější barvy, lepší čitelnost
+
+### App Store (Danish, da)
+
+Spørg Siri, hvor mange fotos du har fået
+Åbn albummets QR-kode med Siri
+Store videoer fryser ikke skærmen mere
+Tydeligere farver, lettere at læse
+
+### App Store (Greek, el)
+
+Ρώτα τη Siri πόσες φωτογραφίες ήρθαν
+Άνοιξε το QR του άλμπουμ με τη Siri
+Τα μεγάλα βίντεο δεν παγώνουν την οθόνη
+Πιο καθαρά χρώματα, πιο εύκολη ανάγνωση
+
+### App Store (Finnish, fi)
+
+Kysy Siriltä, montako kuvaa on saapunut
+Avaa albumin QR-koodi Sirillä
+Isot videot eivät enää jumita näyttöä
+Selkeämmät värit, helpompi lukea
+
+### App Store (Indonesian, id)
+
+Tanya Siri berapa foto yang sudah masuk
+Buka kode QR album lewat Siri
+Video besar tak lagi membuat layar macet
+Warna lebih jelas dan mudah dibaca
+
+### App Store (Norwegian, nb)
+
+Spør Siri hvor mange bilder du har fått
+Åpne albumets QR-kode med Siri
+Store videoer fryser ikke skjermen mer
+Tydeligere farger som er lettere å lese
+
+### App Store (Dutch, nl)
+
+Vraag Siri hoeveel foto’s er binnen zijn
+Open de QR-code van een album met Siri
+Geen vastlopers meer bij grote video’s
+Helderdere kleuren, beter leesbaar
+
+### App Store (Polish, pl)
+
+Zapytaj Siri, ile zdjęć już dotarło
+Otwórz kod QR albumu przez Siri
+Duże filmy nie zawieszają już ekranu
+Wyraźniejsze kolory, łatwiej czytać
+
+### App Store (Swedish, sv)
+
+Fråga Siri hur många bilder som kommit
+Öppna albumets QR-kod med Siri
+Stora videor fryser inte längre skärmen
+Tydligare färger som är lättare att läsa
+
+### App Store (Turkish, tr)
+
+Siri’ye kaç fotoğraf geldiğini sor
+Albümün QR kodunu Siri ile aç
+Büyük videolar artık ekranı dondurmuyor
+Daha net renkler, daha kolay okuma
+
 ## 2026.49.3
 
 ### 앱스토어 (한국어)
