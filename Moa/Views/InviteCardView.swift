@@ -3,7 +3,7 @@ import UIKit
 
 /// 초대 카드의 배경. 고른 것은 그 앨범에 남는다 (`HostedEvent.inviteStyle`).
 enum InviteCardStyle: String, CaseIterable, Identifiable {
-    case plain, confetti, balloons, stars
+    case plain, confetti, balloons, stars, hearts, petals, garland, snow, sea, sunset
 
     var id: String { rawValue }
 
@@ -13,13 +13,23 @@ enum InviteCardStyle: String, CaseIterable, Identifiable {
         case .confetti: "색종이"
         case .balloons: "풍선"
         case .stars: "별빛"
+        case .hearts: "하트"
+        case .petals: "꽃잎"
+        case .garland: "가랜드"
+        case .snow: "눈"
+        case .sea: "바다"
+        case .sunset: "노을"
         }
     }
 
     /// 글자 색. 배경이 밝으면 짙게, 어두우면 희게.
     fileprivate var ink: Color {
         switch self {
-        case .plain, .stars: .white
+        case .plain, .stars, .snow, .sunset: .white
+        case .hearts: Color(red: 0.55, green: 0.14, blue: 0.28)
+        case .petals: Color(red: 0.18, green: 0.33, blue: 0.25)
+        case .garland: Color(red: 0.27, green: 0.21, blue: 0.16)
+        case .sea: Color(red: 0.05, green: 0.29, blue: 0.44)
         case .confetti: Color(red: 0.16, green: 0.20, blue: 0.26)
         case .balloons: Color(red: 0.08, green: 0.27, blue: 0.36)
         }
@@ -32,7 +42,19 @@ enum InviteCardStyle: String, CaseIterable, Identifiable {
         case .confetti: 72
         case .balloons: 124
         case .stars: 64
+        case .hearts, .petals: 72
+        case .garland: 112
+        case .snow, .sunset: 56
+        case .sea: 60
         }
+    }
+
+    /// 아래쪽 꾸밈(파도)이 앉는 자리.
+    fileprivate var bottomInset: CGFloat { self == .sea ? 92 : 32 }
+
+    private static func fade(_ top: (Double, Double, Double), _ bottom: (Double, Double, Double)) -> LinearGradient {
+        LinearGradient(colors: [Color(red: top.0, green: top.1, blue: top.2), Color(red: bottom.0, green: bottom.1, blue: bottom.2)],
+                       startPoint: .top, endPoint: .bottom)
     }
 
     @ViewBuilder
@@ -51,6 +73,26 @@ enum InviteCardStyle: String, CaseIterable, Identifiable {
             LinearGradient(colors: [Color(red: 0.06, green: 0.08, blue: 0.24), Color(red: 0.24, green: 0.16, blue: 0.42)],
                            startPoint: .top, endPoint: .bottom)
                 .overlay { Canvas { InviteCardArt.stars(&$0, size: $1) } }
+        case .hearts:
+            Self.fade((1.0, 0.88, 0.91), (1.0, 0.96, 0.94))
+                .overlay { Canvas { InviteCardArt.hearts(&$0, size: $1) } }
+        case .petals:
+            Self.fade((0.93, 0.98, 0.93), (1.0, 0.97, 0.95))
+                .overlay { Canvas { InviteCardArt.petals(&$0, size: $1) } }
+        case .garland:
+            Color(red: 1.0, green: 0.96, blue: 0.84)
+                .overlay { Canvas { InviteCardArt.garland(&$0, size: $1) } }
+        case .snow:
+            Self.fade((0.17, 0.34, 0.60), (0.40, 0.58, 0.82))
+                .overlay { Canvas { InviteCardArt.snow(&$0, size: $1) } }
+        case .sea:
+            Self.fade((0.70, 0.90, 0.99), (0.94, 0.98, 1.0))
+                .overlay { Canvas { InviteCardArt.sea(&$0, size: $1) } }
+        case .sunset:
+            LinearGradient(colors: [Color(red: 0.42, green: 0.22, blue: 0.55), Color(red: 0.93, green: 0.42, blue: 0.40),
+                                    Color(red: 0.98, green: 0.66, blue: 0.36)],
+                           startPoint: .top, endPoint: .bottom)
+                .overlay { Canvas { InviteCardArt.sunset(&$0, size: $1) } }
         }
     }
 }
@@ -88,6 +130,129 @@ private enum InviteCardArt {
                 ? Path(ellipseIn: CGRect(x: -3.5, y: -3.5, width: 7, height: 7))
                 : Path(roundedRect: CGRect(x: -3, y: -6.5, width: 6, height: 13), cornerRadius: 1.5)
             piece.fill(shape, with: .color(party[index % party.count]))
+        }
+    }
+
+    /// 위에 촘촘하고 글자 자리는 비운, 흩뿌릴 자리들. 조각마다 (자리, 크기 0...1, 기울기 0...1).
+    static func scatter(_ size: CGSize, seed: UInt64, count: Int, textTop: CGFloat) -> [(CGPoint, CGFloat, CGFloat)] {
+        var random = Seeded(state: seed)
+        return (0..<count).compactMap { _ in
+            let x = random.next() * size.width, y = pow(random.next(), 2.2) * size.height
+            let scale = random.next(), tilt = random.next()
+            let inText = x > 30 && x < size.width - 30 && y > textTop && y < size.height - 22
+            return inText ? nil : (CGPoint(x: x, y: y), scale, tilt)
+        }
+    }
+
+    static func hearts(_ context: inout GraphicsContext, size: CGSize) {
+        let colors = [Color(red: 0.95, green: 0.33, blue: 0.45), Color(red: 0.99, green: 0.58, blue: 0.68),
+                      Color(red: 0.86, green: 0.20, blue: 0.36), Color(red: 1.0, green: 0.74, blue: 0.78)]
+        for (index, piece) in scatter(size, seed: 11, count: 90, textTop: 62).enumerated() {
+            let r = 5 + piece.1 * 9
+            var heart = Path()
+            heart.move(to: CGPoint(x: 0, y: r))
+            heart.addCurve(to: CGPoint(x: -r, y: -r * 0.35), control1: CGPoint(x: -r * 0.55, y: r * 0.55),
+                           control2: CGPoint(x: -r, y: r * 0.15))
+            heart.addArc(center: CGPoint(x: -r * 0.5, y: -r * 0.35), radius: r * 0.5, startAngle: .degrees(180),
+                         endAngle: .degrees(0), clockwise: false)
+            heart.addArc(center: CGPoint(x: r * 0.5, y: -r * 0.35), radius: r * 0.5, startAngle: .degrees(180),
+                         endAngle: .degrees(0), clockwise: false)
+            heart.addCurve(to: CGPoint(x: 0, y: r), control1: CGPoint(x: r, y: r * 0.15),
+                           control2: CGPoint(x: r * 0.55, y: r * 0.55))
+            var layer = context
+            layer.translateBy(x: piece.0.x, y: piece.0.y)
+            layer.rotate(by: .degrees(Double(piece.2) * 50 - 25))
+            layer.fill(heart, with: .color(colors[index % colors.count]))
+        }
+    }
+
+    /// 흩날리는 벚꽃잎.
+    static func petals(_ context: inout GraphicsContext, size: CGSize) {
+        let colors = [Color(red: 0.99, green: 0.71, blue: 0.78), Color(red: 0.97, green: 0.58, blue: 0.69),
+                      Color(red: 1.0, green: 0.82, blue: 0.86)]
+        for (index, piece) in scatter(size, seed: 5, count: 110, textTop: 62).enumerated() {
+            let length = 8 + piece.1 * 8
+            var petal = Path()
+            petal.move(to: CGPoint(x: 0, y: -length))
+            petal.addQuadCurve(to: CGPoint(x: 0, y: length), control: CGPoint(x: length * 0.95, y: 0))
+            petal.addQuadCurve(to: CGPoint(x: 0, y: -length), control: CGPoint(x: -length * 0.95, y: 0))
+            var layer = context
+            layer.translateBy(x: piece.0.x, y: piece.0.y)
+            layer.rotate(by: .degrees(Double(piece.2) * 360))
+            layer.fill(petal, with: .color(colors[index % colors.count]))
+        }
+    }
+
+    /// 위에 두 줄로 늘어진 삼각 깃발.
+    static func garland(_ context: inout GraphicsContext, size: CGSize) {
+        for (row, line) in [(start: CGFloat(4), sag: CGFloat(30), flags: 9), (start: CGFloat(38), sag: CGFloat(26), flags: 8)].enumerated() {
+            func point(_ t: CGFloat) -> CGPoint {
+                CGPoint(x: -10 + t * (size.width + 20), y: line.start + line.sag * 4 * t * (1 - t))
+            }
+            var string = Path()
+            string.move(to: point(0))
+            for step in 1...40 { string.addLine(to: point(CGFloat(step) / 40)) }
+            context.stroke(string, with: .color(.black.opacity(0.3)), lineWidth: 1.2)
+            for flag in 0..<line.flags {
+                let t = (CGFloat(flag) + 0.5) / CGFloat(line.flags)
+                let left = point(t - 0.036), right = point(t + 0.036)
+                var triangle = Path()
+                triangle.move(to: left)
+                triangle.addLine(to: right)
+                triangle.addLine(to: CGPoint(x: (left.x + right.x) / 2, y: (left.y + right.y) / 2 + 30))
+                triangle.closeSubpath()
+                context.fill(triangle, with: .color(party[(flag + row * 3) % party.count]))
+            }
+        }
+    }
+
+    static func snow(_ context: inout GraphicsContext, size: CGSize) {
+        var random = Seeded(state: 3)
+        for _ in 0..<150 {
+            let x = random.next() * size.width, y = random.next() * size.height
+            let big = random.next() < 0.3
+            let inText = x > 30 && x < size.width - 30 && y > 50 && y < size.height - 22
+            let radius = big && !inText ? 3 + random.next() * 4 : 0.8 + random.next() * 1.4
+            context.fill(Path(ellipseIn: CGRect(x: x - radius, y: y - radius, width: radius * 2, height: radius * 2)),
+                         with: .color(.white.opacity(big && !inText ? 0.9 : 0.55)))
+        }
+    }
+
+    /// 위에는 해, 아래에는 세 겹 파도.
+    static func sea(_ context: inout GraphicsContext, size: CGSize) {
+        context.fill(Path(ellipseIn: CGRect(x: size.width - 74, y: -34, width: 108, height: 108)),
+                     with: .color(Color(red: 1.0, green: 0.84, blue: 0.36)))
+        let waves: [(top: CGFloat, phase: CGFloat, color: Color)] = [
+            (74, 0, Color(red: 0.55, green: 0.82, blue: 0.93)), (56, 1.6, Color(red: 0.30, green: 0.68, blue: 0.86)),
+            (36, 3.1, Color(red: 0.12, green: 0.52, blue: 0.74)),
+        ]
+        for wave in waves {
+            var path = Path()
+            path.move(to: CGPoint(x: 0, y: size.height))
+            for step in 0...60 {
+                let x = size.width * CGFloat(step) / 60
+                path.addLine(to: CGPoint(x: x, y: size.height - wave.top + sin(x / 26 + wave.phase) * 7))
+            }
+            path.addLine(to: CGPoint(x: size.width, y: size.height))
+            path.closeSubpath()
+            context.fill(path, with: .color(wave.color))
+        }
+    }
+
+    /// 지는 해의 빛무리와 가장자리의 구름 띠.
+    static func sunset(_ context: inout GraphicsContext, size: CGSize) {
+        for (radius, opacity) in [(CGFloat(150), 0.10), (105, 0.12), (62, 0.16)] {
+            context.fill(Path(ellipseIn: CGRect(x: size.width / 2 - radius, y: size.height - radius * 0.75,
+                                                width: radius * 2, height: radius * 2)),
+                         with: .color(Color(red: 1.0, green: 0.93, blue: 0.65).opacity(opacity)))
+        }
+        let clouds: [(x: CGFloat, y: CGFloat, width: CGFloat)] = [
+            (-30, 26, 130), (size.width - 120, 14, 160), (size.width - 60, 40, 90), (-50, size.height * 0.36, 80),
+            (size.width - 26, size.height * 0.52, 80), (-40, size.height * 0.78, 76),
+        ]
+        for cloud in clouds {
+            context.fill(Path(roundedRect: CGRect(x: cloud.x, y: cloud.y, width: cloud.width, height: 9), cornerRadius: 4.5),
+                         with: .color(.white.opacity(0.22)))
         }
     }
 
@@ -191,7 +356,7 @@ struct InviteCard: View {
         .foregroundStyle(style.ink)
         .padding(.horizontal, 28)
         .padding(.top, style.topInset)
-        .padding(.bottom, 32)
+        .padding(.bottom, style.bottomInset)
         .frame(width: Self.width)
         .background(style.background)
         .dynamicTypeSize(.large)
@@ -262,7 +427,7 @@ struct InviteCardSheet: View {
                         Text("배경")
                             .font(.subheadline)
                             .foregroundStyle(.secondary)
-                        HStack(alignment: .top, spacing: 8) {
+                        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 5), spacing: 12) {
                             ForEach(InviteCardStyle.allCases) { swatch($0) }
                         }
                     }
@@ -327,9 +492,9 @@ struct InviteCardSheet: View {
             VStack(spacing: 6) {
                 // 카드 위쪽 한 조각을 줄여 보여 준다.
                 option.background
-                    .frame(width: 168, height: 168)
+                    .frame(width: 156, height: 156)
                     .scaleEffect(1.0 / 3, anchor: .topLeading)
-                    .frame(width: 56, height: 56, alignment: .topLeading)
+                    .frame(width: 52, height: 52, alignment: .topLeading)
                     .clipShape(RoundedRectangle(cornerRadius: 12, style: .continuous))
                     .overlay {
                         RoundedRectangle(cornerRadius: 12, style: .continuous)
