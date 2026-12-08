@@ -154,6 +154,11 @@ final class EventStore {
         save()
     }
 
+    func setInviteMessage(_ message: String?, for eventID: String) {
+        guard event(id: eventID)?.inviteMessage != message else { return }
+        update(eventID) { $0.inviteMessage = message }
+    }
+
     private static func makeInviteKey() -> String {
         var bytes = [UInt8](repeating: 0, count: 16)
         _ = SecRandomCopyBytes(kSecRandomDefault, bytes.count, &bytes)

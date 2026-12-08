@@ -36,6 +36,8 @@ struct HostedEvent: Codable, Identifiable, Hashable {
     /// Received but not in Photos yet: waiting for the user to look and put them in
     /// (`PendingPhoto`). Optional so events saved before it still load.
     var pending: [PendingPhoto]?
+    /// The words on this album's invite card, when the user wrote their own. nil: the default.
+    var inviteMessage: String?
 
     var isJoined: Bool { joined ?? false }
 

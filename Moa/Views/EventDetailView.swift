@@ -13,12 +13,13 @@ struct EventDetailView: View {
     @State private var gallery = AlbumGallery()
     @State private var remoteMessage: String?
     @State private var isAdding = false
+    @State private var isInviting = false
     /// 아이폰 듀오를 펴면 받은 사진은 옆 판(`FoldEventPhotos`)에 서므로 여기서는 그리지 않는다.
     @Environment(\.foldLayout) private var fold
     @Environment(\.isWidePadPanes) private var widePad
     @Environment(\.scenePhase) private var scenePhase
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 켜면 이 화면이 행사장 QR 안내판처럼 선다:
-    /// 큰 QR 과 한 줄, 그 아래 받은 사진. 초대 링크는 위 막대의 공유로, 사진 보내기는 아래 막대로 간다.
+    /// 큰 QR 과 한 줄, 그 아래 받은 사진. 초대 카드는 위 막대의 공유로, 사진 보내기는 아래 막대로 간다.
     @AppStorage(LeeoPreview.key("design.new")) private var newDesign = false
 
     var body: some View {
@@ -50,6 +51,12 @@ struct EventDetailView: View {
                 }
                 .onChange(of: event.receivedAssetIDs) { _, ids in gallery.update(assetIDs: ids) }
                 .onAppear { UIApplication.shared.isIdleTimerDisabled = !event.isJoined }
+                #if DEBUG
+                // `-moa-open-invite`: 초대 카드를 바로 띄운다 (확인 · 스크린샷용).
+                .onAppear {
+                    if ProcessInfo.processInfo.arguments.contains("-moa-open-invite") { isInviting = true }
+                }
+                #endif
                 // 앨범 QR 을 찍어 들어왔으면 보낼 사진부터 고르게 한다.
                 .onChange(of: EventRouter.shared.addPhotosEventID, initial: true) { _, id in
                     guard id == eventID else { return }
@@ -63,6 +70,9 @@ struct EventDetailView: View {
                 }
                 .sheet(isPresented: $isAdding) {
                     AddPhotosSheet(event: event, invitation: invitation(for: event))
+                }
+                .sheet(isPresented: $isInviting) {
+                    InviteCardSheet(event: event, invitation: invitation(for: event))
                 }
         } else {
             ContentUnavailableView("앨범을 찾을 수 없어요", systemImage: "questionmark.circle")
@@ -139,11 +149,8 @@ struct EventDetailView: View {
         .toolbar {
             if newDesign {
                 ToolbarItem(placement: .primaryAction) {
-                    let invitation = invitation(for: event)
-                    ShareLink(item: invitation.url,
-                              subject: Text(invitation.name ?? ""),
-                              message: Text("보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
-                        Label("초대 링크 보내기", systemImage: "square.and.arrow.up")
+                    Button { isInviting = true } label: {
+                        Label("초대 카드 보내기", systemImage: "square.and.arrow.up")
                     }
                 }
                 ToolbarItem(placement: .bottomBar) {
@@ -265,10 +272,9 @@ struct EventDetailView: View {
                 .frame(maxWidth: widePad ? 440 : 240)
             Text("이 QR을 찍거나 링크를 연 사람은 바로 멤버가 돼요")
                 .font(.headline)
-            ShareLink(item: invitation.url,
-                      subject: Text(invitation.name ?? ""),
-                      message: Text("보내죠 공유 앨범에 초대해요. 링크를 열면 바로 함께 사진을 모을 수 있어요.")) {
-                Label("초대 링크 보내기", systemImage: "link")
+            // 카드(이름 · 한마디 · QR)로 보내거나 링크만 보내는 것은 그 화면에서 고른다 (→ InviteCardSheet)
+            Button { isInviting = true } label: {
+                Label("초대 카드 보내기", systemImage: "square.and.arrow.up")
             }
             .buttonStyle(.bordered)
         }
