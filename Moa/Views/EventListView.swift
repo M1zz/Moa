@@ -199,6 +199,21 @@ private struct EventRow: View {
             Text("멤버 \(event.memberCount)명 · 사진 \(event.receivedCount)개")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
+            WaitingCount(event: event)
+        }
+    }
+}
+
+/// 도착했지만 아직 사진첩에 담지 않은 것. `receivedCount` 는 담은 것만 세므로, 이 줄이 없으면
+/// 방금 받은 사진이 목록에서는 0개로 보인다.
+struct WaitingCount: View {
+    let event: HostedEvent
+
+    var body: some View {
+        if let waiting = event.pending?.count, waiting > 0 {
+            Text("확인할 사진 \(waiting)개")
+                .font(.subheadline.weight(.semibold))
+                .foregroundStyle(.tint)
         }
     }
 }

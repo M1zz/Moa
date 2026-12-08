@@ -18,6 +18,7 @@ struct LegacyEventRow: View {
             Text(subtitle)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
+            WaitingCount(event: event)
         }
         .padding(.vertical, 2)
     }
