@@ -2,7 +2,7 @@
 //  EventIntents.swift
 //  Moa
 //
-//  "보내죠 사진 모으기 시작" — 모임이 시작되면 말로 새 사진 모으기를 연다. 이름을 정하면 QR 이 나온다.
+//  "보내죠 사진 모으기 시작" — 이름을 묻고 앱을 열지 않고 새 앨범을 만들어 돌려준다(→ '앨범 링크 가져오기'로 이어 보낸다).
 //  "보내죠 <앨범> 사진 몇 장 왔어" — 앱을 열지 않고 들어온 사진 수를 말하고 숫자(Int)로 돌려준다.
 //  "보내죠 <앨범> QR 보여줘" — 그 앨범의 QR 화면을 연다(게스트가 비춰야 하니 화면이 필요하다).
 //  단축어 '앨범 링크 가져오기' — 초대 링크(URL)를 돌려준다. 링크를 가진 사람이 곧 멤버라 잠긴 폰에서는 내주지 않는다.
@@ -17,8 +17,6 @@ import Foundation
 @MainActor @Observable
 final class EventRouter {
     static let shared = EventRouter()
-    /// 늘어날 때마다 목록 화면이 새 모으기를 연다.
-    var createRequest = 0
     /// 열어 달라는 이벤트. 목록 화면이 그 이벤트로 넘어가고 비운다.
     var openEventID: String?
     /// 카메라로 찍은 앨범 QR. 앱이 깔려 있으면 iOS 가 App Clip 대신 앱을 이 링크로 연다.
@@ -33,17 +31,36 @@ final class EventRouter {
     }
 }
 
+/// "보내죠로 사진 모으기 시작" — 이름을 묻고 앱을 열지 않고 앨범을 만들어 돌려준다.
+/// 단축어에서 '앨범 링크 가져오기'로 이으면 링크까지 바로 보낼 수 있다. 만들기는 새 앨범 화면과 같은 길(EventStore.createEvent)이다.
 struct NewEventIntent: AppIntent {
     static let title = LocalizedStringResource("사진 모으기 시작", comment: "Siri: start collecting photos for a new event")
     static let description = IntentDescription(
-        LocalizedStringResource("새 사진 모으기를 열어 QR 을 만듭니다.", comment: "Siri: new event description")
+        LocalizedStringResource("이름을 받아 새 공유 앨범을 만들고 돌려줍니다. 링크는 ‘앨범 링크 가져오기’로 이어서 보내세요.", comment: "Siri: new event description")
     )
-    static let openAppWhenRun = true
+
+    @Parameter(title: LocalizedStringResource("앨범 이름"),
+               requestValueDialog: IntentDialog(LocalizedStringResource("앨범 이름을 뭐라고 할까요?", comment: "Siri: asks the name of the new album")))
+    var name: String
+
+    @Dependency private var store: EventStore
+
+    init() {}
+
+    static var parameterSummary: some ParameterSummary {
+        Summary("\(\.$name) 앨범 만들기")
+    }
 
     @MainActor
-    func perform() async throws -> some IntentResult {
-        EventRouter.shared.createRequest &+= 1
-        return .result()
+    func perform() async throws -> some IntentResult & ReturnsValue<EventEntity> & ProvidesDialog {
+        let trimmed = name.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !trimmed.isEmpty else { throw EventIntentError.emptyName }
+        // 사진 앱에 앨범을 따로 만들지는 새 앨범 화면에서 마지막으로 고른 대로 따른다.
+        let makesAlbum = UserDefaults.standard.object(forKey: "createEvent.makesAlbum") as? Bool ?? true
+        let event = try await store.createEvent(name: trimmed, makesAlbum: makesAlbum)
+        return .result(value: EventEntity(event),
+                       dialog: IntentDialog(LocalizedStringResource("‘\(event.name)’ 앨범을 만들었어요. 링크를 받은 사람은 누구나 사진을 보낼 수 있어요.",
+                                                                    comment: "Siri: new album created. Argument is the album name")))
     }
 }
 
@@ -116,9 +133,13 @@ struct OpenEventIntent: OpenIntent {
 
 enum EventIntentError: Error, CustomLocalizedStringResourceConvertible {
     case noEvent
+    case emptyName
 
     var localizedStringResource: LocalizedStringResource {
-        LocalizedStringResource("아직 앨범이 없어요.", comment: "Siri: the user has no photo-collecting album yet")
+        switch self {
+        case .noEvent: LocalizedStringResource("아직 앨범이 없어요.", comment: "Siri: the user has no photo-collecting album yet")
+        case .emptyName: LocalizedStringResource("앨범 이름이 비어 있어요.", comment: "Siri: the spoken album name is empty")
+        }
     }
 }
 

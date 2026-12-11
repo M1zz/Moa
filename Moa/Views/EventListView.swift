@@ -108,9 +108,6 @@ struct EventListView: View {
                     }
                 }
             }
-            .onChange(of: eventRouter.createRequest, initial: true) { _, request in
-                if request > 0 { isCreating = true }
-            }
             // Siri · Spotlight 에서 고른 이벤트로 넘어간다
             .onChange(of: eventRouter.openEventID, initial: true) { _, id in
                 guard let id else { return }
