@@ -1,5 +1,151 @@
 # 릴리즈 노트
 
+## 2026.51.1
+
+### 앱스토어 (한국어)
+
+Siri와 단축어로 앨범 이름만 말하면 바로 만들어져요
+단축어에서 만든 앨범의 링크까지 이어서 보낼 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en, en)
+
+Create an album by name with Siri or Shortcuts
+Chain it in Shortcuts to share the album link
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Create an album by name with Siri or Shortcuts
+Chain it in Shortcuts to share the album link
+Smoother and more reliable overall
+
+### App Store (zh-Hans, zh-Hans)
+
+用 Siri 或快捷指令说出名称即可创建相册
+在快捷指令中可接着发送相册链接
+整体更稳定、更流畅
+
+### App Store (zh-Hant, zh-Hant)
+
+用 Siri 或捷徑說出名稱即可建立相簿
+在捷徑中可接著傳送相簿連結
+整體更穩定、更流暢
+
+### App Store (ja, ja)
+
+Siriやショートカットで名前を伝えるだけでアルバム作成
+ショートカットでそのままアルバムのリンクも送れます
+全体的により安定し、なめらかになりました
+
+### App Store (Russian, ru)
+
+Создавайте альбом по названию через Siri или Команды
+В Командах можно сразу отправить ссылку на альбом
+Работа стала стабильнее и плавнее
+
+### App Store (Spanish, es)
+
+Crea un álbum por su nombre con Siri o Atajos
+En Atajos, comparte después el enlace del álbum
+Todo funciona de forma más fluida y estable
+
+### App Store (German, de)
+
+Alben per Siri oder Kurzbefehl mit Namen erstellen
+In Kurzbefehle direkt den Albumlink teilen
+Insgesamt stabiler und flüssiger
+
+### App Store (French, fr)
+
+Créez un album par son nom avec Siri ou Raccourcis
+Dans Raccourcis, partagez ensuite le lien de l’album
+Plus fluide et plus fiable
+
+### App Store (Italian, it)
+
+Crea un album dicendo il nome a Siri o Comandi
+In Comandi puoi poi condividere il link dell’album
+Più fluida e affidabile
+
+### App Store (pt-BR, pt-BR)
+
+Crie um álbum pelo nome com a Siri ou Atalhos
+Nos Atalhos, envie em seguida o link do álbum
+Mais estável e fluido
+
+### App Store (Thai, th)
+
+สร้างอัลบั้มด้วย Siri หรือคำสั่งลัดแค่บอกชื่อ
+ในคำสั่งลัด ส่งลิงก์อัลบั้มต่อได้ทันที
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (Vietnamese, vi)
+
+Tạo album bằng Siri hoặc Phím tắt chỉ với tên
+Trong Phím tắt, gửi tiếp liên kết album ngay
+Ổn định và mượt mà hơn
+
+### App Store (Czech, cs)
+
+Vytvořte album přes Siri nebo Zkratky podle názvu
+Ve Zkratkách pak rovnou pošlete odkaz na album
+Celkově stabilnější a plynulejší
+
+### App Store (Danish, da)
+
+Opret et album ud fra navnet med Siri eller Genveje
+Del derefter albumlinket direkte i Genveje
+Mere stabil og glidende
+
+### App Store (Greek, el)
+
+Νέο άλμπουμ με όνομα μέσω Siri ή Συντομεύσεων
+Στείλτε μετά τον σύνδεσμο του άλμπουμ από τις Συντομεύσεις
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (Finnish, fi)
+
+Luo albumi nimellä Sirillä tai Pikakomennoilla
+Jaa albumin linkki suoraan Pikakomennoissa
+Vakaampi ja sujuvampi
+
+### App Store (Indonesian, id)
+
+Buat album cukup dengan nama lewat Siri atau Pintasan
+Di Pintasan, langsung kirim tautan albumnya
+Lebih stabil dan mulus
+
+### App Store (Norwegian, nb)
+
+Lag et album ved navn med Siri eller Snarveier
+Del albumlenken rett etterpå i Snarveier
+Mer stabil og jevnere
+
+### App Store (Dutch, nl)
+
+Maak een album op naam met Siri of Opdrachten
+Deel daarna in Opdrachten meteen de albumlink
+Stabieler en soepeler
+
+### App Store (Polish, pl)
+
+Twórz album przez Siri lub Skróty, podając nazwę
+W Skrótach od razu wyślesz link do albumu
+Stabilniej i płynniej
+
+### App Store (Swedish, sv)
+
+Skapa ett album med namnet via Siri eller Genvägar
+Dela sedan albumlänken direkt i Genvägar
+Stabilare och smidigare
+
+### App Store (Turkish, tr)
+
+Siri veya Kestirmeler ile adıyla albüm oluşturun
+Kestirmeler’de albüm bağlantısını hemen gönderin
+Daha kararlı ve akıcı
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
