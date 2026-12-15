@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-16",
+  "commit": "1bc17dc",
+  "verdict": "needs-human",
+  "passed": 8,
+  "failed": 3,
+  "bugs": [
+    {"id": "feedback-returns-home", "title": "설정에서 피드백 보내기를 누르면 설정이 닫히고 첫 화면으로 돌아간다", "severity": "medium", "locale": "ko", "test": "MoaUITests/QAButtonsAndLocaleTests/testFeedbackOpensComposer"},
+    {"id": "en-plural", "title": "영어에서 1 members, 1 photos 처럼 단수에 복수형이 나온다", "severity": "low", "locale": "en-US", "test": "MoaUITests/QAButtonsAndLocaleTests/testLocaleEnglishUS"},
+    {"id": "en-invite-card-truncated", "title": "영어 초대 카드 아래 안내 문구가 말줄임표로 잘린다", "severity": "low", "locale": "en-US", "test": ""}
+  ],
+  "notChecked": [
+    "다른 iPhone에서 QR 또는 App Clip으로 사진 보내기",
+    "같은 Wi-Fi 직접 전송과 iCloud 경유 전송",
+    "확인할 사진에서 받지 않기, 사진 앱에 담기",
+    "사진이 찍은 날짜 자리에 원본(HEIC, Live Photo, 동영상)으로 들어가는지",
+    "링크 붙여넣기로 앨범 참여",
+    "개발자 응원하기 결제 확정, 리뷰 남기기, 바깥 링크",
+    "백업 및 복원의 실제 복원",
+    "Siri로 앨범 만들기",
+    "나머지 22개 언어, iPad",
+    "QA가 사용자 사진 앱에 남겼을 수 있는 QA탐색앨범 앨범과 복제 사진 정리"
+  ],
+  "suspects": [
+    {"id": "photo-delete-deletes-library", "title": "앱 안의 사진 삭제가 사진 앱 원본을 iCloud와 모든 기기에서 지우는 시스템 창을 띄운다", "severity": "high", "locale": "ko", "test": "MoaUITests/QACoreTests/testDeletePhotoPersistsAfterRelaunch"},
+    {"id": "onboarding-once", "title": "온보딩을 끝내지 않고 앱을 끄면 다음 실행에 온보딩이 다시 뜨지 않는다", "severity": "low", "locale": "ko", "test": ""},
+    {"id": "store-text-mismatch", "title": "스토어 설명은 이벤트, 확인할 사진 중심인데 앱은 공유 앨범, 멤버 중심이고 사진 권한 문구도 이벤트를 말한다", "severity": "medium", "locale": "ko", "test": ""}
+  ],
+  "device": "iPhone 16 Plus (실기기, 00008140-001143310113001C)",
+  "locales": ["ko", "en-US"],
+  "failures": [
+    {"feature": "피드백 보내기", "what": "설정에서 피드백 보내기를 눌렀는데 피드백 화면 대신 설정이 닫히고 첫 화면으로 돌아갔다", "test": "MoaUITests/QAButtonsAndLocaleTests/testFeedbackOpensComposer", "locale": "ko"},
+    {"feature": "설정 화면 버튼", "what": "설정의 여섯 줄을 차례로 눌렀더니 피드백 보내기만 화면이 뜨지 않고 설정으로 돌아올 수 없었다", "test": "MoaUITests/QAButtonsAndLocaleTests/testSettingsRowsOpenAndReturn", "locale": "ko"},
+    {"feature": "영어 화면 문구", "what": "영어로 켜 앨범을 만들었더니 1 members, 1 photos 처럼 단수에 복수형이 나왔다", "test": "MoaUITests/QAButtonsAndLocaleTests/testLocaleEnglishUS", "locale": "en-US"}
+  ]
+}
