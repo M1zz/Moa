@@ -8,6 +8,12 @@ struct MoaSettingsView: View {
 
     var body: some View {
         List {
+            // 요금제와 응원: 요금제 · 선물이 없는 앱이라 개발자 응원하기 한 줄. 판매 중인 팁이 있어야 나타난다.
+            Section {
+                LeeoTipJarLink<MoaSpec>(tipJar: MoaSpec.tipJar)
+            } header: {
+                Text(LeeoTipText.planSection)
+            }
             Section {
                 Button(action: showOnboarding) {
                     Label("앱 소개", systemImage: "questionmark.circle")
@@ -21,8 +27,6 @@ struct MoaSettingsView: View {
                 LeeoSupportSection<MoaSpec>()
                 // 친구에게 소개하기 — App Store ID 가 생기면 나타난다.
                 LeeoShareAppLink<MoaSpec>()
-                // 개발자 응원하기 — 판매 중인 팁이 있어야 나타난다.
-                LeeoTipJarLink<MoaSpec>(tipJar: MoaSpec.tipJar)
             }
         }
         .navigationTitle("설정")
