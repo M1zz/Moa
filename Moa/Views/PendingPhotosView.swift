@@ -1,6 +1,7 @@
 import AVKit
 import ImageIO
 import SwiftUI
+import LeeoKit
 
 /// What the album has received but not put in Photos yet. The user looks through it, marks
 /// anything sent by mistake or with bad intent "don't accept", and puts the rest in at once.
@@ -10,6 +11,7 @@ struct PendingPhotosView: View {
 
     @State private var opened: OpenedPending?
     @State private var failure: String?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private let columns = [GridItem(.adaptive(minimum: 100), spacing: 3)]
 
@@ -22,6 +24,9 @@ struct PendingPhotosView: View {
                 Text("확인할 사진 \(items.count)개")
                     .font(.headline)
                     .accessibilityAddTraits(.isHeader)
+                    // 보고 있는 동안에도 사진이 도착한다.
+                    .contentTransition(.numericText(value: Double(items.count)))
+                    .animation(reduceMotion ? nil : .default, value: items.count)
                 Text("아직 사진첩에 담기지 않았어요. 눌러서 크게 보고, 받고 싶지 않은 사진은 받지 않기로 표시하세요. 표시한 사진은 담기지 않고 지워져요.")
                     .font(.body)
                     .foregroundStyle(.secondary)
@@ -78,6 +83,11 @@ struct PendingPhotosView: View {
         .buttonStyle(.plain)
         .accessibilityLabel(Self.label(for: item))
         .accessibilityValue(item.declined ? Text("받지 않기로 표시됨") : Text(""))
+        // VoiceOver 는 모서리 단추를 따로 들르지 않고, 사진 위에서 위아래로 쓸어 '받지 않기' 를 고른다.
+        // 수백 장을 넘길 때 한 장에 한 번만 멈춘다.
+        .accessibilityAction(named: item.declined ? Text("다시 받기") : Text("이건 받지 않기")) {
+            store.setDeclined(!item.declined, itemID: item.id, eventID: event.id)
+        }
         .overlay(alignment: .topTrailing) {
             Button {
                 store.setDeclined(!item.declined, itemID: item.id, eventID: event.id)
@@ -90,18 +100,41 @@ struct PendingPhotosView: View {
                     .contentShape(Rectangle())
             }
             .buttonStyle(.plain)
-            .accessibilityLabel(item.declined ? "다시 받기" : "이건 받지 않기")
+            .accessibilityHidden(true)
         }
         .disabled(isSaving)
     }
 
     private func save() async {
         failure = nil
+        let keeping = keepCount
         do {
             let failed = try await store.savePending(eventID: event.id)
             if failed > 0 { failure = String(localized: "\(failed)개를 담지 못했어요. 다시 시도해 주세요.") }
+            let saved = keeping - failed
+            if saved > 0 { didSave(saved) }
         } catch {
             failure = error.localizedDescription
+        }
+        // 담고 나면 이 칸이 사라져 VoiceOver 의 자리를 잃는다. 결과를 말로 알린다.
+        if let failure { AccessibilityNotification.Announcement(failure).post() }
+    }
+
+    /// 받은 사진이 사진첩에 들어간 순간 — 이 앱이 해 주는 일을 해낸 때다.
+    private func didSave(_ count: Int) {
+        // 다 담으면 이 칸이 사라져 `.sensoryFeedback` 이 울릴 자리가 없다. 손에 닿는 '담았다' 를 바로 낸다.
+        UINotificationFeedbackGenerator().notificationOccurred(.success)
+        if failure == nil {
+            AccessibilityNotification.Announcement(String(localized: "\(count)개를 사진첩에 담았어요")).post()
+        }
+        LeeoEngagement.shared.registerSignificantEvent()
+        // 조건(실행 · 설치 일수 · 해낸 횟수, 버전당 한 번)이 맞을 때만, 담은 것이 보인 뒤에 묻는다.
+        guard LeeoReviewRequest.shouldRequest() else { return }
+        Task { @MainActor in
+            try? await Task.sleep(for: .seconds(1))
+            guard !EventRouter.shared.asksForReview, LeeoReviewRequest.shouldRequest() else { return }
+            LeeoReviewRequest.markRequested()
+            EventRouter.shared.asksForReview = true
         }
     }
 

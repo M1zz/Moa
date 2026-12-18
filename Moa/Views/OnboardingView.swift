@@ -8,6 +8,7 @@ struct OnboardingView: View {
     /// 첫 안내의 결과를 한 번만 보낸다. 물음표 단추로 다시 본 안내는 세지 않는다.
     @AppStorage("onboardingReported") private var onboardingReported = false
     @State private var page = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var pages: [Page] {
         [
@@ -44,7 +45,7 @@ struct OnboardingView: View {
                 if isLastPage {
                     finish(skipped: false)
                 } else {
-                    withAnimation { page += 1 }
+                    withAnimation(reduceMotion ? nil : .default) { page += 1 }
                 }
             } label: {
                 Text(isLastPage ? "시작하기" : "다음")

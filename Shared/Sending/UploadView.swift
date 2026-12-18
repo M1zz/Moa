@@ -7,6 +7,7 @@ import SwiftUI
 struct UploadView: View {
     @Environment(UploadModel.self) private var model
     @State private var isPicking = false
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
     /// 새 디자인(`design.new`): App Clip 으로 처음 온 사람에게 누가 세운 안내판인지(앱 이름) 한 줄로 밝힌다.
     private let newDesign = UserDefaults.standard.bool(forKey: "leeo.preview.design.new")
 
@@ -86,6 +87,7 @@ struct UploadView: View {
                     grid(model.sentItems)
                 } header: {
                     Text("\(model.doneCount)/\(model.items.count) 보냄")
+                        .contentTransition(.numericText(value: Double(model.doneCount)))
                 } footer: {
                     if model.doneCount == model.items.count {
                         Text("모두 보냈어요. 고마워요! 멤버들이 앱을 열면 각자의 사진 앱에 들어가요.")
@@ -93,7 +95,7 @@ struct UploadView: View {
                 }
             }
         }
-        .animation(.default, value: model.items)
+        .animation(reduceMotion ? nil : .default, value: model.items)
         .sheet(isPresented: $isPicking) {
             MediaPicker(library: model.picksFromLibrary ? .shared() : nil) { results in
                 model.upload(results)

@@ -24,6 +24,8 @@ final class EventRouter {
     var scannedInvitation: DirectInvitation?
     /// 열리자마자 사진 보내기를 띄울 앨범. 그 앨범 화면이 띄우고 비운다.
     var addPhotosEventID: String?
+    /// 받은 사진을 사진첩에 담은 직후, 만족도("즐겁게 쓰고 계신가요?")를 물을 때. 목록 화면이 띄운다.
+    var asksForReview = false
 
     func open(_ url: URL) {
         guard let invitation = DirectInvitation(url: url) else { return }

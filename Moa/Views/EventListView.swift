@@ -26,6 +26,8 @@ struct EventListView: View {
             FoldEventPhotos(eventID: path.last ?? store.events.first?.id)
                 .environment(\.foldLayout, .single)
         }
+        // 사진첩에 담은 직후 한 번 — 만족하면 App Store 리뷰, 아쉬우면 의견 보내기로 (→ PendingPhotosView.save)
+        .leeoReviewGate(MoaSpec.self, isPresented: $eventRouter.asksForReview)
     }
 
     private func openToAddPhotos(_ eventID: String) {
@@ -95,6 +97,7 @@ struct EventListView: View {
                             Image(systemName: "qrcode.viewfinder")
                         }
                         .accessibilityLabel("앨범 참여")
+                        .accessibilityInputLabels([Text("앨범 참여"), Text(verbatim: "QR")])
                     }
                     ToolbarItem(placement: .primaryAction) {
                         Button {
@@ -105,6 +108,7 @@ struct EventListView: View {
                             Image(systemName: "plus")
                         }
                         .accessibilityLabel("앨범 만들기")
+                        .accessibilityInputLabels([Text("앨범 만들기"), Text("새 앨범")])
                     }
                 }
             }
@@ -205,12 +209,16 @@ private struct EventRow: View {
 /// 방금 받은 사진이 목록에서는 0개로 보인다.
 struct WaitingCount: View {
     let event: HostedEvent
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         if let waiting = event.pending?.count, waiting > 0 {
             Text("확인할 사진 \(waiting)개")
                 .font(.subheadline.weight(.semibold))
                 .foregroundStyle(.tint)
+                // 앨범을 열어 두지 않아도 사진이 들어오는 대로 숫자가 바뀐다.
+                .contentTransition(.numericText(value: Double(waiting)))
+                .animation(reduceMotion ? nil : .default, value: waiting)
         }
     }
 }
