@@ -1,5 +1,6 @@
 import CryptoKit
 import Foundation
+import OSLog
 
 /// Reads an album's shared feed in iCloud (see `RemoteTransfer`): every item this device
 /// hasn't seen yet is decrypted and kept for the user to look at (`PendingPhoto`) before it
@@ -48,9 +49,7 @@ enum RemoteInbox {
                 result.seen.append(item.recordName)
             } catch {
                 result.failed += 1
-                #if DEBUG
-                NSLog("[moa] remote import failed: \(error)")
-                #endif
+                Log.remote.error("remote import failed: \(String(describing: error), privacy: .public)")
             }
         }
         return result

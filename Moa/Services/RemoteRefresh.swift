@@ -1,3 +1,4 @@
+import OSLog
 import BackgroundTasks
 import UIKit
 import UserNotifications
@@ -26,9 +27,7 @@ enum RemoteRefresh {
         do {
             try BGTaskScheduler.shared.submit(request)
         } catch {
-            #if DEBUG
-            NSLog("[moa] background refresh not scheduled: \(error)")
-            #endif
+            Log.remote.error("background refresh not scheduled: \(String(describing: error), privacy: .public)")
         }
     }
 

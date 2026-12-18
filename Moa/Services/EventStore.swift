@@ -1,3 +1,4 @@
+import OSLog
 import Foundation
 import Observation
 import LeeoKit
@@ -234,6 +235,8 @@ final class EventStore {
         savingPending.insert(eventID)
         defer { savingPending.remove(eventID) }
         guard await PhotoLibraryService.requestAccess() else { throw PhotoLibraryError.accessDenied }
+        let signpost = Log.signposter.beginInterval("savePending", "\((event.pending ?? []).count) items")
+        defer { Log.signposter.endInterval("savePending", signpost) }
 
         var failed = 0
         // Only what is here now: the mark on anything arriving meanwhile hasn't been decided.
@@ -253,9 +256,7 @@ final class EventStore {
                     recordImport(eventID: eventID, assetID: assetID, uploader: current.uploader)
                 } catch {
                     failed += 1
-                    #if DEBUG
-                    NSLog("[moa] putting a waiting photo in Photos failed: \(error)")
-                    #endif
+                    Log.photos.error("putting a waiting photo in Photos failed: \(String(describing: error), privacy: .public)")
                     continue
                 }
             }
@@ -267,6 +268,8 @@ final class EventStore {
 
     /// Checks every album and returns how many items each brought in.
     func pullAllRemote() async -> [(event: HostedEvent, count: Int)] {
+        let signpost = Log.signposter.beginInterval("pullAllRemote")
+        defer { Log.signposter.endInterval("pullAllRemote", signpost) }
         var pulled: [(HostedEvent, Int)] = []
         for event in events where event.inviteKey != nil {
             if let result = try? await pullRemote(eventID: event.id), !result.imported.isEmpty {

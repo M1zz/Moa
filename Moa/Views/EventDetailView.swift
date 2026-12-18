@@ -1,3 +1,4 @@
+import OSLog
 import SwiftUI
 import LeeoKit
 
@@ -332,9 +333,7 @@ struct EventDetailView: View {
                 }
             } catch {
                 remoteMessage = String(localized: "확인 실패")
-                #if DEBUG
-                NSLog("[moa] remote poll failed: \(error)")
-                #endif
+                Log.remote.error("remote poll failed: \(String(describing: error), privacy: .public)")
             }
             try? await Task.sleep(for: .seconds(30))
         }

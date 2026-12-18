@@ -1,3 +1,4 @@
+import OSLog
 import Foundation
 import Network
 import Observation
@@ -74,13 +75,9 @@ final class DirectReceiver {
                         host: address?.ip ?? "0.0.0.0", port: port, key: key, name: name, eventID: eventID
                     )
                     self.state = .listening(invitation, interface: address?.interface)
-                    #if DEBUG
-                    NSLog("[moa] listening \(address?.interface ?? "nearby only") \(invitation.url.absoluteString)")
-                    #endif
+                    Log.receive.info("listening \(address?.interface ?? "nearby only", privacy: .public) \(invitation.url.absoluteString, privacy: .private)")
                 case .failed(let error):
-                    #if DEBUG
-                    NSLog("[moa] listener failed: \(error)")
-                    #endif
+                    Log.receive.error("listener failed: \(String(describing: error), privacy: .public)")
                     listener.cancel()
                     self.listener = nil
                     if port != nil {
@@ -147,9 +144,7 @@ final class DirectReceiver {
             } catch {
                 failedCount += 1
                 lastMessage = error.localizedDescription
-                #if DEBUG
-                NSLog("[moa] receive failed: \(error)")
-                #endif
+                Log.receive.error("receive failed: \(String(describing: error), privacy: .public)")
             }
             // Answers the header on rejection, or reports the import result.
             try? await connection.sendData(Data([reply]))
@@ -175,9 +170,7 @@ final class DirectReceiver {
             let record = try await RemoteSender.send(media, uploader: item.uploader, holders: holders, to: invitation)
             onShared?(record)
         } catch {
-            #if DEBUG
-            NSLog("[moa] sharing with the album failed: \(error)")
-            #endif
+            Log.remote.error("sharing with the album failed: \(String(describing: error), privacy: .public)")
         }
     }
 
