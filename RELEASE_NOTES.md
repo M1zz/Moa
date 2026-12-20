@@ -1,5 +1,151 @@
 # 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+초대 QR을 홈 화면 위젯으로 바로 보여 줄 수 있어요
+모임 다음 날 사진을 모으자고 알려 드려요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+Show your invite QR code right from a widget
+A nudge to collect photos the day after you meet
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+Show your invite QR code right from a widget
+A nudge to collect photos the day after you meet
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+在小组件里直接出示邀请二维码
+聚会第二天提醒大家收集照片
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+在小工具裡直接出示邀請 QR 碼
+聚會隔天提醒大家收集照片
+整體更穩定、更流暢
+
+### App Store (ja)
+
+招待QRをウィジェットですぐ見せられます
+集まった翌日に写真を集めるお知らせが届きます
+全体の安定性と動きを改善しました
+
+### App Store (ru)
+
+Покажите QR-код приглашения прямо с виджета
+На следующий день напомним собрать фото
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Muestra tu código QR de invitación en un widget
+Un aviso al día siguiente para juntar las fotos
+Más estable y fluida en general
+
+### App Store (de)
+
+Zeig deinen Einladungscode direkt im Widget
+Am Tag danach die Erinnerung, Fotos zu sammeln
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Montrez votre QR d'invitation dans un widget
+Un rappel le lendemain pour réunir les photos
+Plus stable et plus fluide
+
+### App Store (it)
+
+Mostra il QR d'invito da un widget
+Un promemoria il giorno dopo per raccogliere le foto
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Mostre o QR de convite direto no widget
+Um lembrete no dia seguinte para juntar as fotos
+Mais estável e fluido no geral
+
+### App Store (th)
+
+โชว์ QR เชิญได้จากวิดเจ็ตทันที
+เตือนให้รวมรูปในวันถัดจากที่เจอกัน
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Cho xem mã QR mời ngay trên tiện ích
+Nhắc gom ảnh vào hôm sau buổi gặp
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Ukažte QR kód pozvánky přímo z widgetu
+Den po setkání připomeneme sesbírat fotky
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Vis din invitations-QR direkte i en widget
+En påmindelse dagen efter om at samle billederne
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Δείξτε το QR πρόσκλησης από ένα widget
+Υπενθύμιση την επόμενη μέρα για τις φωτογραφίες
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Näytä kutsun QR-koodi suoraan widgetistä
+Seuraavana päivänä muistutus kerätä kuvat
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Tunjukkan kode QR undangan langsung dari widget
+Pengingat mengumpulkan foto sehari setelah bertemu
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Vis invitasjons-QR rett fra en widget
+En påminnelse dagen etter om å samle bildene
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Laat je uitnodigings-QR direct in een widget zien
+De dag erna een seintje om foto's te verzamelen
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Pokaż kod QR zaproszenia prosto z widżetu
+Dzień po spotkaniu przypomnimy o zebraniu zdjęć
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Visa din inbjudnings-QR direkt i en widget
+En påminnelse dagen efter att samla bilderna
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Davet QR kodunu doğrudan widget'tan gösterin
+Buluşmanın ertesi günü fotoğrafları toplama hatırlatması
+Daha kararlı ve akıcı çalışma
+
 ## 2026.51.1
 
 ### 앱스토어 (한국어)
