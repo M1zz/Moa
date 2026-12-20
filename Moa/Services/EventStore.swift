@@ -48,6 +48,7 @@ final class EventStore {
         events.insert(event, at: 0)
         save()
         announce(event)
+        refreshInviteWidget()
         return event
     }
 
@@ -133,7 +134,11 @@ final class EventStore {
             .filter { !offsets.contains($0.offset) }
             .map(\.element)
         save()
-        for id in removed { PendingFiles.removeAll(eventID: id) }
+        for id in removed {
+            PendingFiles.removeAll(eventID: id)
+            AlbumFollowUp.cancel(eventID: id)
+        }
+        refreshInviteWidget()
     }
 
     // MARK: Invitation
@@ -218,6 +223,7 @@ final class EventStore {
             LeeoAnalyticsCenter.track(.custom(name: "photos_received", parameters: [:]))
         }
         update(eventID) { $0.pending = ($0.pending ?? []) + items }
+        if let name = event(id: eventID)?.name { AlbumFollowUp.schedule(eventID: eventID, name: name) }
     }
 
     /// "Don't accept this one" — or taking that back.
@@ -263,6 +269,7 @@ final class EventStore {
             update(eventID) { $0.pending?.removeAll { $0.id == current.id } }
             PendingFiles.remove(current, eventID: eventID)
         }
+        if self.event(id: eventID)?.pending?.isEmpty ?? true { AlbumFollowUp.cancel(eventID: eventID) }
         return failed
     }
 

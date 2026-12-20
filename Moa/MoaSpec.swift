@@ -38,6 +38,12 @@ enum MoaSpec: LeeoAppSpec {
     /// 앞으로 만들 기능 (설정 ▸ 앞으로 만들 기능). 새 화면 짜임은 원하는 사람만 먼저 켠다 — 기본은 꺼짐.
     static var roadmap: [LeeoRoadmapItem] {[
         .newDesign(),
+        .init(id: "invite.widget", status: .building,
+              title: NSLocalizedString("초대 QR", comment: "Roadmap item: invite QR widget"),
+              detail: NSLocalizedString("지금 모으는 앨범의 QR을 홈 화면에 띄워 옆 사람이 바로 찍게 해요.", comment: "Roadmap item detail: invite QR widget")),
+        .init(id: "followup", status: .building,
+              title: NSLocalizedString("행사 다음 날 사진 정리 알림", comment: "Roadmap item: next-day reminder"),
+              detail: NSLocalizedString("도착한 사진이 남아 있으면 다음 날 아침에 알려 드려요.", comment: "Roadmap item detail: next-day reminder")),
     ]}
 
     /// 개발자 응원(팁). 소모성 세 가지, 작은 것부터. 기능을 열지 않는다 — 무료 앱이라 혼자 돈다(`startStandalone`).

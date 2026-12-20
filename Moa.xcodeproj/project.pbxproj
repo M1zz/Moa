@@ -8,8 +8,12 @@
 
 /* Begin PBXBuildFile section */
 		0A0000000000000000000050 /* MoaClip.app in Embed App Clips */ = {isa = PBXBuildFile; fileRef = 0A0000000000000000000021 /* MoaClip.app */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		822D0B78CE907A349636271D /* InviteWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04BBFCB16FB06EC0F04482D5 /* InviteWidget.swift */; };
 		9A7B020F0A56257B487F9DC5 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EE6B089D8E94AE915A64E04 /* Foundation.framework */; };
+		A7D4590445354FCFE650BA9A /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 896F2801ADBAC2D0FAA29DA3 /* Localizable.xcstrings */; };
 		A8640E97429E195EEE0FEC75 /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = 731C2BFFA6F327B6B1BE098E /* LeeoKit */; };
+		A8F7A8FAA6A906F3C3C1B97D /* InviteWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = C991CDD985A4C7F2F462C27A /* InviteWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		EB97CB430C8EEB2A340AD520 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 3B44C476E309FBD3752811F2 /* PrivacyInfo.xcprivacy */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -19,6 +23,13 @@
 			proxyType = 1;
 			remoteGlobalIDString = 0A0000000000000000000031;
 			remoteInfo = MoaClip;
+		};
+		3D0323787DF9DECE6F905DCA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 0A0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0BBC0EE8F20512DDDD6ABAB4;
+			remoteInfo = InviteWidget;
 		};
 		87DC159F3FF79A4F67C5270C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -41,22 +52,50 @@
 			name = "Embed App Clips";
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		D30FF6B80F9BA90ABBC35956 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				A8F7A8FAA6A906F3C3C1B97D /* InviteWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		04BBFCB16FB06EC0F04482D5 /* InviteWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = InviteWidget.swift; sourceTree = "<group>"; };
 		0A0000000000000000000020 /* Moa.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Moa.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0A0000000000000000000021 /* MoaClip.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MoaClip.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		0A0000000000000000000022 /* MoaClip.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = MoaClip.entitlements; sourceTree = "<group>"; };
 		0A0000000000000000000023 /* MoaClip-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "MoaClip-Info.plist"; sourceTree = "<group>"; };
 		0A0000000000000000000024 /* Moa.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Moa.entitlements; sourceTree = "<group>"; };
+		3B44C476E309FBD3752811F2 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		3EE6B089D8E94AE915A64E04 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		889BDAB3B0B4BDCC7BA77EFD /* InviteWidget.entitlements */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.entitlements; path = InviteWidget.entitlements; sourceTree = "<group>"; };
+		896F2801ADBAC2D0FAA29DA3 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		BFCF677F044FF71DB81B8A33 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		C1ED5E7BD9DBDF386D12C7FA /* MoaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MoaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C991CDD985A4C7F2F462C27A /* InviteWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = InviteWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E1311A7E6600C33804E45672 /* Exceptions for "Moa" folder in "InviteWidget" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Services/InviteShelf.swift,
+			);
+			target = 0BBC0EE8F20512DDDD6ABAB4 /* InviteWidget */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0A0000000000000000000010 /* Moa */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
+				E1311A7E6600C33804E45672 /* Exceptions for "Moa" folder in "InviteWidget" target */,
 			);
 			path = Moa;
 			sourceTree = "<group>";
@@ -100,6 +139,13 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		47A4E6BEAB787FB3D8ADC2C2 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		846482D25BBD3A978BAB9D0C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -121,6 +167,7 @@
 				0A0000000000000000000003 /* Products */,
 				C8640B5BA39A74021BC70504 /* Frameworks */,
 				0ACE36DDD1E01F7F4BA7089E /* MoaUITests */,
+				BEAEFE3119A3682E988E7802 /* InviteWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -130,6 +177,7 @@
 				0A0000000000000000000020 /* Moa.app */,
 				0A0000000000000000000021 /* MoaClip.app */,
 				C1ED5E7BD9DBDF386D12C7FA /* MoaUITests.xctest */,
+				C991CDD985A4C7F2F462C27A /* InviteWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -152,6 +200,19 @@
 			name = iOS;
 			sourceTree = "<group>";
 		};
+		BEAEFE3119A3682E988E7802 /* InviteWidget */ = {
+			isa = PBXGroup;
+			children = (
+				BFCF677F044FF71DB81B8A33 /* Info.plist */,
+				889BDAB3B0B4BDCC7BA77EFD /* InviteWidget.entitlements */,
+				04BBFCB16FB06EC0F04482D5 /* InviteWidget.swift */,
+				896F2801ADBAC2D0FAA29DA3 /* Localizable.xcstrings */,
+				3B44C476E309FBD3752811F2 /* PrivacyInfo.xcprivacy */,
+			);
+			name = InviteWidget;
+			path = InviteWidget;
+			sourceTree = "<group>";
+		};
 		C8640B5BA39A74021BC70504 /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
@@ -171,11 +232,13 @@
 				0A0000000000000000000041 /* Frameworks */,
 				0A0000000000000000000042 /* Resources */,
 				0A0000000000000000000043 /* Embed App Clips */,
+				D30FF6B80F9BA90ABBC35956 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 				0A0000000000000000000061 /* PBXTargetDependency */,
+				CFD0611F1B5A248D88FC9751 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
 				0A0000000000000000000010 /* Moa */,
@@ -209,6 +272,23 @@
 			productName = MoaClip;
 			productReference = 0A0000000000000000000021 /* MoaClip.app */;
 			productType = "com.apple.product-type.application.on-demand-install-capable";
+		};
+		0BBC0EE8F20512DDDD6ABAB4 /* InviteWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A0B0A5194CA8880816051DD4 /* Build configuration list for PBXNativeTarget "InviteWidget" */;
+			buildPhases = (
+				88D9355F3D4B435C373548AF /* Sources */,
+				47A4E6BEAB787FB3D8ADC2C2 /* Frameworks */,
+				687D597438B7707193B4BC5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = InviteWidget;
+			productName = InviteWidget;
+			productReference = C991CDD985A4C7F2F462C27A /* InviteWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 		DD5B7A90133695D49EDC3AA5 /* MoaUITests */ = {
 			isa = PBXNativeTarget;
@@ -246,6 +326,9 @@
 					};
 					0A0000000000000000000031 = {
 						CreatedOnToolsVersion = 16.0;
+					};
+					0BBC0EE8F20512DDDD6ABAB4 = {
+						CreatedOnToolsVersion = 26.0;
 					};
 				};
 			};
@@ -292,6 +375,7 @@
 				0A0000000000000000000030 /* Moa */,
 				0A0000000000000000000031 /* MoaClip */,
 				DD5B7A90133695D49EDC3AA5 /* MoaUITests */,
+				0BBC0EE8F20512DDDD6ABAB4 /* InviteWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -318,6 +402,15 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		687D597438B7707193B4BC5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A7D4590445354FCFE650BA9A /* Localizable.xcstrings in Resources */,
+				EB97CB430C8EEB2A340AD520 /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
@@ -332,6 +425,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88D9355F3D4B435C373548AF /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				822D0B78CE907A349636271D /* InviteWidget.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -355,6 +456,12 @@
 			name = Moa;
 			target = 0A0000000000000000000030 /* Moa */;
 			targetProxy = 87DC159F3FF79A4F67C5270C /* PBXContainerItemProxy */;
+		};
+		CFD0611F1B5A248D88FC9751 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = InviteWidget;
+			target = 0BBC0EE8F20512DDDD6ABAB4 /* InviteWidget */;
+			targetProxy = 3D0323787DF9DECE6F905DCA /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
@@ -570,6 +677,36 @@
 			};
 			name = Debug;
 		};
+		9C9588CBB41A3F77D6F81E6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = InviteWidget/InviteWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = InviteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "보내죠";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.51.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.moa.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
 		A53E7D1C84C910D9097A52D5 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -588,6 +725,36 @@
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
+		};
+		FD68771D4C02502FC8AEA2FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = InviteWidget/InviteWidget.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 13;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = InviteWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "보내죠";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 2026.51.1;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.moa.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
 		};
 /* End XCBuildConfiguration section */
 
@@ -619,6 +786,15 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
+		A0B0A5194CA8880816051DD4 /* Build configuration list for PBXNativeTarget "InviteWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9C9588CBB41A3F77D6F81E6F /* Release */,
+				FD68771D4C02502FC8AEA2FF /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		CAE0D9A35F7EF62E96F783BC /* Build configuration list for PBXNativeTarget "MoaUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -636,7 +812,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

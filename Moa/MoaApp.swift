@@ -45,6 +45,7 @@ struct MoaApp: App {
                     case .background:
                         Task { await store.reindex() }
                         RemoteRefresh.schedule(for: store)
+                        store.refreshInviteWidget()
                     case .active:
                         // 닫아 둔 동안 멤버들이 보탠 사진을 바로 들인다 (알림은 없이 — 보고 있으니까)
                         Task { _ = await store.pullAllRemote() }

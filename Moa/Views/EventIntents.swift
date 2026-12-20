@@ -28,6 +28,11 @@ final class EventRouter {
     var asksForReview = false
 
     func open(_ url: URL) {
+        // 초대 QR 위젯 (→ InviteShelf.openURL)
+        if url.scheme == "moa", url.host == "album" {
+            openEventID = url.lastPathComponent
+            return
+        }
         guard let invitation = DirectInvitation(url: url) else { return }
         scannedInvitation = invitation
     }
