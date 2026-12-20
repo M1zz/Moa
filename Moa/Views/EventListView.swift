@@ -12,6 +12,10 @@ struct EventListView: View {
     @Bindable private var eventRouter = EventRouter.shared
     @State private var path: [String] = []
     @State private var isShowingOnboarding = false
+    /// 설정은 시트로 연다. 앨범 목록 길(path) 위로 밀면 설정 안에서 또 밀 때(피드백 보내기) 길이 통째로 비워져
+    /// 첫 화면으로 돌아갔다(QA 12-16).
+    @State private var isShowingSettings = false
+    @State private var isShowingOnboardingFromSettings = false
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
     /// 설정 ▸ 앞으로 만들 기능 ▸ 새 디자인 미리 써 보기. 켜면 접수 봉투처럼 이름과 장수만 적힌 목록이다.
     /// 위 막대는 어느 쪽이든 단추 셋(설정 · 참여 · 만들기)이다.
@@ -81,8 +85,8 @@ struct EventListView: View {
                 // 앱 소개 · 소개하기 · 응원 · 백업은 설정 한 곳에 있다 (→ MoaSettingsView). 위 막대에 따로 늘어놓으면
                 // 실기기에서 자리가 모자라 단추 전부가 '…' 안으로 접히고, 앨범 만들기(+)가 보이지 않는다.
                 ToolbarItem(placement: .topBarLeading) {
-                    NavigationLink {
-                        MoaSettingsView { isShowingOnboarding = true }
+                    Button {
+                        isShowingSettings = true
                     } label: {
                         Label("설정", systemImage: "gearshape")
                     }
@@ -117,6 +121,21 @@ struct EventListView: View {
                 guard let id else { return }
                 path = [id]
                 eventRouter.openEventID = nil
+            }
+            .sheet(isPresented: $isShowingSettings) {
+                NavigationStack {
+                    // 앱 소개는 설정 위에 띄운다. 닫으면 설정으로 돌아온다.
+                    MoaSettingsView { isShowingOnboardingFromSettings = true }
+                    .fullScreenCover(isPresented: $isShowingOnboardingFromSettings) {
+                        OnboardingView()
+                            .coverConfined()
+                    }
+                    .toolbar {
+                        ToolbarItem(placement: .confirmationAction) {
+                            Button("완료") { isShowingSettings = false }
+                        }
+                    }
+                }
             }
             .sheet(isPresented: $isCreating) {
                 CreateEventView()

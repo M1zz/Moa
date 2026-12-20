@@ -345,8 +345,10 @@ struct InviteCard: View {
             }
 
             VStack(spacing: 6) {
+                // 영어처럼 긴 말은 두 줄이 된다. 줄여 '…' 로 끝나면 받는 사람이 문장 끝을 못 본다(QA 12-16).
                 Text("카메라로 QR을 찍으면 바로 보낼 수 있어요")
                     .font(.footnote)
+                    .fixedSize(horizontal: false, vertical: true)
                 Text(Self.appName)
                     .font(.footnote.bold())
                     .opacity(0.7)
