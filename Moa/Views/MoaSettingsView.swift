@@ -8,9 +8,11 @@ struct MoaSettingsView: View {
 
     var body: some View {
         List {
-            // 요금제와 응원: 요금제 · 선물이 없는 앱이라 개발자 응원하기 한 줄. 판매 중인 팁이 있어야 나타난다.
+            // 요금제와 응원: 요금제 · 선물이 없는 앱이라 개발자 응원하기 → 내 회원 카드.
+            // 응원하기는 판매 중인 팁이 있어야, 회원 카드는 응원한 사람(브론즈부터)에게만 나타난다.
             Section {
                 LeeoTipJarLink<MoaSpec>(tipJar: MoaSpec.tipJar)
+                LeeoMemberCardRow<MoaSpec>()
             } header: {
                 Text(LeeoTipText.planSection)
             }
