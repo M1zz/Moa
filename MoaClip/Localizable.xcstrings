@@ -108,7 +108,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$lld из %2$lld отправлено"
+            "value" : "Отправлено: %1$lld из %2$lld"
           }
         },
         "sv" : {
@@ -154,25 +154,25 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Při velikosti %lld MB to nejde poslat hostiteli, který není poblíž. Pošlete to ve stejné Wi-Fi."
+            "value" : "Soubor má %lld MB, takže ho nejde poslat hostiteli, který není poblíž. Pošlete ho přes stejnou Wi-Fi."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Med %lld MB er den for stor til at sende til en vært, der ikke er i nærheden. Send den på samme Wi-Fi."
+            "value" : "Med %lld MB er filen for stor til at blive sendt til en vært, der ikke er i nærheden. Send den på samme Wi-Fi."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mit %lld MB ist die Datei zu groß, um sie an einen Gastgeber in der Ferne zu senden. Sende sie im selben WLAN."
+            "value" : "Mit %lld MB ist die Datei zu groß für einen Gastgeber, der nicht in der Nähe ist. Sende sie im selben WLAN."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Με %lld MB, το αρχείο είναι πολύ μεγάλο για αποστολή σε διοργανωτή που δεν βρίσκεται κοντά. Στείλτε το στο ίδιο Wi-Fi."
+            "value" : "Το αρχείο είναι %lld MB, πολύ μεγάλο για αποστολή σε διοργανωτή που δεν βρίσκεται κοντά. Στείλτε το μέσω του ίδιου Wi-Fi."
           }
         },
         "en" : {
@@ -184,7 +184,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "At %lld MB, this is too large to send to a host who isn't nearby. Please send it on the same Wi-Fi."
+            "value" : "At %lld MB, this is too large to send to a host who isn't nearby. Send it on the same Wi-Fi."
           }
         },
         "es" : {
@@ -202,7 +202,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avec %lld Mo, ce fichier est trop volumineux pour être envoyé à un hôte éloigné. Envoyez-le depuis le même Wi-Fi."
+            "value" : "Avec ses %lld Mo, ce fichier est trop volumineux pour être envoyé à un hôte qui n’est pas à proximité. Envoyez-le sur le même Wi-Fi."
           }
         },
         "id" : {
@@ -250,13 +250,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Com %lld MB, é grande demais para enviar a um anfitrião que está longe. Envie pelo mesmo Wi-Fi."
+            "value" : "O arquivo tem %lld MB e é grande demais para enviar a um anfitrião que está longe. Envie quando vocês estiverem no mesmo Wi-Fi."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Файл весит %lld МБ — слишком много, чтобы отправить его организатору, который не рядом. Отправьте его из той же сети Wi-Fi."
+            "value" : "Файл весит %lld МБ — это слишком много, чтобы отправить его организатору на расстоянии. Отправьте его, подключившись к той же сети Wi-Fi."
           }
         },
         "sv" : {
@@ -274,7 +274,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld MB olduğu için yakında olmayan bir alıcıya gönderilemez. Aynı Wi-Fi ağında gönderin."
+            "value" : "%lld MB olduğu için uzaktaki bir alıcıya gönderilemez. Aynı Wi-Fi ağındayken gönderin."
           }
         },
         "vi" : {
@@ -332,7 +332,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn't make sense of iCloud's response. %@"
+            "value" : "Couldn't read the response from iCloud. %@"
           }
         },
         "es" : {
@@ -480,7 +480,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "iCloud declined the request (%1$lld). %2$@"
+            "value" : "iCloud turned down the request (%1$lld). %2$@"
           }
         },
         "es" : {
@@ -616,7 +616,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όχι κοντά, αποστολή μέσω iCloud"
+            "value" : "Δεν είναι κοντά, γίνεται αποστολή μέσω iCloud"
           }
         },
         "en" : {
@@ -628,7 +628,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Not nearby, so sending via iCloud"
+            "value" : "Not nearby, sending through iCloud"
           }
         },
         "es" : {
@@ -646,7 +646,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hôte éloigné, envoi via iCloud"
+            "value" : "Pas à proximité, envoi via iCloud"
           }
         },
         "id" : {
@@ -682,19 +682,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Niet in de buurt, versturen via iCloud"
+            "value" : "Niet in de buurt, wordt via iCloud verstuurd"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Organizator jest daleko, wysyłam przez iCloud"
+            "value" : "Organizatora nie ma w pobliżu, wysyłanie przez iCloud"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vocês não estão perto, enviando pelo iCloud"
+            "value" : "O anfitrião não está por perto, enviando pelo iCloud"
           }
         },
         "ru" : {
@@ -718,7 +718,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yakında değil, iCloud ile gönderiliyor"
+            "value" : "Alıcı uzakta, iCloud ile gönderiliyor"
           }
         },
         "vi" : {
@@ -770,13 +770,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The photos and videos you pick go to every album member’s Photos app in full quality, at the time they were taken."
+            "value" : "The photos and videos you pick go to every album member’s Photos app in full quality, with the time they were taken intact."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The photos and videos you pick go to every album member’s Photos app in full quality, at the time they were taken."
+            "value" : "The photos and videos you pick go to every album member’s Photos app in full quality, with the time they were taken intact."
           }
         },
         "es" : {
@@ -788,7 +788,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Valitsemasi kuvat ja videot tulevat alkuperäislaatuisina ja kuvausajan mukaan kaikkien albumin jäsenten Kuvat-appiin."
+            "value" : "Valitsemasi kuvat ja videot tallentuvat alkuperäislaatuisina ja ottoajan mukaan kaikkien albumin jäsenten Kuvat-appiin."
           }
         },
         "fr" : {
@@ -812,7 +812,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選んだ写真とビデオは、オリジナルのまま撮影日時どおりに、アルバムのメンバー全員の写真アプリに入ります。"
+            "value" : "選んだ写真と動画は、オリジナルのまま撮影日時どおりに、アルバムのメンバー全員の写真アプリに入ります。"
           }
         },
         "ko" : {
@@ -824,7 +824,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bildene og videoene du velger, kommer i originalkvalitet og med opptakstidspunkt i Bilder-appen til alle albummedlemmene."
+            "value" : "Bildene og videoene du velger, kommer inn i Bilder-appen til alle albummedlemmene, i originalkvalitet og med opptakstidspunktet i behold."
           }
         },
         "nl" : {
@@ -836,25 +836,25 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybrane zdjęcia i filmy trafią w oryginalnej jakości, z czasem wykonania, do aplikacji Zdjęcia wszystkich członków albumu."
+            "value" : "Wybrane zdjęcia i filmy trafią do aplikacji Zdjęcia wszystkich członków albumu w oryginalnej jakości, z zachowaną datą i godziną wykonania."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As fotos e os vídeos escolhidos chegam ao app Fotos de todos os membros do álbum em qualidade original, no horário em que foram feitos."
+            "value" : "As fotos e os vídeos que você escolher vão para o app Fotos de todos os membros do álbum em qualidade original, mantendo a data e a hora em que foram feitos."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выбранные фото и видео попадут в «Фото» всех участников альбома в оригинальном качестве и с исходной датой съемки."
+            "value" : "Выбранные фото и видео попадут в «Фото» всех участников альбома в оригинальном качестве и с исходной датой съёмки."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bilderna och videorna du väljer hamnar i originalkvalitet, med tidpunkten de togs, i alla albummedlemmars Bilder-app."
+            "value" : "Bilderna och videorna du väljer hamnar i alla albummedlemmars Bilder-app, i originalkvalitet och med rätt tagningstid."
           }
         },
         "th" : {
@@ -866,7 +866,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seçtiğiniz fotoğraf ve videolar orijinal kalitesiyle, çekildikleri saatle albümdeki tüm üyelerin Fotoğraflar uygulamasına gelir."
+            "value" : "Seçtiğiniz fotoğraf ve videolar orijinal kalitesiyle, çekildikleri tarih ve saatle albümdeki tüm üyelerin Fotoğraflar uygulamasına eklenir."
           }
         },
         "vi" : {
@@ -878,7 +878,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你选的照片和视频会以原图、按拍摄时间进入相簿所有成员的“照片”App。"
+            "value" : "你选的照片和视频会保持原画质和拍摄时间，存入相簿所有成员的“照片”App。"
           }
         },
         "zh-Hant" : {
@@ -924,7 +924,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep this screen on until everything has been sent."
+            "value" : "Keep this screen on until everything is sent."
           }
         },
         "es" : {
@@ -954,7 +954,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tieni accesa questa schermata finché non è tutto inviato."
+            "value" : "Tieni aperta questa schermata finché non è stato inviato tutto."
           }
         },
         "ja" : {
@@ -1486,7 +1486,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vše odesláno. Děkujeme! Do Fotek každého člena dorazí, až otevře aplikaci."
+            "value" : "Vše odesláno. Děkujeme! Členům se fotky uloží do aplikace Fotky, až otevřou SendMe."
           }
         },
         "da" : {
@@ -1522,19 +1522,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Todo enviado. ¡Gracias! Llegarán a la app Fotos de cada miembro cuando abra la app."
+            "value" : "Todo enviado. ¡Gracias! Las fotos llegarán a la app Fotos de cada miembro cuando abra SendMe."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaikki lähetetty. Kiitos! Ne tulevat jokaisen jäsenen Kuviin, kun hän avaa apin."
+            "value" : "Kaikki lähetetty. Kiitos! Kuvat siirtyvät jokaisen jäsenen Kuvat-appiin, kun hän avaa SendMe-apin."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tout est envoyé. Merci ! Elles arriveront dans l’app Photos de chaque membre à l’ouverture de l’app."
+            "value" : "Tout est envoyé. Merci ! Les photos arriveront dans l’app Photos de chaque membre à l’ouverture de SendMe."
           }
         },
         "id" : {
@@ -1546,13 +1546,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tutto inviato. Grazie! Arriveranno nell’app Foto di ogni membro quando apre l’app."
+            "value" : "Tutto inviato. Grazie! Le foto arriveranno nell’app Foto di ogni membro quando aprirà SendMe."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "すべて送りました。ありがとう！メンバーがアプリを開くと、それぞれの写真アプリに入ります。"
+            "value" : "すべて送りました。ありがとうございます！メンバーがアプリを開くと、それぞれの写真アプリに入ります。"
           }
         },
         "ko" : {
@@ -1564,7 +1564,7 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alt er sendt. Takk! De kommer i Bilder-appen til hvert medlem når de åpner appen."
+            "value" : "Alt er sendt. Takk! Medlemmene får bildene i Bilder-appen sin når de åpner SendMe."
           }
         },
         "nl" : {
@@ -1576,13 +1576,13 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wszystko wysłane. Dziękujemy! Trafią do Zdjęć każdego członka, gdy otworzy aplikację."
+            "value" : "Wszystko wysłane. Dziękujemy! Zdjęcia trafią do aplikacji Zdjęcia każdego członka, gdy otworzy on SendMe."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tudo enviado. Obrigado! Elas chegam ao app Fotos de cada membro quando ele abrir o app."
+            "value" : "Tudo enviado. Obrigado! As fotos entram no app Fotos de cada membro quando ele abrir o SendMe."
           }
         },
         "ru" : {
@@ -1594,7 +1594,7 @@
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Allt är skickat. Tack! De hamnar i varje medlems Bilder-app när de öppnar appen."
+            "value" : "Allt är skickat. Tack! Bilderna hamnar i varje medlems Bilder-app när medlemmen öppnar appen."
           }
         },
         "th" : {
@@ -1606,7 +1606,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hepsi gönderildi. Teşekkürler! Her üye uygulamayı açtığında kendi Fotoğraflar uygulamasına gelir."
+            "value" : "Hepsi gönderildi. Teşekkürler! Üyeler uygulamayı açtığında fotoğraflar kendi Fotoğraflar uygulamalarına eklenir."
           }
         },
         "vi" : {
@@ -1618,13 +1618,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "全部发送完毕，谢谢！成员打开 App 时会进入各自的“照片”。"
+            "value" : "全部发送完毕，谢谢！成员打开 App 后，照片就会存入各自的“照片”App。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "全部傳送完畢，謝謝！成員打開 App 時會進入各自的「照片」。"
+            "value" : "全部傳送完畢，謝謝！成員打開 App 後，照片就會進入各自的「照片」App。"
           }
         }
       }
@@ -1634,7 +1634,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kdo fotky sbírá, otevře v aplikaci SendMe událost, na které se zobrazí QR kód."
+            "value" : "Kdo fotky sbírá, otevře v aplikaci SendMe událost a zobrazí se QR kód."
           }
         },
         "da" : {
@@ -1652,37 +1652,37 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Όποιος μαζεύει τις φωτογραφίες ανοίγει μια εκδήλωση στο SendMe για να δείξει ένα QR."
+            "value" : "Όταν ο παραλήπτης ανοίξει την εκδήλωση στο SendMe, εμφανίζεται το QR."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The person collecting photos opens an event in SendMe to show a QR code."
+            "value" : "The host opens an album in SendMe to show its QR code."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Whoever is collecting the photos opens an event in SendMe to show a QR code."
+            "value" : "The host opens an album in SendMe to show its QR code."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quien recoge las fotos abre un evento en SendMe para mostrar un código QR."
+            "value" : "Cuando quien recibe las fotos abre el evento en SendMe, aparece el código QR."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuvia keräävä avaa SendMe-sovelluksessa tapahtuman, jolloin QR-koodi tulee näkyviin."
+            "value" : "Kun kuvien vastaanottaja avaa tapahtuman SendMe-apissa, QR-koodi tulee näkyviin."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "La personne qui collecte les photos ouvre un événement dans SendMe pour afficher un QR code."
+            "value" : "La personne qui reçoit les photos ouvre un événement dans SendMe pour afficher un QR code."
           }
         },
         "id" : {
@@ -1694,7 +1694,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chi raccoglie le foto apre un evento in SendMe per mostrare il QR."
+            "value" : "Quando chi raccoglie le foto apre l’evento in SendMe, compare il QR."
           }
         },
         "ja" : {
@@ -1706,7 +1706,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "받는 사람이 보내죠 앱에서 이벤트를 열면 QR이 나와요."
+            "value" : "받는 사람이 보내죠 앱에서 앨범을 열면 QR이 나와요."
           }
         },
         "nb" : {
@@ -1730,13 +1730,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quem está reunindo as fotos abre um evento no SendMe para mostrar o QR."
+            "value" : "Quem está reunindo as fotos abre um evento no SendMe para mostrar o QR code."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Чтобы показать QR-код, тот, кто собирает фото, открывает событие в приложении SendMe."
+            "value" : "QR-код появится, когда получатель откроет событие в приложении SendMe."
           }
         },
         "sv" : {
@@ -1748,13 +1748,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ผู้รวบรวมรูปเปิดอีเวนต์ใน SendMe เพื่อแสดง QR"
+            "value" : "เมื่อผู้รับเปิดอีเวนต์ในแอป SendMe จะมี QR แสดงขึ้นมา"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğrafları toplayan kişi SendMe'de bir etkinlik açınca QR kod görünür."
+            "value" : "Fotoğrafları toplayan kişi SendMe'de bir etkinlik açınca QR kodu görünür."
           }
         },
         "vi" : {
@@ -1772,7 +1772,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收照片的人在 SendMe 中開啟活動，就會顯示 QR Code。"
+            "value" : "接收照片的人在 SendMe 中打開活動，就會顯示 QR 碼。"
           }
         }
       }
@@ -1806,13 +1806,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn't unlock this photo. The QR code may belong to a different event."
+            "value" : "Couldn’t unlock this photo. The QR code may belong to a different album."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn't unlock this photo. The QR code might belong to a different event."
+            "value" : "Couldn’t unlock this photo. The QR code may belong to a different album."
           }
         },
         "es" : {
@@ -1854,7 +1854,7 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "받은 사진을 풀지 못했어요. QR이 다른 이벤트의 것일 수 있어요."
+            "value" : "받은 사진을 열지 못했어요. QR이 다른 앨범의 것일 수 있어요."
           }
         },
         "nb" : {
@@ -1878,7 +1878,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Não foi possível abrir esta foto. O QR pode ser de outro evento."
+            "value" : "Não foi possível abrir esta foto. O QR code pode ser de outro evento."
           }
         },
         "ru" : {
@@ -1902,7 +1902,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğrafın şifresi çözülemedi. QR kod başka bir etkinliğe ait olabilir."
+            "value" : "Fotoğrafın şifresi çözülemedi. QR kodu başka bir etkinliğe ait olabilir."
           }
         },
         "vi" : {
@@ -1914,13 +1914,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "无法解开这张照片。二维码可能属于其他活动。"
+            "value" : "无法打开这张照片。二维码可能属于其他活动。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無法解開這張照片。QR Code 可能屬於其他活動。"
+            "value" : "無法解開這張照片。QR 碼可能屬於其他活動。"
           }
         }
       }
@@ -1960,7 +1960,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The connection dropped during sending."
+            "value" : "The connection dropped while sending."
           }
         },
         "es" : {
@@ -2244,7 +2244,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αποστολή"
+            "value" : "Γίνεται αποστολή"
           }
         },
         "en" : {
@@ -2310,7 +2310,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versturen"
+            "value" : "Wordt verstuurd"
           }
         },
         "pl" : {
@@ -2512,7 +2512,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "未傳送"
+            "value" : "傳送失敗"
           }
         }
       }
@@ -2718,7 +2718,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisir photos et vidéos"
+            "value" : "Choisir des photos et vidéos"
           }
         },
         "id" : {
@@ -2824,7 +2824,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vælg billeder, så havner originalerne i modtagerens Fotos."
+            "value" : "Vælg billeder, så lægges originalerne i modtagerens Fotos-app."
           }
         },
         "de" : {
@@ -2836,25 +2836,25 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επιλέξτε φωτογραφίες και τα πρωτότυπα μπαίνουν στις Φωτογραφίες του παραλήπτη."
+            "value" : "Επιλέξτε φωτογραφίες και θα φτάσουν σε αρχική ποιότητα στις Φωτογραφίες του παραλήπτη."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pick photos, and the originals go into their Photos app."
+            "value" : "Choose photos, and the originals go into the host’s Photos app."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose your photos and the originals go straight into their Photos app."
+            "value" : "Choose photos, and the originals go into the host’s Photos app."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Elige las fotos y los originales se guardarán en su app Fotos."
+            "value" : "Elige las fotos y llegarán en calidad original a la app Fotos de quien las recibe."
           }
         },
         "fi" : {
@@ -2866,7 +2866,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez des photos : les originaux arrivent dans son app Photos."
+            "value" : "Choisissez des photos : les originaux arrivent dans l’app Photos de la personne qui les reçoit."
           }
         },
         "id" : {
@@ -2908,7 +2908,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybrane zdjęcia trafią jako oryginały do aplikacji Zdjęcia odbiorcy."
+            "value" : "Wybrane zdjęcia trafią w oryginalnej jakości do aplikacji Zdjęcia odbiorcy."
           }
         },
         "pt-BR" : {
@@ -2920,13 +2920,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Выбранные фото попадут в «Фото» получателя в оригинале."
+            "value" : "Выбранные фото попадут в «Фото» получателя в оригинальном качестве."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "När du väljer bilder hamnar originalen i mottagarens Bilder."
+            "value" : "När du väljer bilder hamnar originalen i mottagarens Bilder-app."
           }
         },
         "th" : {
@@ -2938,7 +2938,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğrafları seçtiğinizde orijinalleri alıcının Fotoğraflar uygulamasına girer."
+            "value" : "Seçtiğiniz fotoğrafların orijinalleri alıcının Fotoğraflar uygulamasına eklenir."
           }
         },
         "vi" : {
@@ -2956,7 +2956,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選好照片後，原圖會直接存入接收方的「照片」App。"
+            "value" : "選好照片後，原檔會直接存入接收方的「照片」App。"
           }
         }
       }
@@ -2967,7 +2967,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Naskenujte kamerou QR kód na iPhonu toho, kdo fotky sbírá, a můžete odsud rovnou posílat."
+            "value" : "Naskenujte fotoaparátem QR kód na iPhonu toho, kdo fotky sbírá, a můžete odsud rovnou posílat."
           }
         },
         "da" : {
@@ -2985,37 +2985,37 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σαρώστε με την κάμερα το QR στο iPhone αυτού που μαζεύει τις φωτογραφίες και στείλτε από εδώ απευθείας."
+            "value" : "Σαρώστε με την κάμερα το QR στο iPhone του παραλήπτη και στείλτε φωτογραφίες απευθείας από εδώ."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan the QR code on the collector's iPhone with your camera, and you can send photos right from here."
+            "value" : "Scan the QR code on the host’s iPhone with your camera, and you can send photos right from here."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan the QR code on the collector's iPhone with your camera and you can send photos straight from here."
+            "value" : "Scan the QR code on the host’s iPhone with your camera, and you can send photos straight from here."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escanea con la cámara el QR del iPhone de quien recoge las fotos y podrás enviarlas desde aquí mismo."
+            "value" : "Escanea con la cámara el QR que aparece en el iPhone de quien va a recibir las fotos y podrás enviarlas desde aquí mismo."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skannaa kameralla kuvia keräävän iPhonessa näkyvä QR-koodi, niin voit lähettää kuvia suoraan täältä."
+            "value" : "Skannaa kameralla vastaanottajan iPhonessa näkyvä QR-koodi, niin voit lähettää kuvia suoraan täältä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scannez avec l’appareil photo le QR code affiché sur l’iPhone de la personne qui collecte, et vous pourrez envoyer vos photos d’ici."
+            "value" : "Scannez avec l’appareil photo le QR code affiché sur l’iPhone de la personne qui reçoit les photos, et vous pourrez envoyer les vôtres directement d’ici."
           }
         },
         "id" : {
@@ -3045,13 +3045,13 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skann QR-koden på innsamlerens iPhone med kameraet, så kan du sende bilder rett herfra."
+            "value" : "Bruk kameraet til å skanne QR-koden på mottakerens iPhone, så kan du sende bilder rett herfra."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scan de QR-code op de iPhone van de verzamelaar met je camera, dan kun je meteen vanaf hier foto's versturen."
+            "value" : "Scan met je camera de QR-code op de iPhone van de ontvanger, dan kun je meteen vanaf hier foto’s versturen."
           }
         },
         "pl" : {
@@ -3063,31 +3063,31 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escaneie com a câmera o QR que aparece no iPhone de quem está reunindo as fotos e envie daqui mesmo."
+            "value" : "Escaneie com a câmera o QR code que aparece no iPhone de quem está reunindo as fotos e envie daqui mesmo."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отсканируйте камерой QR-код на iPhone того, кто собирает фото, и сможете отправлять снимки прямо отсюда."
+            "value" : "Отсканируйте камерой QR-код на iPhone получателя — и сможете отправлять фото прямо отсюда."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skanna QR-koden på iPhonen hos den som samlar bilderna med kameran, så kan du skicka bilder direkt härifrån."
+            "value" : "Skanna QR-koden på mottagarens iPhone med kameran, så kan du skicka bilder direkt härifrån."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "สแกน QR ที่แสดงบน iPhone ของผู้รวบรวมรูปด้วยกล้อง แล้วส่งรูปได้จากตรงนี้ทันที"
+            "value" : "ใช้กล้องสแกน QR ที่แสดงบน iPhone ของผู้รับ แล้วส่งรูปจากตรงนี้ได้ทันที"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğrafları toplayan kişinin iPhone'undaki QR kodu kamerayla okutun, buradan hemen fotoğraf gönderebilirsiniz."
+            "value" : "Fotoğrafları toplayan kişinin iPhone'undaki QR kodunu kamerayla okutun, buradan hemen fotoğraf gönderebilirsiniz."
           }
         },
         "vi" : {
@@ -3099,13 +3099,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用相机扫描接收照片者 iPhone 上显示的二维码，就能在这里直接发送照片。"
+            "value" : "用相机扫描接收方 iPhone 上显示的二维码，就能在这里直接发送照片。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用相機掃描接收照片者 iPhone 上顯示的 QR Code，就能在這裡直接傳送照片。"
+            "value" : "用相機掃描接收方 iPhone 上顯示的 QR 碼，就能在這裡直接傳送照片。"
           }
         }
       }
@@ -3441,7 +3441,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Done (sent via iCloud)"
+            "value" : "Done (sent through iCloud)"
           }
         },
         "es" : {
@@ -3577,31 +3577,31 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Η αποστολή από μακριά δεν έχει ρυθμιστεί."
+            "value" : "Η αποστολή μέσω iCloud δεν έχει ρυθμιστεί."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sending from afar isn't set up."
+            "value" : "Sending through iCloud isn’t set up."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sending from afar hasn't been set up."
+            "value" : "Sending through iCloud isn’t set up."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El envío desde lejos no está configurado."
+            "value" : "El envío a distancia no está configurado."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kaukolähetystä ei ole otettu käyttöön."
+            "value" : "Lähettämistä iCloudin kautta ei ole otettu käyttöön."
           }
         },
         "fr" : {
@@ -3619,7 +3619,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L'invio da lontano non è configurato."
+            "value" : "L’invio a distanza non è configurato."
           }
         },
         "ja" : {
@@ -3637,19 +3637,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sending langveisfra er ikke satt opp."
+            "value" : "Sending via iCloud er ikke satt opp."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Versturen van veraf is niet ingesteld."
+            "value" : "Versturen op afstand is niet ingesteld."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wysyłanie z daleka nie jest skonfigurowane."
+            "value" : "Wysyłanie przez iCloud nie jest skonfigurowane."
           }
         },
         "pt-BR" : {
@@ -3661,7 +3661,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отправка издалека не настроена."
+            "value" : "Отправка через iCloud не настроена."
           }
         },
         "sv" : {
@@ -3791,13 +3791,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Origineel voorbereiden"
+            "value" : "Origineel wordt voorbereid"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Przygotowuję oryginał"
+            "value" : "Przygotowywanie oryginału"
           }
         },
         "pt-BR" : {
@@ -3845,7 +3845,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "正在準備原圖"
+            "value" : "正在準備原檔"
           }
         }
       }
@@ -3897,7 +3897,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skannaa QR-koodi tämän iPhonen Kamera-sovelluksella."
+            "value" : "Skannaa QR-koodi tämän iPhonen Kamera-apilla."
           }
         },
         "fr" : {
@@ -3951,13 +3951,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escaneie esse QR com o app Câmera deste iPhone."
+            "value" : "Escaneie esse QR code com o app Câmera deste iPhone."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отсканируйте этот QR-код камерой на этом iPhone."
+            "value" : "Отсканируйте этот QR-код в приложении «Камера» на этом iPhone."
           }
         },
         "sv" : {
@@ -3975,7 +3975,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O QR kodu bu iPhone'daki Kamera uygulamasıyla okutun."
+            "value" : "O QR kodunu bu iPhone'daki Kamera uygulamasıyla okutun."
           }
         },
         "vi" : {
@@ -3993,7 +3993,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用這部 iPhone 的「相機」App 掃描該 QR Code。"
+            "value" : "用這部 iPhone 的「相機」App 掃描該 QR 碼。"
           }
         }
       }
@@ -4027,31 +4027,31 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This link doesn't include an event. Scan the QR code showing on the collector's screen right now."
+            "value" : "This link doesn’t include an album. Scan the QR code showing on the host’s screen right now."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This link doesn't contain an event. Please scan the QR code currently showing on the collector's screen."
+            "value" : "This link doesn’t include an album. Scan the QR code showing on the host’s screen right now."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este enlace no incluye ningún evento. Escanea el QR que se muestra ahora en la pantalla de quien recoge las fotos."
+            "value" : "Este enlace no incluye ningún evento. Escanea el QR que se muestra ahora en la pantalla de quien recibe las fotos."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämä linkki ei sisällä tapahtumaa. Skannaa QR-koodi, joka on juuri nyt vastaanottajan näytöllä."
+            "value" : "Tässä linkissä ei ole tapahtuman tietoja. Skannaa QR-koodi, joka näkyy nyt vastaanottajan näytöllä."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ce lien ne contient aucun événement. Scannez le QR code affiché en ce moment sur l’écran de la personne qui collecte."
+            "value" : "Ce lien ne contient aucun événement. Scannez le QR code affiché en ce moment sur l’écran de la personne qui reçoit les photos."
           }
         },
         "id" : {
@@ -4075,19 +4075,19 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이 링크에는 이벤트 정보가 없어요. 받는 사람 화면에 지금 떠 있는 QR을 찍어 주세요."
+            "value" : "이 링크에는 앨범 정보가 없어요. 받는 사람 화면에 지금 떠 있는 QR을 찍어 주세요."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Denne lenken inneholder ikke noe arrangement. Skann QR-koden som vises på mottakerens skjerm akkurat nå."
+            "value" : "Denne lenken mangler informasjon om arrangementet. Skann QR-koden som vises på mottakerens skjerm nå."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deze link bevat geen evenement. Scan de QR-code die nu op het scherm van de ontvanger staat."
+            "value" : "Deze link bevat geen evenementgegevens. Scan de QR-code die nu op het scherm van de ontvanger staat."
           }
         },
         "pl" : {
@@ -4099,7 +4099,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Este link não contém um evento. Escaneie o QR que está na tela de quem está reunindo as fotos agora."
+            "value" : "Este link não contém um evento. Escaneie o QR code que está agora na tela de quem está reunindo as fotos."
           }
         },
         "ru" : {
@@ -4117,13 +4117,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ลิงก์นี้ไม่มีข้อมูลอีเวนต์ กรุณาสแกน QR ที่แสดงอยู่บนหน้าจอของผู้รวบรวมรูปตอนนี้"
+            "value" : "ลิงก์นี้ไม่มีข้อมูลอีเวนต์ กรุณาสแกน QR ที่แสดงอยู่บนหน้าจอของผู้รับตอนนี้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu bağlantıda etkinlik bilgisi yok. Alıcının ekranında şu an görünen QR kodu okutun."
+            "value" : "Bu bağlantıda etkinlik bilgisi yok. Alıcının ekranında şu an görünen QR kodunu okutun."
           }
         },
         "vi" : {
@@ -4141,7 +4141,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "此連結不包含活動資訊。請掃描接收方螢幕上目前顯示的 QR Code。"
+            "value" : "此連結不包含活動資訊。請掃描接收方螢幕上目前顯示的 QR 碼。"
           }
         }
       }
@@ -4329,7 +4329,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This request isn't valid."
+            "value" : "That request isn't valid."
           }
         },
         "es" : {
@@ -4477,7 +4477,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This file format isn't supported."
+            "value" : "This format isn't supported."
           }
         },
         "es" : {
@@ -4625,7 +4625,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The file couldn't be loaded."
+            "value" : "Couldn't load the file."
           }
         },
         "es" : {
@@ -4773,7 +4773,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Couldn't connect to the host's iPhone. Check that you're on the same Wi-Fi and that Local Network access is switched on.%@"
+            "value" : "Couldn't reach the host's iPhone. Check that you're on the same Wi-Fi and that Local Network access is allowed.%@"
           }
         },
         "es" : {
@@ -4785,7 +4785,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yhteyttä isännän iPhoneen ei saatu. Tarkista, että olet samassa Wi-Fi-verkossa ja että paikallisen verkon käyttö on sallittu.%@"
+            "value" : "Yhteyttä isännän iPhoneen ei saatu. Tarkista, että olet samassa Wi-Fi-verkossa ja että lähiverkon käyttö on sallittu.%@"
           }
         },
         "fr" : {
@@ -4857,7 +4857,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เชื่อมต่อกับ iPhone ของเจ้าของอีเวนต์ไม่ได้ ตรวจสอบว่าใช้ Wi-Fi เดียวกัน และอนุญาตการเข้าถึงเครือข่ายภายในแล้ว%@"
+            "value" : "เชื่อมต่อกับ iPhone ของเจ้าของอีเวนต์ไม่ได้ ตรวจสอบว่าใช้ Wi-Fi เดียวกัน และอนุญาตการเข้าถึงเครือข่ายในพื้นที่แล้ว%@"
           }
         },
         "tr" : {
@@ -4881,7 +4881,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "無法連線到接收方的 iPhone。請確認已連接同一個 Wi-Fi，並已允許存取區域網路。%@"
+            "value" : "無法連線到接收方的 iPhone。請確認已連接同一個 Wi-Fi，並已允許取用區域網路。%@"
           }
         }
       }
@@ -4921,7 +4921,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The host's iPhone wasn't able to save the photo."
+            "value" : "The host's iPhone couldn't save the photo."
           }
         },
         "es" : {
@@ -5029,7 +5029,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收方的 iPhone 未能儲存照片。"
+            "value" : "接收方的 iPhone 無法儲存照片。"
           }
         }
       }
@@ -5039,7 +5039,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hostitel ji nepřijal. Naskenujte QR kód znovu."
+            "value" : "Hostitel fotku nepřijal. Naskenujte QR kód znovu."
           }
         },
         "da" : {
@@ -5069,7 +5069,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The host didn't accept it. Please scan the QR code again."
+            "value" : "The host didn't accept it. Scan the QR code again."
           }
         },
         "es" : {
@@ -5081,7 +5081,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Isäntä ei ottanut sitä vastaan. Skannaa QR-koodi uudelleen."
+            "value" : "Isäntä ei ottanut lähetystä vastaan. Skannaa QR-koodi uudelleen."
           }
         },
         "fr" : {
@@ -5135,7 +5135,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O anfitrião não recebeu. Escaneie o QR de novo."
+            "value" : "O iPhone do anfitrião não aceitou o envio. Escaneie o QR code de novo."
           }
         },
         "ru" : {
@@ -5153,13 +5153,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เจ้าของอีเวนต์ไม่ได้รับรูป กรุณาสแกน QR อีกครั้ง"
+            "value" : "เจ้าของอีเวนต์ไม่ได้ตอบรับ กรุณาสแกน QR อีกครั้ง"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Alıcı kabul etmedi. QR kodu yeniden okutun."
+            "value" : "Alıcı kabul etmedi. QR kodunu yeniden okutun."
           }
         },
         "vi" : {
@@ -5177,7 +5177,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "接收方沒有接受。請重新掃描 QR Code。"
+            "value" : "接收方沒有接受。請重新掃描 QR 碼。"
           }
         }
       }
@@ -5211,7 +5211,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Send to the host"
+            "value" : "Send straight to the host"
           }
         },
         "en-GB" : {
@@ -5431,7 +5431,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escaneie o QR do anfitrião"
+            "value" : "Escaneie o QR code do anfitrião"
           }
         },
         "ru" : {
@@ -5473,7 +5473,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "請掃描接收方的 QR Code"
+            "value" : "請掃描接收方的 QR 碼"
           }
         }
       }

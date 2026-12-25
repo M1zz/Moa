@@ -48,7 +48,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR d’invitation"
+            "value" : "QR code d’invitation"
           }
         },
         "es" : {
@@ -66,7 +66,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR de convite"
+            "value" : "QR code de convite"
           }
         },
         "ru" : {
@@ -84,13 +84,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR mời"
+            "value" : "Mã QR mời"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR pozvánka"
+            "value" : "QR kód s pozvánkou"
           }
         },
         "da" : {
@@ -132,7 +132,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR zaproszenia"
+            "value" : "Kod QR zaproszenia"
           }
         },
         "sv" : {
@@ -144,7 +144,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Davet QR’ı"
+            "value" : "Davet QR kodu"
           }
         }
       }
@@ -154,31 +154,31 @@
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "지금 모으는 앨범의 QR을 홈 화면에 띄워 옆 사람이 바로 찍게 해요."
+            "value" : "지금 사진을 모으는 앨범의 QR을 홈 화면에 띄워 옆 사람이 바로 찍게 해요."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep your current album’s QR on the Home Screen so people next to you can scan it."
+            "value" : "Keep your current album’s QR code on the Home Screen so people next to you can scan it."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Keep your current album’s QR on the Home Screen so people next to you can scan it."
+            "value" : "Keep your current album’s QR code on the Home Screen so people next to you can scan it."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "集めているアルバムのQRをホーム画面に出し、隣の人がすぐ読み取れます。"
+            "value" : "写真を集めているアルバムのQRをホーム画面に表示して、隣の人にすぐ読み取ってもらえます。"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "把当前相册的二维码放在主屏幕上，身边的人一扫就能传照片。"
+            "value" : "把当前相簿的二维码放在主屏幕上，身边的人一扫就能传照片。"
           }
         },
         "zh-Hant" : {
@@ -190,37 +190,37 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der QR-Code deines aktuellen Albums auf dem Home-Bildschirm, zum direkten Scannen."
+            "value" : "Zeigt den QR-Code deines aktuellen Albums auf dem Home-Bildschirm, damit Leute neben dir ihn direkt scannen können."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Le QR de votre album en cours sur l’écran d’accueil, prêt à être scanné."
+            "value" : "Affiche le QR code de votre album en cours sur l’écran d’accueil pour que les personnes à côté de vous puissent le scanner aussitôt."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El QR de tu álbum actual en la pantalla de inicio, listo para escanear."
+            "value" : "El QR de tu álbum actual en la pantalla de inicio, para que quien esté a tu lado lo escanee al momento."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il QR dell’album in corso sulla schermata Home, pronto da inquadrare."
+            "value" : "Tieni il QR dell’album attuale sulla schermata Home, così chi ti è accanto può inquadrarlo subito."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O QR do álbum atual na Tela de Início, pronto para escanear."
+            "value" : "Mostra o QR code do álbum atual na Tela de Início para quem está ao seu lado escanear na hora."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR текущего альбома на экране «Домой», чтобы его сразу отсканировали."
+            "value" : "QR-код текущего альбома на экране «Домой», чтобы люди рядом сразу могли его отсканировать."
           }
         },
         "th" : {
@@ -238,25 +238,25 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR aktuálního alba na ploše, aby ho lidé vedle vás mohli hned naskenovat."
+            "value" : "Zobrazí na ploše QR kód aktuálního alba, aby ho lidé vedle vás mohli hned naskenovat."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR-koden til dit aktuelle album på hjemmeskærmen, klar til at scanne."
+            "value" : "Viser QR-koden til dit aktuelle album på hjemmeskærmen, så folk omkring dig kan scanne den med det samme."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το QR του τρέχοντος άλμπουμ στην οθόνη αφετηρίας, έτοιμο για σάρωση."
+            "value" : "Το QR του τρέχοντος άλμπουμ στην Οθόνη Αφετηρίας, για να το σαρώνουν αμέσως όσοι είναι δίπλα σας."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nykyisen albumin QR Koti-valikossa, valmiina skannattavaksi."
+            "value" : "Pidä nykyisen albumin QR-koodi Koti-valikossa, niin vieressäsi olevat voivat skannata sen heti."
           }
         },
         "id" : {
@@ -268,31 +268,31 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR-koden til det aktuelle albumet på Hjem-skjermen, klar til å skannes."
+            "value" : "Viser QR-koden til det aktuelle albumet på Hjem-skjermen, så folk rundt deg kan skanne den med én gang."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De QR van je huidige album op je beginscherm, klaar om te scannen."
+            "value" : "De QR van je huidige album op je beginscherm, zodat mensen naast je die meteen kunnen scannen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kod QR bieżącego albumu na ekranie początkowym, gotowy do zeskanowania."
+            "value" : "Pokazuje kod QR bieżącego albumu na ekranie głównym, aby osoby obok mogły go od razu zeskanować."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR-koden för ditt aktuella album på hemskärmen, redo att skannas."
+            "value" : "QR-koden för ditt aktuella album på hemskärmen, så att folk bredvid dig kan skanna den direkt."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şu anki albümünün QR’ı Ana Ekran’da, yanındakiler hemen okutsun."
+            "value" : "Şu anki albümünüzün QR kodunu Ana Ekran’da gösterir; yanınızdakiler hemen okutabilir."
           }
         }
       }
@@ -308,25 +308,25 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Make an album and its QR shows here"
+            "value" : "Create an album and its QR code appears here"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Make an album and its QR shows here"
+            "value" : "Create an album and its QR code appears here"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "アルバムを作るとQRがここに出ます"
+            "value" : "新しいアルバムを作ると、ここにQRが表示されます"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "新建相册后，二维码会显示在这里"
+            "value" : "新建相簿后，二维码会显示在这里"
           }
         },
         "zh-Hant" : {
@@ -338,13 +338,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erstelle ein Album, dann steht hier der QR"
+            "value" : "Erstelle ein Album, dann erscheint hier der QR-Code"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Créez un album, son QR s’affiche ici"
+            "value" : "Créez un album : son QR code s’affichera ici"
           }
         },
         "es" : {
@@ -362,13 +362,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crie um álbum e o QR aparece aqui"
+            "value" : "Crie um álbum e o QR code aparece aqui"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Создайте альбом, и здесь появится QR"
+            "value" : "Создайте альбом, и здесь появится QR-код"
           }
         },
         "th" : {
@@ -386,7 +386,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vytvořte album a QR se ukáže tady"
+            "value" : "Vytvořte album a jeho QR kód se zobrazí tady"
           }
         },
         "da" : {
@@ -398,13 +398,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Φτιάξε άλμπουμ και το QR θα φανεί εδώ"
+            "value" : "Φτιάξτε άλμπουμ και το QR θα φανεί εδώ"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luo albumi, niin QR näkyy tässä"
+            "value" : "Luo albumi, niin QR-koodi näkyy tässä"
           }
         },
         "id" : {
@@ -422,13 +422,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maak een album en de QR staat hier"
+            "value" : "Maak een album, dan verschijnt de QR hier"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Utwórz album, a QR pojawi się tutaj"
+            "value" : "Utwórz album, a jego kod QR pojawi się tutaj"
           }
         },
         "sv" : {
@@ -440,7 +440,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Albüm oluştur, QR’ı burada görünsün"
+            "value" : "Albüm oluşturun, QR kodu burada görünsün"
           }
         }
       }
@@ -546,7 +546,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σάρωσε με την κάμερα για να στείλεις φωτογραφίες"
+            "value" : "Σαρώστε με την κάμερα για να στείλετε φωτογραφίες"
           }
         },
         "fi" : {
@@ -588,7 +588,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğraf göndermek için kamerayla okut"
+            "value" : "Fotoğraf göndermek için kamerayla okutun"
           }
         }
       }
@@ -712,13 +712,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "QR code สำหรับส่งรูป"
+            "value" : "QR สำหรับส่งรูป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğraf göndermek için QR kod"
+            "value" : "Fotoğraf göndermek için QR kodu"
           }
         },
         "vi" : {
@@ -736,7 +736,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "傳送照片的 QR Code"
+            "value" : "傳送照片的 QR 碼"
           }
         }
       }

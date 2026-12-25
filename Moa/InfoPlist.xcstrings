@@ -305,19 +305,19 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Used to scan someone’s event QR code so you can send them photos."
+            "value" : "SendMe uses the camera to scan someone’s album QR code so you can send them photos."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "다른 사람의 이벤트 QR을 찍어 사진을 보내기 위해 필요해요."
+            "value" : "다른 사람의 앨범 QR을 찍어 사진을 보내기 위해 필요해요."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Used to scan someone’s event QR code so you can send them photos."
+            "value" : "SendMe uses the camera to scan someone’s album QR code so you can send them photos."
           }
         },
         "zh-Hans" : {
@@ -341,7 +341,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы сканировать QR-код мероприятия другого человека и отправлять ему фото."
+            "value" : "Камера нужна, чтобы сканировать QR-код чужого события и отправлять туда фото."
           }
         },
         "es" : {
@@ -359,7 +359,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sert à scanner le QR code d’événement de quelqu’un pour lui envoyer des photos."
+            "value" : "L’appareil photo sert à scanner le QR code de l’événement d’une autre personne pour lui envoyer des photos."
           }
         },
         "it" : {
@@ -371,73 +371,73 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usada para escanear o QR code do evento de outra pessoa e enviar fotos para ela."
+            "value" : "O SendMe usa a câmera para escanear o QR code do evento de outra pessoa e enviar fotos para ela."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ใช้สแกนคิวอาร์โค้ดงานของผู้อื่นเพื่อส่งรูปให้"
+            "value" : "ใช้เพื่อสแกน QR ของอีเวนต์ที่ผู้อื่นสร้าง แล้วส่งรูปให้"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dùng để quét mã QR sự kiện của người khác và gửi ảnh cho họ."
+            "value" : "SendMe cần camera để quét mã QR sự kiện của người khác và gửi ảnh cho họ."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Slouží ke skenování QR kódu akce jiné osoby, abyste jí mohli poslat fotky."
+            "value" : "Slouží ke skenování QR kódu události jiné osoby, abyste jí mohli poslat fotky."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bruges til at scanne en andens begivenheds-QR-kode, så du kan sende billeder."
+            "value" : "SendMe bruger kameraet til at scanne QR-koden til en andens begivenhed, så du kan sende billeder."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείται για τη σάρωση του κωδικού QR εκδήλωσης κάποιου, ώστε να του στείλετε φωτογραφίες."
+            "value" : "Η κάμερα χρησιμοποιείται για να σαρώνετε τον κωδικό QR μιας εκδήλωσης και να στέλνετε φωτογραφίες."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Käytetään toisen tapahtuman QR-koodin skannaamiseen kuvien lähettämistä varten."
+            "value" : "SendMe tarvitsee kameraa, jotta voit skannata toisen henkilön tapahtuman QR-koodin ja lähettää kuvia."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dipakai untuk memindai kode QR acara orang lain agar bisa mengirim foto."
+            "value" : "Akses ini diperlukan untuk memindai kode QR acara orang lain agar kamu bisa mengirim foto."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brukes til å skanne noens arrangements-QR-kode så du kan sende bilder."
+            "value" : "SendMe bruker kameraet til å skanne QR-koden til andres arrangementer, så du kan sende dem bilder."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wordt gebruikt om iemands evenement-QR-code te scannen en diegene foto’s te sturen."
+            "value" : "Wordt gebruikt om de QR-code van iemands evenement te scannen en diegene foto’s te sturen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Służy do skanowania kodu QR wydarzenia innej osoby, aby wysłać jej zdjęcia."
+            "value" : "Dostęp do aparatu jest potrzebny, aby zeskanować kod QR wydarzenia innej osoby i wysłać jej zdjęcia."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Används för att skanna någons event-QR-kod så att du kan skicka bilder."
+            "value" : "Används för att skanna QR-koden till någon annans event så att du kan skicka bilder."
           }
         },
         "tr" : {
@@ -454,7 +454,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Used to send and receive photos directly with people nearby."
+            "value" : "SendMe uses your local network to send and receive photos directly with people nearby."
           }
         },
         "ko" : {
@@ -466,7 +466,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Used to send and receive photos directly with people nearby."
+            "value" : "SendMe uses your local network to send and receive photos directly with people nearby."
           }
         },
         "zh-Hans" : {
@@ -490,7 +490,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы напрямую обмениваться фото с людьми рядом."
+            "value" : "Доступ к локальной сети нужен, чтобы напрямую обмениваться фото с людьми рядом."
           }
         },
         "es" : {
@@ -508,7 +508,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sert à échanger des photos directement avec les personnes à proximité."
+            "value" : "L’accès au réseau local sert à échanger des photos directement avec les personnes à proximité."
           }
         },
         "it" : {
@@ -520,7 +520,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usada para enviar e receber fotos diretamente com pessoas por perto."
+            "value" : "O SendMe usa a rede local para enviar e receber fotos diretamente com pessoas por perto."
           }
         },
         "th" : {
@@ -532,7 +532,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dùng để gửi và nhận ảnh trực tiếp với người ở gần."
+            "value" : "SendMe cần quyền này để gửi và nhận ảnh trực tiếp với người ở gần."
           }
         },
         "cs" : {
@@ -544,31 +544,31 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bruges til at sende og modtage billeder direkte med folk i nærheden."
+            "value" : "SendMe bruger det lokale netværk til at udveksle billeder direkte med folk i nærheden."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Χρησιμοποιείται για απευθείας αποστολή και λήψη φωτογραφιών με άτομα κοντά σας."
+            "value" : "Το τοπικό δίκτυο χρησιμοποιείται για την απευθείας αποστολή και λήψη φωτογραφιών με άτομα κοντά σας."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Käytetään kuvien lähettämiseen ja vastaanottamiseen suoraan lähellä olevien kanssa."
+            "value" : "SendMe tarvitsee lähiverkkoa, jotta voit lähettää kuvia suoraan lähellä oleville ja vastaanottaa kuvia heiltä."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dipakai untuk mengirim dan menerima foto langsung dengan orang di dekat Anda."
+            "value" : "Akses ini diperlukan untuk mengirim dan menerima foto langsung dengan orang di sekitarmu."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Brukes til å sende og motta bilder direkte med folk i nærheten."
+            "value" : "SendMe bruker lokalnettverket til å utveksle bilder direkte med folk i nærheten."
           }
         },
         "nl" : {
@@ -580,7 +580,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Służy do wysyłania i odbierania zdjęć bezpośrednio z osobami w pobliżu."
+            "value" : "Dostęp do sieci lokalnej jest potrzebny, aby bezpośrednio wymieniać się zdjęciami z osobami w pobliżu."
           }
         },
         "sv" : {
@@ -603,7 +603,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adds the photos guests send to your Photos app."
+            "value" : "SendMe adds the photos your guests send to your Photos app."
           }
         },
         "ko" : {
@@ -615,7 +615,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adds photos sent by guests to your Photos app."
+            "value" : "SendMe adds the photos your guests send to your Photos app."
           }
         },
         "zh-Hans" : {
@@ -639,13 +639,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы добавлять в «Фото» снимки, которые отправляют гости."
+            "value" : "Доступ к «Фото» нужен, чтобы добавлять туда снимки, которые отправляют гости."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Añade a la app Fotos las fotos que envían los invitados."
+            "value" : "Se usa para añadir a la app Fotos las fotos que envían los invitados."
           }
         },
         "de" : {
@@ -657,7 +657,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ajoute à l’app Photos les photos envoyées par les invités."
+            "value" : "Cet accès sert à ajouter à l’app Photos les photos envoyées par les invités."
           }
         },
         "it" : {
@@ -669,7 +669,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Necessário para adicionar ao app Fotos as fotos enviadas pelos convidados."
+            "value" : "O SendMe precisa desse acesso para adicionar ao app Fotos as fotos enviadas pelos convidados."
           }
         },
         "th" : {
@@ -681,67 +681,67 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần để thêm ảnh khách gửi đến vào ứng dụng Ảnh."
+            "value" : "SendMe cần quyền này để thêm ảnh khách gửi đến vào ứng dụng Ảnh."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidá fotky, které hosté pošlou, do aplikace Fotky."
+            "value" : "Slouží k ukládání fotek od hostů do aplikace Fotky."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tilføjer de billeder, gæsterne sender, til din Fotos-app."
+            "value" : "SendMe føjer de billeder, gæsterne sender, til din Fotos-app."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Προσθέτει στις Φωτογραφίες τις φωτογραφίες που στέλνουν οι καλεσμένοι."
+            "value" : "Το SendMe προσθέτει στην εφαρμογή Φωτογραφίες τις φωτογραφίες που στέλνουν οι καλεσμένοι."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lisää vieraiden lähettämät kuvat Kuvat-appiin."
+            "value" : "SendMe tarvitsee käyttöoikeuden, jotta se voi lisätä vieraiden lähettämät kuvat Kuvat-appiin."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk memasukkan foto kiriman tamu ke app Foto."
+            "value" : "Akses ini diperlukan untuk memasukkan foto kiriman tamu ke app Foto."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Legger bildene gjestene sender inn i Bilder-appen din."
+            "value" : "SendMe legger bildene gjestene sender, inn i Bilder-appen din."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voegt de foto's die gasten sturen toe aan je Foto's-app."
+            "value" : "Wordt gebruikt om de foto’s die gasten sturen in je Foto’s-app te zetten."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dodaje zdjęcia wysłane przez gości do aplikacji Zdjęcia."
+            "value" : "Dostęp do zdjęć jest potrzebny, aby dodawać zdjęcia od gości do aplikacji Zdjęcia."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lägger till bilderna som gäster skickar i Bilder."
+            "value" : "Används för att lägga in gästernas bilder i appen Bilder."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Misafirlerin gönderdiği fotoğrafları Fotoğraflar uygulamanıza eklemek için gerekli."
+            "value" : "Misafirlerin gönderdiği fotoğrafları Fotoğraflar uygulamanıza eklemek için gereklidir."
           }
         }
       }
@@ -752,25 +752,25 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creates an album for each event and places the photos guests send at the time they were taken."
+            "value" : "SendMe creates an album for each event and adds the photos your guests send to your Photos app, keeping the time they were taken."
           }
         },
         "ko" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "이벤트 앨범을 만들고, 게스트가 보낸 사진을 촬영 시각 그대로 사진 앱에 정리하기 위해 필요해요."
+            "value" : "앨범을 만들고, 게스트가 보낸 사진을 촬영 시각 그대로 사진 앱에 정리하기 위해 필요해요."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Creates an album for each event and files photos sent by guests at the time they were taken."
+            "value" : "SendMe creates an album for each event and adds the photos your guests send to your Photos app, keeping the time they were taken."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "用于创建活动相册，并将参与者发送的照片按拍摄时间整理到“照片”App。"
+            "value" : "用于创建活动相簿，并将参与者发送的照片按拍摄时间整理到“照片”App。"
           }
         },
         "zh-Hant" : {
@@ -788,13 +788,13 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы создавать альбом для каждого события и раскладывать снимки гостей в «Фото» по времени съёмки."
+            "value" : "Доступ к «Фото» нужен, чтобы создавать альбом для каждого события и раскладывать в нём снимки гостей по времени съёмки."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crea un álbum para cada evento y coloca en Fotos las fotos de los invitados con la hora a la que se hicieron."
+            "value" : "Se usa para crear un álbum para cada evento y colocar en la app Fotos las fotos de los invitados con la hora a la que se hicieron."
           }
         },
         "de" : {
@@ -806,7 +806,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Crée un album pour chaque événement et place dans Photos les photos des invités à leur heure de prise de vue."
+            "value" : "Cet accès sert à créer un album pour chaque événement et à y classer, dans l’app Photos, les photos envoyées par les invités à leur heure de prise de vue."
           }
         },
         "it" : {
@@ -818,7 +818,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Necessário para criar um álbum para cada evento e organizar no app Fotos as fotos enviadas pelos convidados na data em que foram feitas."
+            "value" : "O SendMe precisa desse acesso para criar um álbum para cada evento e organizar no app Fotos as fotos enviadas pelos convidados, mantendo a data e a hora em que foram tiradas."
           }
         },
         "th" : {
@@ -830,67 +830,67 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần để tạo album cho từng sự kiện và sắp xếp ảnh khách gửi đến trong ứng dụng Ảnh đúng thời điểm chụp."
+            "value" : "SendMe cần quyền này để tạo album cho từng sự kiện và sắp xếp ảnh khách gửi đến trong ứng dụng Ảnh đúng thời điểm chụp."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vytvoří album pro každou událost a zařadí fotky od hostů podle času pořízení."
+            "value" : "Slouží k vytvoření alba pro každou událost a k zařazení fotek od hostů do aplikace Fotky podle času pořízení."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opretter et album til hver begivenhed og placerer de billeder, gæsterne sender, på det tidspunkt, de blev taget."
+            "value" : "SendMe opretter et album til hver begivenhed og lægger gæsternes billeder ind i Fotos på det tidspunkt, de blev taget."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δημιουργεί ένα άλμπουμ για κάθε εκδήλωση και βάζει τις φωτογραφίες των καλεσμένων στη στιγμή που τραβήχτηκαν."
+            "value" : "Το SendMe δημιουργεί ένα άλμπουμ για κάθε εκδήλωση και τοποθετεί τις φωτογραφίες των καλεσμένων στην εφαρμογή Φωτογραφίες με την ώρα λήψης τους."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Luo albumin jokaiselle tapahtumalle ja sijoittaa vieraiden lähettämät kuvat ottohetkensä kohdalle."
+            "value" : "SendMe tarvitsee käyttöoikeuden, jotta se voi luoda tapahtumalle albumin ja järjestää vieraiden lähettämät kuvat Kuvat-appiin ottoajan mukaan."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk membuat album acara dan menata foto kiriman tamu di app Foto sesuai waktu pengambilannya."
+            "value" : "Akses ini diperlukan untuk membuat album acara dan menata foto kiriman tamu di app Foto sesuai waktu pengambilannya."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oppretter et album for hvert arrangement og legger bildene gjestene sender på tidspunktet de ble tatt."
+            "value" : "SendMe oppretter et album for hvert arrangement og legger bildene fra gjestene inn i Bilder-appen på tidspunktet de ble tatt."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maakt een album per evenement en zet de foto's die gasten sturen op het moment waarop ze zijn gemaakt."
+            "value" : "Wordt gebruikt om per evenement een album te maken en de foto’s van gasten in je Foto’s-app te ordenen op het moment waarop ze zijn gemaakt."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tworzy album dla każdego wydarzenia i układa zdjęcia od gości według godziny ich wykonania."
+            "value" : "Dostęp do zdjęć jest potrzebny, aby tworzyć albumy wydarzeń i układać zdjęcia od gości w aplikacji Zdjęcia według czasu ich wykonania."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skapar ett album för varje event och placerar bilderna som gäster skickar på den tid de togs."
+            "value" : "Används för att skapa ett album för varje event och lägga in gästernas bilder i appen Bilder vid tidpunkten då de togs."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her etkinlik için bir albüm oluşturmak ve misafirlerin gönderdiği fotoğrafları çekildikleri saate göre yerleştirmek için gerekli."
+            "value" : "Her etkinlik için bir albüm oluşturmak ve misafirlerin gönderdiği fotoğrafları çekildikleri tarih ve saatle Fotoğraflar uygulamasına yerleştirmek için gereklidir."
           }
         }
       }

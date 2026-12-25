@@ -305,7 +305,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends your photos straight to the host's iPhone on the same Wi-Fi."
+            "value" : "SendMe sends your photos straight to the host’s iPhone on the same Wi-Fi."
           }
         },
         "ko" : {
@@ -317,7 +317,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sends your photos directly to the host's iPhone on the same Wi-Fi."
+            "value" : "SendMe sends your photos straight to the host’s iPhone on the same Wi-Fi."
           }
         },
         "zh-Hans" : {
@@ -335,19 +335,19 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "同じWi-FiにいるホストのiPhoneに写真を直接送るために必要です。"
+            "value" : "同じWi-Fiに接続しているホストのiPhoneに写真を直接送るために必要です。"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Нужно, чтобы отправлять фото напрямую на iPhone организатора в той же сети Wi-Fi."
+            "value" : "Доступ к локальной сети нужен, чтобы отправлять фото напрямую на iPhone организатора в той же сети Wi-Fi."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envía tus fotos directamente al iPhone del anfitrión en la misma red Wi-Fi."
+            "value" : "Se usa para enviar tus fotos directamente al iPhone del anfitrión cuando está en la misma red Wi-Fi."
           }
         },
         "de" : {
@@ -359,7 +359,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Envoie vos photos directement à l’iPhone de l’hôte sur le même Wi-Fi."
+            "value" : "L’accès au réseau local sert à envoyer vos photos directement à l’iPhone de l’hôte sur le même Wi-Fi."
           }
         },
         "it" : {
@@ -371,7 +371,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Necessário para enviar as fotos direto ao iPhone do anfitrião no mesmo Wi-Fi."
+            "value" : "O SendMe usa a rede local para enviar as fotos direto ao iPhone do anfitrião no mesmo Wi-Fi."
           }
         },
         "th" : {
@@ -383,67 +383,67 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cần để gửi ảnh thẳng đến iPhone của chủ sự kiện dùng chung Wi-Fi."
+            "value" : "SendMe cần quyền này để gửi ảnh thẳng đến iPhone của chủ sự kiện dùng chung Wi-Fi."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pošle vaše fotky přímo na iPhone hostitele ve stejné Wi-Fi."
+            "value" : "Slouží k odesílání vašich fotek přímo na iPhone hostitele ve stejné Wi-Fi."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sender dine billeder direkte til værtens iPhone på samme Wi-Fi."
+            "value" : "SendMe sender dine billeder direkte til værtens iPhone på samme Wi-Fi."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Στέλνει τις φωτογραφίες σας απευθείας στο iPhone του διοργανωτή στο ίδιο Wi-Fi."
+            "value" : "Το SendMe στέλνει τις φωτογραφίες σας απευθείας στο iPhone του διοργανωτή στο ίδιο Wi-Fi."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lähettää kuvasi suoraan isännän iPhoneen samassa Wi-Fi-verkossa."
+            "value" : "SendMe tarvitsee lähiverkkoa, jotta se voi lähettää kuvasi suoraan isännän iPhoneen samassa Wi-Fi-verkossa."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Untuk mengirim foto langsung ke iPhone host di Wi-Fi yang sama."
+            "value" : "Akses ini diperlukan untuk mengirim foto langsung ke iPhone host di Wi-Fi yang sama."
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sender bildene dine rett til vertens iPhone på samme Wi-Fi."
+            "value" : "SendMe sender bildene dine rett til vertens iPhone på samme Wi-Fi."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Stuurt je foto's rechtstreeks naar de iPhone van de host op hetzelfde wifi-netwerk."
+            "value" : "Wordt gebruikt om je foto’s rechtstreeks naar de iPhone van de host op hetzelfde wifi-netwerk te sturen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wysyła zdjęcia prosto na iPhone organizatora w tej samej sieci Wi-Fi."
+            "value" : "Dostęp do sieci lokalnej jest potrzebny, aby wysyłać zdjęcia prosto na iPhone organizatora w tej samej sieci Wi-Fi."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skickar dina bilder direkt till värdens iPhone på samma Wi-Fi."
+            "value" : "Används för att skicka dina bilder direkt till värdens iPhone på samma Wi-Fi."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fotoğraflarınızı aynı Wi-Fi ağındaki alıcının iPhone'una doğrudan göndermek için gerekli."
+            "value" : "Fotoğraflarınızı aynı Wi-Fi ağındaki alıcının iPhone'una doğrudan göndermek için gereklidir."
           }
         }
       }
