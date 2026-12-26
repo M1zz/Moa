@@ -321,8 +321,11 @@ struct EventDetailView: View {
                 if let result = try await store.pullRemote(eventID: event.id) {
                     if !result.imported.isEmpty {
                         let count = result.imported.count
-                        remoteMessage = result.lastUploader.map { String(localized: "\($0) 님 외 \(count)개 가져왔어요") }
-                            ?? String(localized: "\(count)개 가져왔어요")
+                        let received = String(localized: "\(count)개 가져왔어요")
+                        remoteMessage = result.lastUploader.map {
+                            result.isFromOnePerson ? "\($0) · \(received)"
+                                : String(localized: "\($0) 님 외 \(count)개 가져왔어요")
+                        } ?? received
                         gallery.reload()
                     } else if result.failed > 0 {
                         remoteMessage = String(localized: "\(result.failed)개 실패")

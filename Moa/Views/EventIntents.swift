@@ -239,13 +239,14 @@ struct MoaShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: NewEventIntent(),
-            phrases: ["Start collecting photos with \(.applicationName)", "New photo drop in \(.applicationName)"],
+            phrases: ["Collect photos from everyone with \(.applicationName)", "Start collecting photos with \(.applicationName)", "New photo drop in \(.applicationName)"],
             shortTitle: "Collect Photos",
             systemImageName: "photo.stack"
         )
         AppShortcut(
             intent: PhotoCountIntent(),
             phrases: [
+                "How many photos have come in on \(.applicationName)",
                 "How many photos came in to \(\.$event) in \(.applicationName)",
                 "How many photos in \(.applicationName)",
                 "Check new photos in \(.applicationName)"
@@ -256,6 +257,7 @@ struct MoaShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: OpenEventIntent(),
             phrases: [
+                "Open my QR code in \(.applicationName)",
                 "Show the \(\.$target) QR in \(.applicationName)",
                 "Show the QR code in \(.applicationName)"
             ],

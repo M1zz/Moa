@@ -20,6 +20,8 @@ enum RemoteInbox {
         var members: [String] = []
 
         var lastUploader: String? { imported.last?.uploader }
+        /// 이번에 온 사진이 모두 한 사람 것인가. 그러면 "외 · 등" 을 붙이지 않는다.
+        var isFromOnePerson: Bool { Set(imported.map(\.uploader)).count == 1 }
     }
 
     static func fetch(
