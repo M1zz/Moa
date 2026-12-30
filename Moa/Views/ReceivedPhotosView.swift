@@ -30,6 +30,7 @@ struct ReceivedPhotosView: View {
                     Text("받은 사진 \(assets.count)개")
                         .font(.headline)
                         .accessibilityAddTraits(.isHeader)
+                        .leeoRolling(assets.count)
                     Spacer()
                     // 모인 사진을 여울 타임라인의 한 순간으로. 사진은 이미 사진 앱에 있어서, 여울이 그날 사진을 찾아 보여 준다.
                     if busiestDay != nil {
@@ -218,7 +219,7 @@ struct AssetPagerView: View {
                     Button(role: .destructive) {
                         Task { await delete() }
                     } label: {
-                        Image(systemName: "trash")
+                        LeeoPhaseIcon(isDeleting ? .loading : .idle, idle: "trash")
                     }
                     .disabled(isDeleting)
                     .accessibilityLabel("사진 삭제")
@@ -260,11 +261,13 @@ struct AssetFullImage: View {
                     Image(uiImage: image)
                         .resizable()
                         .scaledToFit()
+                        .transition(.leeoBlur)
                 } else {
                     ProgressView()
                         .tint(.white)
                 }
             }
+            .animation(.easeOut(duration: 0.3), value: image != nil)
             .task(id: asset.localIdentifier) {
                 let scale = UIScreen.main.scale
                 image = await AssetImageLoader.image(

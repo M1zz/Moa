@@ -40,16 +40,21 @@ struct PendingPhotosView: View {
                 Button {
                     Task { await save() }
                 } label: {
-                    HStack(spacing: 8) {
-                        if isSaving { ProgressView() }
-                        Label(saveTitle, systemImage: keepCount == 0 ? "trash" : "square.and.arrow.down.on.square")
-                            .font(.headline)
+                    // 담는 동안 단추의 그림이 도는 표시로 바뀐다.
+                    Label {
+                        Text(saveTitle)
+                    } icon: {
+                        LeeoPhaseIcon(isSaving ? .loading : .idle,
+                                      idle: keepCount == 0 ? "trash" : "square.and.arrow.down.on.square")
                     }
+                    .font(.headline)
                     .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .controlSize(.large)
                 .disabled(isSaving)
+                // 담지 못했으면 단추를 살짝 흔들어 알린다.
+                .leeoShake(trigger: failure, when: failure != nil)
 
                 if let failure {
                     Text(failure)
@@ -292,11 +297,13 @@ private struct PendingFullView: View {
                 Image(uiImage: image)
                     .resizable()
                     .scaledToFit()
+                    .transition(.leeoBlur)
             } else {
                 ProgressView()
                     .tint(.white)
             }
         }
+        .animation(.easeOut(duration: 0.3), value: image != nil)
         .task(id: item.id) {
             if item.isVideo, let url = PendingFiles.url(item.video, of: item, eventID: eventID) {
                 player = AVPlayer(url: url)

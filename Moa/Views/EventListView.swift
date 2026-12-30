@@ -219,6 +219,7 @@ private struct EventRow: View {
             Text("멤버 \(event.memberCount)명 · 사진 \(event.receivedCount)개")
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
+                .leeoRolling([event.memberCount, event.receivedCount])
             WaitingCount(event: event)
         }
     }

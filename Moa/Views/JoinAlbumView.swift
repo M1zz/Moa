@@ -1,6 +1,7 @@
 import AVFoundation
 import SwiftUI
 import VisionKit
+import LeeoKit
 
 /// 다른 사람의 공유 앨범에 들어가는 곳. 그 사람 화면의 QR 을 찍거나 받은 링크를 붙여 넣으면 끝이다 —
 /// 애플 공유 앨범처럼 누가 나를 한 명씩 추가해 줄 필요가 없다. 링크를 가진 사람이 멤버다.
@@ -87,18 +88,21 @@ struct JoinAlbumView: View {
                 Button {
                     Task { await join(invitation) }
                 } label: {
-                    if isJoining {
-                        ProgressView().frame(maxWidth: .infinity)
-                    } else {
-                        Label("참여하기", systemImage: "person.badge.plus")
-                            .font(.headline)
-                            .frame(maxWidth: .infinity)
+                    // 참여하는 동안 단추의 그림이 도는 표시로 바뀐다.
+                    Label {
+                        Text("참여하기")
+                    } icon: {
+                        LeeoPhaseIcon(isJoining ? .loading : .idle, idle: "person.badge.plus")
                     }
+                    .font(.headline)
+                    .frame(maxWidth: .infinity)
                 }
                 .buttonStyle(.borderedProminent)
                 .foregroundStyle(Color("OnLagoon"))
                 .controlSize(.large)
                 .disabled(isJoining)
+                // 참여하지 못했으면 단추를 살짝 흔들어 알린다.
+                .leeoShake(trigger: errorMessage, when: errorMessage != nil)
                 .listRowInsets(EdgeInsets())
                 .listRowBackground(Color.clear)
             }
@@ -155,6 +159,7 @@ private struct ScanInvitationView: View {
                                : "멤버의 앨범 화면에 뜬 QR을 찍거나, 받은 링크를 붙여 넣으세요.")
                     .font(.headline)
                     .multilineTextAlignment(.center)
+                    .leeoShake(trigger: wrongCode, when: wrongCode)
             }
         }
         .padding()
