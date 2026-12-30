@@ -1,3 +1,4 @@
+import LeeoKit
 import SwiftUI
 import UIKit
 
@@ -469,6 +470,8 @@ struct InviteCardSheet: View {
                 .padding()
                 .frame(maxWidth: .infinity)
             }
+            // 피사계 심도: 공유 시트가 뜬 동안 카드 화면이 뒤로 물러난다.
+            .leeoDepth(sharing != nil)
             .scrollDismissesKeyboard(.interactively)
             .navigationTitle("초대 카드")
             .navigationBarTitleDisplayMode(.inline)

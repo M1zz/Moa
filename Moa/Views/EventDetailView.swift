@@ -141,6 +141,8 @@ struct EventDetailView: View {
             .padding()
             }
         }
+        // 피사계 심도: 사진 보내기 · 초대 카드 시트가 뜬 동안 앨범 화면이 뒤로 물러난다.
+        .leeoDepth(isAdding || isInviting)
         #if DEBUG
         // `-moa-scroll-to-photos`: shows the received grid, for the App Store screenshot.
         .onChange(of: gallery.assets.count) {
@@ -393,6 +395,8 @@ private struct AddPhotosSheet: View {
     var body: some View {
         NavigationStack {
             UploadView()
+                // 조명 변화: 고른 것을 모두 보냈으면 따뜻한 빛이 든다.
+                .leeoWarmth(!model.items.isEmpty && model.doneCount == model.items.count)
                 .environment(model)
                 .navigationTitle("사진 보내기")
                 .navigationBarTitleDisplayMode(.inline)
