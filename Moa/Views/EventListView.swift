@@ -76,6 +76,8 @@ struct EventListView: View {
                     }
                 }
             }
+            // 피사계 심도: 설정 · 앨범 만들기 · 참여 시트가 뜬 동안 목록이 뒤로 물러난다.
+            .leeoDepth(isShowingSettings || isCreating || isJoining || scanned != nil)
             .navigationTitle("")
             .navigationBarTitleDisplayMode(.inline)
             .navigationDestination(for: String.self) { id in
