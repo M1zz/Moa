@@ -90,6 +90,11 @@ struct EventDetailView: View {
         )
     }
 
+    private var isListening: Bool {
+        if case .listening = receiver.state { return true }
+        return false
+    }
+
     /// The album's link. On the iPhone that made it, the receiver's current address; until it
     /// is listening, one without a reachable address still works through the feed.
     private func invitation(for event: HostedEvent) -> DirectInvitation {
@@ -104,7 +109,9 @@ struct EventDetailView: View {
                 sign(for: event)
             } else {
             VStack(spacing: 24) {
-                invite(event: event)
+                // 받을 준비가 끝나면 QR 이 흐릿했다가 선명해진다.
+                Group { invite(event: event) }
+                    .animation(.easeOut(duration: 0.45), value: isListening)
 
                 Button {
                     isAdding = true
@@ -167,7 +174,8 @@ struct EventDetailView: View {
     /// 행사장 입구의 QR 안내판: QR 하나, 한 줄, 그리고 모인 것. 설명 글과 단추는 화면 안에 두지 않는다.
     private func sign(for event: HostedEvent) -> some View {
         VStack(spacing: 20) {
-            signCode(event: event)
+            Group { signCode(event: event) }
+                .animation(.easeOut(duration: 0.45), value: isListening)
 
             let names = members(of: event)
             if !names.isEmpty {
@@ -211,6 +219,7 @@ struct EventDetailView: View {
                 )
             case let .listening(invitation, _):
                 signCard(invitation)
+                    .transition(.leeoBlur)
             }
         }
     }
@@ -254,6 +263,7 @@ struct EventDetailView: View {
                 )
             case let .listening(invitation, interface):
                 qrCard(invitation)
+                    .transition(.leeoBlur)
                 if let interface {
                     Text(UIDevice.current.userInterfaceIdiom == .pad
                          ? "같은 \(interface)에서 QR을 찍으면 이 iPad로 바로 와요"
@@ -299,6 +309,7 @@ struct EventDetailView: View {
         VStack(alignment: .leading, spacing: 12) {
             if receiver.failedCount > 0 {
                 LabeledContent("이번에 실패", value: String(localized: "\(receiver.failedCount)개"))
+                    .leeoRolling(receiver.failedCount)
             }
             if let lastMessage = receiver.lastMessage {
                 Text(lastMessage)
@@ -353,6 +364,7 @@ private struct MembersView: View {
             VStack(alignment: .leading, spacing: 6) {
                 Label("멤버 \(names.count)명", systemImage: "person.2")
                     .font(.headline)
+                    .leeoRolling(names.count)
                 Text(names.joined(separator: ", "))
                     .foregroundStyle(.secondary)
             }
