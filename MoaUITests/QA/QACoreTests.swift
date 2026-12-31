@@ -165,10 +165,15 @@ final class QACoreTests: XCTestCase {
 
     /// 앨범 참여: QR 스캐너 화면이 뜨고 닫을 수 있다.
     func testJoinScreenOpensAndCloses() {
-        app.buttons["qrcode.viewfinder"].exists ? app.buttons["qrcode.viewfinder"].tap() : app.buttons["받은 앨범에 참여"].tap()
+        app.buttons["qrcode.viewfinder"].exists ? app.buttons["qrcode.viewfinder"].tap() : app.buttons["초대받은 앨범에 참여"].tap()
         QA.allowSystemAlerts(timeout: 3)
         XCTAssertTrue(app.navigationBars["앨범 참여"].waitForExistence(timeout: 5), "앨범 참여 화면이 뜨지 않는다")
+        // 시뮬레이터에는 카메라가 없어 스캐너 자리에 안내 글이 나온다 — 실물 스캔은 사람이 본다
+        #if targetEnvironment(simulator)
+        XCTAssertTrue(app.staticTexts["이 기기에서는 QR을 찍을 수 없어요"].exists || app.otherElements["QR 스캐너"].exists, "스캐너도 안내 글도 없다: \(QA.visibleTexts(app))")
+        #else
         XCTAssertTrue(app.otherElements["QR 스캐너"].exists, "QR 스캐너가 없다")
+        #endif
         XCTAssertTrue(app.buttons["붙여넣기"].exists, "링크 붙여넣기 버튼이 없다")
         app.navigationBars["앨범 참여"].buttons["닫기"].tap()
         XCTAssertFalse(app.navigationBars["앨범 참여"].waitForExistence(timeout: 2), "닫기를 눌러도 앨범 참여 화면이 남아 있다")

@@ -63,8 +63,9 @@ final class QAButtonsAndLocaleTests: XCTestCase {
         }
         scan("home")
         // 만들기 시트
+        // 빈 첫 화면에는 '앨범 만들기' 와 '초대받은 앨범에 참여' 가 나란히 있다 — 만들기를 이름으로 짚는다
         let plus = app.buttons["plus"]
-        if plus.exists { plus.tap() } else { app.buttons.element(boundBy: 2).tap() }
+        if plus.exists && plus.isHittable { plus.tap() } else { app.buttons.matching(NSPredicate(format: "label IN %@", ["앨범 만들기", "Create Album"])).firstMatch.tap() }
         sleep(1); scan("create")
         let f = app.textFields.element(boundBy: 0); f.tap(); f.typeText("QA\(lang)")
         let m = app.textFields.element(boundBy: 1); m.tap()
@@ -115,4 +116,51 @@ final class QAButtonsAndLocaleTests: XCTestCase {
 
     func testLocaleKorean() { checkLocale(lang: "ko", locale: "ko_KR", expectHangul: true) }
     func testLocaleEnglishUS() { checkLocale(lang: "en-US", locale: "en_US", expectHangul: false) }
+
+    /// 영어에서 사진 한 장은 1 photo 로 나온다(1 photos 가 아니라). 새로 깐 앱이면 사진 권한 창의 글도 남긴다.
+    func testEnglishSinglePhoto() {
+        continueAfterFailure = false
+        let app = QA.makeApp(lang: "en-US", locale: "en_US"); app.launch(); QA.passOnboarding(app)
+        let name = QA.uniqueName("QAone")
+        let plus = app.buttons["plus"]
+        if plus.exists && plus.isHittable { plus.tap() } else { app.buttons["Create Album"].firstMatch.tap() }
+        let field = app.textFields.element(boundBy: 0)
+        XCTAssertTrue(field.waitForExistence(timeout: 5)); field.tap(); field.typeText(name)
+        app.navigationBars.buttons["Create"].tap()
+        if QA.springboard.alerts.firstMatch.waitForExistence(timeout: 4) {
+            sleep(1) // 창이 다 뜬 뒤에 찍는다
+            QA.shot(self, app, "en-US-photo-permission"); QA.allowSystemAlerts(timeout: 3)
+        }
+        XCTAssertTrue(QA.albumRow(app, name).waitForExistence(timeout: 30))
+        QA.albumRow(app, name).tap(); QA.allowSystemAlerts(timeout: 3)
+        QA.shot(self, app, "en-US-album-empty")
+        app.buttons["Send Photos"].firstMatch.tap()
+        app.buttons["Choose Photos and Videos"].tap(); QA.allowSystemAlerts(timeout: 2)
+        let one = app.images.matching(NSPredicate(format: "identifier == 'PXGGridLayout-Info' AND label BEGINSWITH 'Photo'")).firstMatch
+        XCTAssertTrue(one.waitForExistence(timeout: 10)); sleep(1); one.tap()
+        app.buttons.matching(NSPredicate(format: "label IN %@", ["Done", "Add"])).firstMatch.tap()
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS '1/1'")).firstMatch.waitForExistence(timeout: 90), "사진 한 장을 다 보내지 못했다")
+        QA.shot(self, app, "en-US-sent")
+        app.navigationBars.buttons["Close"].tap(); sleep(2)
+        let album = QA.visibleTexts(app); print("=== ONE album \(album)"); QA.shot(self, app, "en-US-album-one")
+        app.navigationBars.buttons["Back"].tap(); sleep(1)
+        let row = QA.albumRow(app, name).label; print("=== ONE row \(row)"); QA.shot(self, app, "en-US-home-one")
+        XCTAssertTrue(row.range(of: #"\b1 photo\b"#, options: .regularExpression) != nil, "사진 한 장인데: \(row)")
+        XCTAssertFalse(album.contains { $0.range(of: #"\b1 photos\b"#, options: .regularExpression) != nil }, "앨범 화면에 1 photos: \(album)")
+    }
+
+    /// 사진 권한을 거부한 사람에게는 왜 앨범을 못 만드는지, 어디서 켜는지 알려 준다.
+    /// 돌리기 전에 `simctl privacy <기기> revoke photos com.leeo.moa`.
+    func testDeniedPhotosIsExplained() {
+        continueAfterFailure = false
+        let app = QA.makeApp(); app.launch(); QA.passOnboarding(app)
+        let plus = app.buttons["plus"]
+        if plus.exists && plus.isHittable { plus.tap() } else { app.buttons["앨범 만들기"].firstMatch.tap() }
+        let field = app.textFields.element(boundBy: 0)
+        XCTAssertTrue(field.waitForExistence(timeout: 5)); field.tap(); field.typeText("QA거부")
+        app.navigationBars.buttons["만들기"].tap()
+        XCTAssertTrue(app.staticTexts.matching(NSPredicate(format: "label CONTAINS '사진 접근 권한이 필요해요'")).firstMatch.waitForExistence(timeout: 8), "권한이 없는데 아무 안내가 없다")
+        app.navigationBars.buttons["취소"].tap()
+        XCTAssertTrue(app.buttons["설정"].waitForExistence(timeout: 5))
+    }
 }
