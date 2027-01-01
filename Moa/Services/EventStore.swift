@@ -2,9 +2,7 @@ import OSLog
 import Foundation
 import Observation
 import LeeoKit
-#if DEBUG
 import Photos
-#endif
 
 @MainActor
 @Observable
