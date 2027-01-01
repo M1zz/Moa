@@ -101,6 +101,22 @@ extension PhotoLibraryService {
         }
     }
 
+    /// Takes a photo out of the album and leaves it in the library. An event without a Photos
+    /// album has nothing to change here: it only forgets the photo.
+    static func removeFromAlbum(_ asset: PHAsset, albumIdentifier: String?) async -> Bool {
+        guard let albumIdentifier,
+              let album = PHAssetCollection.fetchAssetCollections(
+                withLocalIdentifiers: [albumIdentifier], options: nil).firstObject else { return true }
+        do {
+            try await PHPhotoLibrary.shared().performChanges {
+                PHAssetCollectionChangeRequest(for: album)?.removeAssets([asset] as NSArray)
+            }
+            return true
+        } catch {
+            return false
+        }
+    }
+
     /// Photos shows its own confirmation. Returns false when the user cancels it.
     static func delete(assets: [PHAsset]) async -> Bool {
         do {

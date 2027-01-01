@@ -111,6 +111,26 @@ final class EventStore {
         recordImport(eventID: eventID, assetID: assetIdentifier, uploader: MemberName.current)
     }
 
+    /// Takes a photo out of the album. A copy this app made is deleted from Photos; the user's
+    /// own original stays there. Returns false when the user cancels or Photos refuses.
+    func removePhoto(_ asset: PHAsset, eventID: String) async -> Bool {
+        guard let event = event(id: eventID) else { return false }
+        let id = asset.localIdentifier
+        let removed = if event.copiedAssetIDs?.contains(id) == true {
+            await PhotoLibraryService.delete(assets: [asset])
+        } else {
+            await PhotoLibraryService.removeFromAlbum(asset, albumIdentifier: event.albumIdentifier)
+        }
+        guard removed else { return false }
+        update(eventID) { event in
+            event.receivedCount = max(0, event.receivedCount - 1)
+            event.receivedAssetIDs?.removeAll { $0 == id }
+            event.copiedAssetIDs?.removeAll { $0 == id }
+            event.uploaders?[id] = nil
+        }
+        return true
+    }
+
     func markSynced(_ record: String, eventID: String) {
         update(eventID) { event in
             var synced = event.syncedRecords ?? []
@@ -260,6 +280,7 @@ final class EventStore {
                         albumIdentifier: event.albumIdentifier
                     )
                     recordImport(eventID: eventID, assetID: assetID, uploader: current.uploader)
+                    if let assetID { update(eventID) { $0.copiedAssetIDs = ($0.copiedAssetIDs ?? []) + [assetID] } }
                 } catch {
                     failed += 1
                     Log.photos.error("putting a waiting photo in Photos failed: \(String(describing: error), privacy: .public)")

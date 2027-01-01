@@ -11,6 +11,8 @@ struct ReceivedPhotosView: View {
     var albumName = ""
     /// Off while photos are still waiting to be looked at: the album isn't really empty then.
     var showsEmptyHint = true
+    /// Takes one photo out of the album. Returns false when it stayed.
+    let onRemove: (PHAsset) async -> Bool
 
     @State private var opened: OpenedAsset?
 
@@ -62,7 +64,7 @@ struct ReceivedPhotosView: View {
         }
         #endif
         .fullScreenCover(item: $opened) { opened in
-            AssetPagerView(assets: assets, uploaders: uploaders, startIndex: opened.index)
+            AssetPagerView(assets: assets, uploaders: uploaders, startIndex: opened.index, onRemove: onRemove)
                 .coverConfined()
         }
     }
@@ -173,15 +175,18 @@ struct AssetPagerView: View {
     let assets: [PHAsset]
     let uploaders: [String: String]
     let startIndex: Int
+    let onRemove: (PHAsset) async -> Bool
 
     @Environment(\.dismiss) private var dismiss
     @State private var index: Int
     @State private var isDeleting = false
 
-    init(assets: [PHAsset], uploaders: [String: String], startIndex: Int) {
+    init(assets: [PHAsset], uploaders: [String: String], startIndex: Int,
+         onRemove: @escaping (PHAsset) async -> Bool) {
         self.assets = assets
         self.uploaders = uploaders
         self.startIndex = startIndex
+        self.onRemove = onRemove
         _index = State(initialValue: startIndex)
     }
 
@@ -242,9 +247,8 @@ struct AssetPagerView: View {
         guard assets.indices.contains(index) else { return }
         isDeleting = true
         defer { isDeleting = false }
-        // Photos asks the user to confirm; the grid updates through the library observer.
-        let deleted = await PhotoLibraryService.delete(assets: [assets[index]])
-        if deleted { dismiss() }
+        // The grid updates through the library observer.
+        if await onRemove(assets[index]) { dismiss() }
     }
 }
 
