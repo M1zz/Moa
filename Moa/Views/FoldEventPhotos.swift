@@ -18,7 +18,10 @@ struct FoldEventPhotos: View {
                 VStack(spacing: 24) {
                     if let event { PendingPhotosView(event: event) }
                     ReceivedPhotosView(assets: gallery.assets, uploaders: event?.uploaders ?? [:], albumName: event?.name ?? "",
-                                       showsEmptyHint: (event?.pending ?? []).isEmpty)
+                                       showsEmptyHint: (event?.pending ?? []).isEmpty) { asset in
+                        guard let eventID else { return false }
+                        return await store.removePhoto(asset, eventID: eventID)
+                    }
                 }
                 .padding()
             }

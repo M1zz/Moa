@@ -134,7 +134,8 @@ struct EventDetailView: View {
                     PendingPhotosView(event: event)
 
                     ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name,
-                                       showsEmptyHint: (event.pending ?? []).isEmpty)
+                                       showsEmptyHint: (event.pending ?? []).isEmpty,
+                                       onRemove: { await store.removePhoto($0, eventID: event.id) })
                         .id("photos")
                 }
             }
@@ -197,7 +198,8 @@ struct EventDetailView: View {
 
                 // 비어 있으면 비어 있는 대로 둔다. 안내판이 이미 할 말을 했다.
                 ReceivedPhotosView(assets: gallery.assets, uploaders: event.uploaders ?? [:], albumName: event.name,
-                                   showsEmptyHint: false)
+                                   showsEmptyHint: false,
+                                   onRemove: { await store.removePhoto($0, eventID: event.id) })
                     .id("photos")
             }
         }
