@@ -4,6 +4,7 @@
 
 ### 앱스토어 (한국어)
 
+앨범에서 지워도 내 사진 원본은 남아요
 보낸 사람 표시가 잘못 나오던 문제를 고쳤어요
 Siri에게 더 편한 말로 부탁할 수 있어요
 구매한 분은 설정에서 회원 카드를 볼 수 있어요
@@ -11,6 +12,7 @@ Siri에게 더 편한 말로 부탁할 수 있어요
 
 ### App Store (en)
 
+Your original photos are always kept
 Fixed the sender label on shared photos
 Ask Siri in more natural ways
 Buyers can view a member card in Settings
@@ -18,6 +20,7 @@ Wording reads more naturally throughout
 
 ### App Store (en-GB)
 
+Your original photos are always kept
 Fixed the sender label on shared photos
 Ask Siri in more natural ways
 Buyers can view a member card in Settings
@@ -25,6 +28,7 @@ Wording reads more naturally throughout
 
 ### App Store (zh-Hans)
 
+从相册移除照片时，你的原图会保留
 修正了照片发送者显示有误的问题
 可以用更自然的说法让 Siri 帮忙
 已购买的用户可在设置中查看会员卡
@@ -32,6 +36,7 @@ Wording reads more naturally throughout
 
 ### App Store (zh-Hant)
 
+從相簿移除照片時，你的原圖會保留
 修正了照片傳送者顯示有誤的問題
 可以用更自然的說法請 Siri 幫忙
 已購買的使用者可在設定中查看會員卡
@@ -39,6 +44,7 @@ Wording reads more naturally throughout
 
 ### App Store (ja)
 
+アルバムから消しても自分の元の写真は残ります
 写真の送り主の表示を直しました
 Siriにもっと自然な言い方で頼めます
 購入した方は設定で会員カードを見られます
@@ -46,6 +52,7 @@ Siriにもっと自然な言い方で頼めます
 
 ### App Store (Russian)
 
+Ваши оригиналы остаются в «Фото»
 Исправлена подпись отправителя на фото
 Просите Siri более естественными фразами
 Карта участника в настройках для купивших
@@ -53,6 +60,7 @@ Siriにもっと自然な言い方で頼めます
 
 ### App Store (Spanish)
 
+Tus fotos originales ya no se borran
 Corregido quién aparece como remitente
 Pídeselo a Siri con frases más naturales
 Si compraste, verás tu tarjeta de miembro
@@ -60,6 +68,7 @@ Los textos ahora suenan más naturales
 
 ### App Store (German)
 
+Deine Originalfotos bleiben erhalten
 Absenderangabe bei Fotos korrigiert
 Bitte Siri mit natürlicheren Sätzen
 Nach dem Kauf: Mitgliedskarte ansehen
@@ -67,6 +76,7 @@ Texte in der App klingen jetzt natürlicher
 
 ### App Store (French)
 
+Vos photos originales sont conservées
 Nom de l'expéditeur des photos corrigé
 Parlez à Siri plus naturellement
 Après achat, voyez votre carte de membre
@@ -74,6 +84,7 @@ Des textes plus naturels dans toute l'app
 
 ### App Store (Italian)
 
+Le tue foto originali restano al sicuro
 Corretto il nome di chi invia le foto
 Chiedi a Siri con frasi più naturali
 Dopo l'acquisto vedi la tessera socio
@@ -81,6 +92,7 @@ Testi più naturali in tutta l'app
 
 ### App Store (pt-BR)
 
+Suas fotos originais ficam guardadas
 Corrigido o nome de quem enviou as fotos
 Peça à Siri com frases mais naturais
 Comprou? Veja seu cartão de membro
@@ -88,6 +100,7 @@ Textos mais naturais em todo o app
 
 ### App Store (Thai)
 
+ลบรูปจากอัลบั้มแล้ว รูปต้นฉบับยังอยู่
 แก้การแสดงชื่อผู้ส่งรูปที่ไม่ถูกต้อง
 สั่ง Siri ด้วยคำพูดที่เป็นธรรมชาติขึ้น
 ผู้ที่ซื้อแล้วดูบัตรสมาชิกได้ในการตั้งค่า
@@ -95,6 +108,7 @@ Textos mais naturais em todo o app
 
 ### App Store (Vietnamese)
 
+Ảnh gốc của bạn luôn được giữ lại
 Sửa lỗi hiển thị sai người gửi ảnh
 Nhờ Siri bằng những câu nói tự nhiên hơn
 Người đã mua xem được thẻ thành viên
@@ -102,6 +116,7 @@ Câu chữ trong ứng dụng tự nhiên hơn
 
 ### App Store (Czech)
 
+Vaše původní fotky zůstanou zachované
 Opraveno označení odesílatele fotek
 Řekněte si Siri přirozenějšími větami
 Po nákupu uvidíte členskou kartu
@@ -109,6 +124,7 @@ Texty v aplikaci znějí přirozeněji
 
 ### App Store (Danish)
 
+Dine originale billeder bliver bevaret
 Rettet afsenderens navn på billeder
 Spørg Siri med mere naturlige sætninger
 Efter køb kan du se dit medlemskort
@@ -116,6 +132,7 @@ Teksterne i appen lyder mere naturlige
 
 ### App Store (Greek)
 
+Οι αρχικές σας φωτογραφίες παραμένουν
 Διορθώθηκε το όνομα αποστολέα στις φωτό
 Μιλήστε στο Siri με πιο φυσικές φράσεις
 Μετά την αγορά, δείτε την κάρτα μέλους
@@ -123,6 +140,7 @@ Teksterne i appen lyder mere naturlige
 
 ### App Store (Finnish)
 
+Alkuperäiset kuvasi säilyvät
 Kuvien lähettäjän nimi näkyy nyt oikein
 Pyydä Siriltä luontevammilla lauseilla
 Oston jälkeen näet jäsenkorttisi
@@ -130,6 +148,7 @@ Sovelluksen tekstit ovat luontevampia
 
 ### App Store (Indonesian)
 
+Foto asli Anda tetap tersimpan
 Nama pengirim foto kini tampil benar
 Minta ke Siri dengan kalimat lebih alami
 Setelah membeli, lihat kartu anggota Anda
@@ -137,6 +156,7 @@ Teks di aplikasi kini terasa lebih alami
 
 ### App Store (Norwegian Bokmål)
 
+Originalbildene dine blir bevart
 Rettet avsendernavnet på bilder
 Spør Siri med mer naturlige setninger
 Etter kjøp kan du se medlemskortet ditt
@@ -144,6 +164,7 @@ Tekstene i appen er mer naturlige
 
 ### App Store (Dutch)
 
+Je originele foto’s blijven bewaard
 Naam van de afzender bij foto's hersteld
 Vraag het Siri met natuurlijkere zinnen
 Na aankoop zie je je lidmaatschapskaart
@@ -151,6 +172,7 @@ Teksten in de app lezen nu natuurlijker
 
 ### App Store (Polish)
 
+Twoje oryginalne zdjęcia pozostają
 Poprawiono nazwę nadawcy przy zdjęciach
 Poproś Siri bardziej naturalnymi słowami
 Po zakupie zobaczysz kartę członkowską
@@ -158,6 +180,7 @@ Teksty w aplikacji brzmią naturalniej
 
 ### App Store (Swedish)
 
+Dina originalbilder finns kvar
 Rättade avsändarens namn på bilder
 Be Siri med mer naturliga fraser
 Efter köp kan du se ditt medlemskort
@@ -165,6 +188,7 @@ Texterna i appen låter mer naturliga
 
 ### App Store (Turkish)
 
+Orijinal fotoğrafların silinmez
 Fotoğraflarda gönderen adı düzeltildi
 Siri'den daha doğal cümlelerle isteyin
 Satın alanlar üye kartını görebilir
