@@ -1,25 +1,10 @@
 {
-  "date": "2027-01-01",
-  "commit": "05425b0",
+  "date": "2027-01-03",
+  "commit": "ba935db",
   "verdict": "needs-human",
-  "passed": 26,
-  "failed": 2,
-  "bugs": [
-    {
-      "id": "photo-delete-deletes-original",
-      "title": "내가 보낸 사진을 앨범에서 지우면 사진 앱의 원본까지 지워진다",
-      "severity": "high",
-      "locale": "ko",
-      "test": "MoaUITests/QAPhotoTests/testOriginalSurvivesAlbumDelete"
-    },
-    {
-      "id": "list-count-after-delete",
-      "title": "사진을 지워도 앨범 목록의 사진 수가 줄지 않는다",
-      "severity": "medium",
-      "locale": "ko",
-      "test": "MoaUITests/QAPhotoTests/testCountDropsAfterPhotoDelete"
-    }
-  ],
+  "passed": 28,
+  "failed": 0,
+  "bugs": [],
   "notChecked": [
     "QR 찍기: 카메라가 없는 시뮬레이터라 QR 을 찍어 보지 못했다",
     "App Clip 으로 보내기: 다른 iPhone 이 필요해 설치 없이 보내기를 못 봤다",
@@ -31,7 +16,8 @@
     "초대 QR 위젯과 다음 날 알림: 홈 화면 위젯과 다음 날 알림은 이번에 돌리지 않았다",
     "iCloud 백업: 시뮬레이터가 iCloud 에 로그인돼 있지 않아 못 봤다",
     "나머지 22개 언어, iPad, 가로 화면, 큰 글자",
-    "리뷰 남기기, 개인정보 처리방침, 지원 페이지, 여울에 남기기, 단축어 앱 열기처럼 앱 밖으로 나가는 단추"
+    "리뷰 남기기, 개인정보 처리방침, 지원 페이지, 여울에 남기기, 단축어 앱 열기처럼 앱 밖으로 나가는 단추",
+    "새 시험 쓰기와 새 문제 찾아다니기: 이번은 좁힌 재검사라 다음 정기 검사로 미뤘다"
   ],
   "suspects": [
     {
@@ -50,7 +36,7 @@
     },
     {
       "id": "roadmap-shipped-items",
-      "title": "2026.52.1 릴리즈노트에 나온 초대 QR 위젯과 다음 날 알림이 앞으로 만들 기능에는 아직 만들고 있어요로 나온다",
+      "title": "지난 2026.52.1 릴리즈노트에 나온 초대 QR 위젯과 다음 날 알림이 앞으로 만들 기능에는 아직 만들고 있어요로 나온다",
       "severity": "low",
       "locale": "ko",
       "test": ""
@@ -60,6 +46,20 @@
       "title": "스토어 설명은 이벤트라고 하는데 앱 화면은 공유 앨범이라고 한다",
       "severity": "low",
       "locale": "ko",
+      "test": ""
+    },
+    {
+      "id": "photo-delete-no-confirm",
+      "title": "앨범에서 사진을 크게 열고 휴지통을 누르면 묻지 않고 바로 앨범에서 빠진다(사진 앱 원본은 남음)",
+      "severity": "low",
+      "locale": "ko",
+      "test": "MoaUITests/QACoreTests/testDeletePhotoPersistsAfterRelaunch"
+    },
+    {
+      "id": "apps-row-truncated",
+      "title": "영어 설정의 Apps that work together 줄 설명이 ClipKeyboard: Quick P… 로 잘린다(한국어는 다 보임)",
+      "severity": "low",
+      "locale": "en-US",
       "test": ""
     }
   ],
@@ -102,7 +102,7 @@
     {
       "area": "핵심 기능",
       "feature": "초대 카드",
-      "what": "배경을 고르고 보내기를 누르니 공유 창이 떴다(실제로 보내지는 않음)",
+      "what": "배경을 고르고 보내기를 누르니 공유 창이 떴고, 닫으니 초대 카드를 거쳐 앨범 화면으로 돌아왔다(실제로 보내지는 않음)",
       "result": "pass",
       "test": "MoaUITests/QACoreTests/testInviteCardOpensShareSheet"
     },
@@ -144,16 +144,16 @@
     {
       "area": "핵심 기능",
       "feature": "앨범에서 사진 지우기",
-      "what": "내가 보낸 사진을 앨범에서 지웠더니 사진 앱의 원본까지 사라졌다",
-      "result": "fail",
+      "what": "내가 보낸 사진을 앨범에서 지우니 앨범에서만 빠지고 사진 앱의 원본은 남았다(지난 실패 고쳐짐)",
+      "result": "pass",
       "locale": "ko",
       "test": "MoaUITests/QAPhotoTests/testOriginalSurvivesAlbumDelete"
     },
     {
       "area": "저장",
       "feature": "앨범 목록의 사진 수",
-      "what": "하나뿐인 사진을 지웠는데 앨범 목록에는 다시 켜도 사진 1개로 남았다",
-      "result": "fail",
+      "what": "하나뿐인 사진을 지우니 목록이 사진 0개가 됐고 다시 켜도 같았다(지난 실패 고쳐짐)",
+      "result": "pass",
       "locale": "ko",
       "test": "MoaUITests/QAPhotoTests/testCountDropsAfterPhotoDelete"
     },
@@ -180,8 +180,8 @@
     },
     {
       "area": "저장",
-      "feature": "사진 삭제 거절",
-      "what": "삭제 창에서 허용 안 함을 누르니 사진이 그대로 남았고 다시 켜도 같았다",
+      "feature": "앨범에서 사진 지우기",
+      "what": "보낸 사진을 지우니 앨범에서 빠졌고 다시 켜도 돌아오지 않았다",
       "result": "pass",
       "test": "MoaUITests/QACoreTests/testDeletePhotoPersistsAfterRelaunch"
     },
@@ -231,7 +231,7 @@
     {
       "area": "다국어",
       "feature": "주요 화면 글",
-      "what": "같은 화면들에 한글이나 번역 키가 없고 1 member 로 바르게 나왔다(지난 실패 고쳐짐)",
+      "what": "같은 화면들에 한글이나 번역 키가 없고 1 member 로 바르게 나왔다",
       "result": "pass",
       "locale": "en-US",
       "test": "MoaUITests/QAButtonsAndLocaleTests/testLocaleEnglishUS"
@@ -263,7 +263,7 @@
     {
       "area": "버튼",
       "feature": "피드백 보내기",
-      "what": "설정에서 누르니 피드백 쓰는 화면이 떴다(지난 실패 고쳐짐)",
+      "what": "설정에서 누르니 피드백 쓰는 화면이 떴다",
       "result": "pass",
       "locale": "ko",
       "test": "MoaUITests/QAButtonsAndLocaleTests/testFeedbackOpensComposer"
@@ -271,7 +271,7 @@
     {
       "area": "버튼",
       "feature": "설정 화면 버튼",
-      "what": "설정의 여섯 줄이 모두 열리고 설정으로 돌아왔다(지난 실패 고쳐짐)",
+      "what": "설정의 여섯 줄이 모두 열리고 설정으로 돌아왔다",
       "result": "pass",
       "locale": "ko",
       "test": "MoaUITests/QAButtonsAndLocaleTests/testSettingsRowsOpenAndReturn"
@@ -331,18 +331,5 @@
       "result": "skip"
     }
   ],
-  "failures": [
-    {
-      "feature": "앨범에서 사진 지우기",
-      "what": "내가 보낸 사진을 앨범에서 지웠더니 사진 앱의 원본까지 사라졌다",
-      "test": "MoaUITests/QAPhotoTests/testOriginalSurvivesAlbumDelete",
-      "locale": "ko"
-    },
-    {
-      "feature": "앨범 목록의 사진 수",
-      "what": "하나뿐인 사진을 지웠는데 앨범 목록에는 다시 켜도 사진 1개로 남았다",
-      "test": "MoaUITests/QAPhotoTests/testCountDropsAfterPhotoDelete",
-      "locale": "ko"
-    }
-  ]
+  "failures": []
 }

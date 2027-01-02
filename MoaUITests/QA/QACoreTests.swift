@@ -103,11 +103,19 @@ final class QACoreTests: XCTestCase {
         let appeared = share.waitForExistence(timeout: 10)
         QA.dump(self, app, "invite-share")
         XCTAssertTrue(appeared, "카드 보내기를 눌러도 공유 창이 뜨지 않는다")
-        let close = app.buttons.matching(NSPredicate(format: "label IN %@", ["닫기", "Close"])).firstMatch
-        if share.exists { if close.exists { close.tap() } else { app.swipeDown(velocity: .fast) } }
-        sleep(1)
-        if cardBar.exists { cardBar.buttons["닫기"].tap() }
-        XCTAssertTrue(app.navigationBars.buttons["뒤로"].waitForExistence(timeout: 5), "초대 카드를 닫고 앨범 화면으로 돌아오지 못했다")
+        // 공유 창이 떠 있어도 뒤에 가린 단추가 '있다' 고 나오므로, 눌리는 자리에 있는지로 본다
+        let cardClose = cardBar.buttons["닫기"]
+        for _ in 0..<4 where !cardClose.isHittable {
+            let close = app.buttons.matching(NSPredicate(format: "label IN %@", ["닫기", "Close"])).allElementsBoundByIndex.first { $0.isHittable }
+            if let close { close.tap() } else {
+                app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.1)).press(forDuration: 0.1, thenDragTo: app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.95)))
+            }
+            sleep(2)
+        }
+        XCTAssertTrue(cardClose.isHittable, "공유 창을 닫아도 초대 카드로 돌아오지 못했다")
+        cardClose.tap(); sleep(1)
+        QA.shot(self, app, "invite-back")
+        XCTAssertTrue(app.navigationBars.buttons["뒤로"].isHittable, "초대 카드를 닫고 앨범 화면으로 돌아오지 못했다")
         app.navigationBars.buttons["뒤로"].tap()
         QA.deleteAlbum(app, name)
     }

@@ -22,13 +22,34 @@ final class QAPhotoTests: XCTestCase {
         sleep(1)
     }
 
-    /// QA 가 넣은 항목이 보일 때까지 위로 거슬러 올라가 고른다.
+    /// 고르기 화면에서 항목이 눌릴 자리에 올 때까지 쓸어 찾는다. 맨 위에서 아래로 쓸면 고르기 창이 닫히므로
+    /// 위로 쓸기를 먼저 하고, 창이 닫혔으면 더 찾지 않는다.
+    private func reveal(_ e: XCUIElement) {
+        let grid = app.images.matching(identifier: "PXGGridLayout-Info").firstMatch
+        for up in [true, false] {
+            for _ in 0..<6 {
+                if (e.exists && e.isHittable) || !grid.exists { return }
+                up ? app.swipeUp(velocity: .slow) : app.swipeDown(velocity: .slow)
+                usleep(700_000)
+            }
+        }
+    }
+
+    /// QA 가 넣은 항목을 찾아 고른다.
     private func pick(_ prefix: String, _ day: String) {
         let e = item(prefix, day)
-        for _ in 0..<6 where !(e.exists && e.isHittable) { app.swipeDown(); usleep(500_000) }
+        QA.shot(self, app, "picker-open")
+        reveal(e)
         if !e.exists { QA.dump(self, app, "picker-missing") }
         XCTAssertTrue(e.exists, "QA 사진을 고르기 화면에서 찾지 못했다: \(day)")
-        e.tap()
+        // 목록이 구르는 중에 누르면 멈추기만 하고 골라지지 않는다 — 골라져 '완료' 가 켜질 때까지 누른다
+        let done = app.buttons["완료"].firstMatch
+        for _ in 0..<4 where !done.isEnabled {
+            sleep(1)
+            if e.frame.midY > app.frame.height - 150 { app.swipeUp(velocity: .slow); sleep(1) } // 아래 도구 막대에 가린 자리
+            e.tap(); sleep(1)
+        }
+        XCTAssertTrue(done.isEnabled, "고르기 화면에서 사진이 골라지지 않는다: \(day)")
     }
 
     private func sendAndClose(_ n: Int) {
@@ -72,7 +93,8 @@ final class QAPhotoTests: XCTestCase {
         XCTAssertFalse(sent(by: "원본이").waitForExistence(timeout: 3), "지운 사진이 앨범에 남아 있다")
         openPicker()
         let e = item("사진", "2020년 3월 05일")
-        for _ in 0..<4 where !e.exists { app.swipeDown(); usleep(500_000) }
+        reveal(e)
+        XCTAssertTrue(app.images.matching(identifier: "PXGGridLayout-Info").firstMatch.exists, "찾는 동안 고르기 화면이 닫혔다(시험 문제)")
         QA.shot(self, app, "picker-after-delete")
         XCTAssertTrue(e.exists, "앨범에서 사진을 지웠더니 사진 앱의 원본까지 사라졌다")
     }
